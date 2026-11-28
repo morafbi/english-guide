@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28",
- "source": "teleman.pl + IMDb verification + TMDB EN",
- "count": 275,
+ "source": "teleman.pl + IMDb verification + TMDB EN + poland-guide",
+ "count": 285,
  "pairs": [
   {
    "orig": "Normal",
@@ -2384,48 +2384,138 @@
   },
   {
    "orig": "Światło, które nie gaśnie",
-   "en": "Światło, które nie gaśnie",
-   "year": "",
-   "imdb": "",
+   "en": "A Light That Never Goes Out",
+   "year": "2025",
+   "imdb": "tt28865633",
    "ch": "Cinemax2.pl",
    "src": "teleman.pl",
-   "via": "teleman-only"
+   "via": "poland-guide+tmdb"
   },
   {
    "orig": "Wróbel w kominie",
    "en": "The Sparrow in the Chimney",
    "year": "2024",
-   "imdb": "5.7/10",
+   "imdb": "tt32359054",
    "ch": "Cinemax2.pl",
    "src": "teleman.pl",
-   "via": "tmdb-movie"
+   "via": "poland-guide+tmdb"
   },
   {
    "orig": "Chronologia wody",
    "en": "The Chronology of Water",
    "year": "2025",
-   "imdb": "6.7/10",
+   "imdb": "tt8667404",
    "ch": "Cinemax2.pl",
    "src": "teleman.pl",
-   "via": "tmdb-movie"
+   "via": "poland-guide+tmdb"
   },
   {
    "orig": "Zulu",
    "en": "Zulu",
-   "year": "1964",
-   "imdb": "7.4/10",
+   "year": "2013",
+   "imdb": "tt2249221",
    "ch": "Cinemax2.pl",
    "src": "teleman.pl",
-   "via": "tmdb-movie"
+   "via": "poland-guide+tmdb"
   },
   {
    "orig": "Dziwak",
-   "en": "Creep",
-   "year": "2014",
-   "imdb": "6.4/10",
+   "en": "Odd Fish",
+   "year": "2024",
+   "imdb": "tt29497429",
    "ch": "Cinemax2.pl",
    "src": "teleman.pl",
-   "via": "tmdb-movie"
+   "via": "poland-guide+tmdb"
+  },
+  {
+   "orig": "Zgubiony wątek",
+   "en": "The Lost Thread",
+   "year": "2025",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Respekt - królowa soul",
+   "en": "Respect",
+   "year": "2021",
+   "imdb": "tt2452046",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Dziewczyna z Kolonii",
+   "en": "Cologne 75",
+   "year": "2025",
+   "imdb": "tt20414360",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Zion",
+   "en": "Zion",
+   "year": "2025",
+   "imdb": "tt30330486",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Hurikan",
+   "en": "Hurikán",
+   "year": "2024",
+   "imdb": "tt32559910",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Ave, Cezar!",
+   "en": "Hail, Caesar!",
+   "year": "2016",
+   "imdb": "tt0475290",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Piękna rola",
+   "en": "Le beau rôle",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Kłamca, kłamca",
+   "en": "Liar Liar",
+   "year": "1997",
+   "imdb": "tt0119528",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Uciekające kurczaki",
+   "en": "Chicken Run",
+   "year": "2000",
+   "imdb": "tt0120630",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
+  },
+  {
+   "orig": "Wallace i Gromit: Klątwa królika",
+   "en": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "year": "2005",
+   "imdb": "tt0312004",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "poland-guide"
   }
  ]
 }
