@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28",
  "source": "teleman.pl + IMDb verification",
- "count": 75,
+ "count": 250,
  "pairs": [
   {
    "orig": "Normal",
@@ -9,15 +9,17 @@
    "year": "2025",
    "imdb": "tt31195136",
    "ch": "HBO.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Gran Torino",
    "en": "Gran Torino",
-   "year": 2008,
-   "imdb": "tt0485947",
+   "year": "2008",
+   "imdb": "tt1205489",
    "ch": "HBO.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Mroczny Rycerz powstaje",
@@ -33,7 +35,8 @@
    "year": 2024,
    "imdb": "tt27489557",
    "ch": "HBO.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Bękart",
@@ -86,10 +89,11 @@
   {
    "orig": "Pianoforte",
    "en": "Pianoforte",
-   "year": 2023,
-   "imdb": "",
+   "year": "2023",
+   "imdb": "tt24082644",
    "ch": "HBO2.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Cormoran Strike: Niespokojna krew",
@@ -118,10 +122,11 @@
   {
    "orig": "Sicko",
    "en": "Sicko",
-   "year": 2025,
-   "imdb": "",
+   "year": "2007",
+   "imdb": "tt0386032",
    "ch": "Cinemax.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Rocky 4",
@@ -134,10 +139,11 @@
   {
    "orig": "CJ7",
    "en": "CJ7",
-   "year": 2008,
-   "imdb": "tt0940708",
+   "year": "2008",
+   "imdb": "tt0940709",
    "ch": "Cinemax.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Nigdy więcej słońca",
@@ -193,7 +199,8 @@
    "year": "2025",
    "imdb": "tt30330486",
    "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Hurikan",
@@ -265,7 +272,8 @@
    "year": "2021",
    "imdb": "",
    "ch": "CanalPlusPremium.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Yellowjackets 4",
@@ -353,7 +361,8 @@
    "year": "2023",
    "imdb": "tt27683315",
    "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Miasta rytm: Warszawa 1937",
@@ -569,7 +578,8 @@
    "year": "2023",
    "imdb": "tt33422176",
    "ch": "AleKino.pl",
-   "src": "teleman.pl"
+   "src": "teleman.pl",
+   "via": "identical"
   },
   {
    "orig": "Nagie Oko",
@@ -602,6 +612,1565 @@
    "imdb": "tt6549510",
    "ch": "CanalPlusFilm.pl",
    "src": "teleman.pl"
+  },
+  {
+   "orig": "Bezmiar",
+   "en": "L’immensità",
+   "year": "2022",
+   "imdb": "tt14642274",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Do usług szanownej pani",
+   "en": "Do usług szanownej pani",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Duża ryba",
+   "en": "Big Fish",
+   "year": "2003",
+   "imdb": "tt0319061",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Ostatnia sesja w Paryżu",
+   "en": "A Private Life",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Uncharted",
+   "en": "Uncharted",
+   "year": "2022",
+   "imdb": "tt1464335",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Jack pogromca olbrzymów",
+   "en": "Jack the Giant Slayer",
+   "year": "2013",
+   "imdb": "tt1351685",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Premiera: Borg/McEnroe. Między odwagą a szaleństwem",
+   "en": "Borg vs. McEnroe",
+   "year": "2017",
+   "imdb": "tt5727282",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Wybryk",
+   "en": "Playdate",
+   "year": "2025",
+   "imdb": "tt31425731",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wcielenie",
+   "en": "The Beast Within",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "MaXXXine",
+   "en": "MaXXXine",
+   "year": "2024",
+   "imdb": "tt22048412",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Dusza idealna",
+   "en": "You Found Me",
+   "year": "2025",
+   "imdb": "tt35526093",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wolność po włosku",
+   "en": "Wolność po włosku",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Leonardo. Odkrywca",
+   "en": "The Inventor",
+   "year": "2023",
+   "imdb": "tt5822848",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "O psie, który wrócił do domu",
+   "en": "A Dog's Way Home",
+   "year": "2019",
+   "imdb": "tt7616798",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tajemnica złotnika",
+   "en": "The Goldsmith's Secret",
+   "year": "2025",
+   "imdb": "tt32439773",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zgadnij kto",
+   "en": "Guess Who",
+   "year": "2005",
+   "imdb": "tt0372237",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "DJ Ahmet",
+   "en": "DJ Ahmet",
+   "year": "2025",
+   "imdb": "tt34964187",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Noe: Wybrany przez Boga",
+   "en": "Noah",
+   "year": "2014",
+   "imdb": "tt1959490",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pasażerowie",
+   "en": "Passengers",
+   "year": "2016",
+   "imdb": "tt1355644",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kac Vegas w Bangkoku",
+   "en": "The Hangover Part II",
+   "year": "2011",
+   "imdb": "tt1411697",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pozłacany wiek 4 (4)",
+   "en": "The Gilded Age S03E04",
+   "year": "2025",
+   "imdb": "tt4406178",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Amerykański zakładnik (4)",
+   "en": "American Hostage S01E04",
+   "year": "2026",
+   "imdb": "tt30051064",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "To już jest koniec",
+   "en": "This Is the End",
+   "year": "2013",
+   "imdb": "tt1245492",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Frendo",
+   "en": "Clown in a Cornfield",
+   "year": "2025",
+   "imdb": "tt23060698",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Więzień labiryntu: Próby ognia",
+   "en": "Maze Runner: The Scorch Trials",
+   "year": "2015",
+   "imdb": "tt4046784",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Rozwód: Another Party (9)",
+   "en": "Divorce S03E09",
+   "year": "2019",
+   "imdb": "tt4304864",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rozwód: Détente (10)",
+   "en": "Divorce S03E10",
+   "year": "2019",
+   "imdb": "tt4304864",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Blue Moon",
+   "en": "Blue Moon",
+   "year": "2025",
+   "imdb": "tt32536315",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Michael Jackson: Sztuka kłamstwa",
+   "en": "Michael Jackson: Sztuka kłamstwa",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pomimo",
+   "en": "Feeling Better",
+   "year": "2024",
+   "imdb": "tt29429122",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Król Artur: Legenda miecza",
+   "en": "King Arthur: Legend of the Sword",
+   "year": "2017",
+   "imdb": "tt1972591",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Szybcy i wściekli: Hobbs i Shaw",
+   "en": "Fast & Furious Presents: Hobbs & Shaw",
+   "year": "2019",
+   "imdb": "tt6806448",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "The Pickup",
+   "en": "The Pickup",
+   "year": "2025",
+   "imdb": "tt30445556",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "All American 8 (1)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (2)",
+   "en": "TV (The Book): Two Experts Pick the Greatest American Shows of All Time",
+   "year": "2016",
+   "imdb": "tt14949098",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (3)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (4)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (5)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (6)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (7)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Księgowy",
+   "en": "The Accountant",
+   "year": "2016",
+   "imdb": "tt2140479",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Księgowy 2",
+   "en": "The Accountant 2",
+   "year": "2025",
+   "imdb": "tt70689410",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Rzeka życia",
+   "en": "A River Runs Through It",
+   "year": "1992",
+   "imdb": "tt0105265",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Sama radość",
+   "en": "If You're Happy",
+   "year": "2023",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ósma klasa",
+   "en": "Eighth Grade",
+   "year": "2018",
+   "imdb": "tt7014006",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Jaśniejsza od gwiazd",
+   "en": "Bright Star",
+   "year": "2009",
+   "imdb": "tt1094108",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sztuka kradzieży",
+   "en": "The Art of the Steal",
+   "year": "2013",
+   "imdb": "tt2423582",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Faceci w czerni 3",
+   "en": "Men in Black 3",
+   "year": "2012",
+   "imdb": "tt1409024",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pamięć absolutna",
+   "en": "Total Recall",
+   "year": "1990",
+   "imdb": "tt0100802",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Grawitacja",
+   "en": "Gravity",
+   "year": "2013",
+   "imdb": "tt1454468",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "2012",
+   "en": "2012",
+   "year": "2009",
+   "imdb": "tt1190080",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Zła kobieta",
+   "en": "Bad Teacher",
+   "year": "2011",
+   "imdb": "tt1412386",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Clodagh",
+   "en": "Clodagh",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Niepowstrzymany",
+   "en": "Unstoppable",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Piękna rola",
+   "en": "Le beau rôle",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kłamca, kłamca",
+   "en": "Liar Liar",
+   "year": "1997",
+   "imdb": "tt0119528",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Uciekające kurczaki",
+   "en": "Chicken Run",
+   "year": "2000",
+   "imdb": "tt0120630",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Wallace i Gromit: Klątwa królika",
+   "en": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "year": "2005",
+   "imdb": "tt0312004",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Światło, które nie gaśnie",
+   "en": "Światło, które nie gaśnie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wróbel w kominie",
+   "en": "Der Spatz im Kamin",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chronologia wody",
+   "en": "The Chronology of Water",
+   "year": "2025",
+   "imdb": "tt8667404",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zulu",
+   "en": "Zulu",
+   "year": "2013",
+   "imdb": "tt2249221",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Dziwak",
+   "en": "Dziwak",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Kawałek po kawałku",
+   "en": "Piece by Piece",
+   "year": "2024",
+   "imdb": "tt31064841",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Niania w Nowym Jorku",
+   "en": "Niania w Nowym Jorku",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Pod gwiaździstym niebem",
+   "en": "Under the Stars",
+   "year": "2025",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Piękna łąka kwietna",
+   "en": "Piękna łąka kwietna",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ocaleni",
+   "en": "Passengers",
+   "year": "2008",
+   "imdb": "tt0449487",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Saga \"Zmierzch\": Przed świtem. Część 1",
+   "en": "The Twilight Saga: Breaking Dawn – Part 1",
+   "year": "2011",
+   "imdb": "tt1324999",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niemożliwe",
+   "en": "The Impossible",
+   "year": "2012",
+   "imdb": "tt1649419",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Premiera: Pomoc domowa",
+   "en": "Premiera: Pomoc domowa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Wrogowie publiczni",
+   "en": "Public Enemies",
+   "year": "2009",
+   "imdb": "tt1152836",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "7 snajperów",
+   "en": "7 Snipers",
+   "year": "2026",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Ich bronią były kamery: Od plaż Normandii do Dachau",
+   "en": "Ich bronią były kamery",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zapiski śmiertelnika",
+   "en": "Zapiski śmiertelnika",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Moje pieczone kurczaki",
+   "en": "Moje pieczone kurczaki",
+   "year": "2002",
+   "imdb": "tt0345668",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Mikołaj i ekipa",
+   "en": "SuperKlaus",
+   "year": "2024",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Benek",
+   "en": "Benek",
+   "year": "2007",
+   "imdb": "tt1171669",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Sigourney Weaver. Ikona kina akcji",
+   "en": "Sigourney Weaver. Ikona kina akcji",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Zgred",
+   "en": "Zgred",
+   "year": "2025",
+   "imdb": "tt43378707",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Kiedy nadchodzi jesień",
+   "en": "When Fall Is Coming",
+   "year": "2024",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Thelma",
+   "en": "Thelma",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Nowa fala",
+   "en": "Nouvelle Vague",
+   "year": "2025",
+   "imdb": "tt31688586",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogłoski",
+   "en": "Rumours",
+   "year": "2024",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Krytyk",
+   "en": "The Critic",
+   "year": "2023",
+   "imdb": "tt13457790",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zawód: Szpieg",
+   "en": "Spy Game",
+   "year": "2001",
+   "imdb": "tt0266987",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Bad Man",
+   "en": "Bad Man",
+   "year": "2025",
+   "imdb": "tt30057173",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Julia wraca do domu",
+   "en": "Julie Walking Home",
+   "year": "2002",
+   "imdb": "tt0246719",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Moje miasto",
+   "en": "Moje miasto",
+   "year": "1950",
+   "imdb": "tt0171538",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Miasta rytm: Warszawa 1937 (11)",
+   "en": "Miasta rytm: Warszawa 1937 (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Miasta rytm: Szczecin (3)",
+   "en": "Miasta rytm: Szczecin (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Cat's Eyes (1)",
+   "en": "Cat's Eye",
+   "year": "1985",
+   "imdb": "tt0088889",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cat's Eyes (2)",
+   "en": "Cat's Eye",
+   "year": "1985",
+   "imdb": "tt0088889",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Baleary: Cztery piękne siostry (1)",
+   "en": "Baleary E01",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Baleary: Cztery piękne siostry (2)",
+   "en": "Baleary E02",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łapu Capu Extra (11)",
+   "en": "Łapu Capu Extra E11",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 7 (21)",
+   "en": "Premiera: Naruto 7 (21)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Premiera: Naruto 7 (22)",
+   "en": "Premiera: Naruto 7 (22)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Premiera: Naruto 7 (23)",
+   "en": "Premiera: Naruto 7 (23)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Mały Grand Hotel: Uciekający pan młody (7)",
+   "en": "Mały Grand Hotel E07",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 2: Dzieciaki (4)",
+   "en": "The Office PL 2: Dzieciaki (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "The Office PL 2: Wizyta (5)",
+   "en": "The Office PL 2: Wizyta (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "The Office PL 2: Kartka dla Michała (6)",
+   "en": "The Office PL S02E06",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cat's Eyes (3)",
+   "en": "Cat's Eye",
+   "year": "1985",
+   "imdb": "tt0088889",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cat's Eyes (4)",
+   "en": "Cat's Eye",
+   "year": "1985",
+   "imdb": "tt0088889",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 2 (23)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (1)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Coldwater (1)",
+   "en": "Coldwater",
+   "year": "2025",
+   "imdb": "tt32778097",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Coldwater (2)",
+   "en": "Coldwater",
+   "year": "2025",
+   "imdb": "tt32778097",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spartakus: Krew i piach (13)",
+   "en": "Spartacus",
+   "year": "2010",
+   "imdb": "tt1442449",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spartakus: Bogowie areny (1)",
+   "en": "Spartacus: Gods of the Arena",
+   "year": "2011",
+   "imdb": "tt39020004",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (5)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (6)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (7)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (8)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Co ukrywa Elon Musk?",
+   "en": "Co ukrywa Elon Musk?",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "W rytmie wolności: Stevie Wonder (8)",
+   "en": "W rytmie wolności: Stevie Wonder",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 2: Żuławy (5)",
+   "en": "Polska z góry E05",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 2: Dolina Baryczy (6)",
+   "en": "Polska z góry E06",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 2: Biebrza (7)",
+   "en": "Polska z góry E07",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oblężenie",
+   "en": "Oblężenie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Luca. Legenda Ferrari (1)",
+   "en": "The Red Spy",
+   "year": "2020",
+   "imdb": "tt13949854",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Luca. Legenda Ferrari (2)",
+   "en": "The Red Spy",
+   "year": "2020",
+   "imdb": "tt13949854",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dynastia Kimów: Czas zemsty (1)",
+   "en": "Dynastia Kimów E01",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dynastia Kimów: Czas zemsty (2)",
+   "en": "Dynastia Kimów E02",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kwiat ośmiu gór",
+   "en": "Kwiat ośmiu gór",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gwadelupa. Od szczytów do głębin oceanu",
+   "en": "Gwadelupa. Od szczytów do głębin oceanu",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt - rodzicielstwo (5)",
+   "en": "Świat zwierząt: rodzicielstwo E05",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Bez końca",
+   "en": "Bez końca",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mariinka",
+   "en": "Mariinka",
+   "year": "2026",
+   "imdb": "tt39442922",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Bojowniczki! One walczyły w getcie warszawskim",
+   "en": "Bojowniczki",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Twardzielki: Hanna Gujwan (10)",
+   "en": "Twardzielki: Hanna Gujwan (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "O co biega? (10)",
+   "en": "O co biega? (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Chwile szczęścia (3)",
+   "en": "Chwile szczęścia E03",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chwile szczęścia (4)",
+   "en": "Chwile szczęścia E04",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W rytmie wolności: Metallica (7)",
+   "en": "W rytmie wolności: Metallica",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Anglia z góry. Stadiony (3)",
+   "en": "Anglia z góry. Stadiony (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na straży (3)",
+   "en": "Na straży E03",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 7 (17)",
+   "en": "Zholowani E17",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 6 (4)",
+   "en": "Koleją przez świat E04",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Najbardziej ekstremalne miejsca na świecie 2 (2)",
+   "en": "Najbardziej ekstremalne miejsca na świecie E02",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Supersamoloty bojowe (2)",
+   "en": "Supersamoloty bojowe (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Niepokonany: droga na Denali",
+   "en": "Niepokonany: droga na Denali",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Kolacja z Gavinem Rossdale'em: Selma Blair (2)",
+   "en": "Kolacja z Gavinem Rossdale'em: Selma Blair (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Klopp: transfer stulecia",
+   "en": "Klopp: transfer stulecia",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Neymar: brazylijski numer jeden",
+   "en": "Neymar: brazylijski numer jeden",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Co poszło nie tak 5 (5)",
+   "en": "Co poszło nie tak E05",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na krawędzi możliwości (7)",
+   "en": "Na krawędzi możliwości E07",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na krawędzi możliwości (8)",
+   "en": "Na krawędzi możliwości E08",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "II wojna światowa w kolorze: największe bitwy: Blitzkrieg (1)",
+   "en": "WWII in Colour: Blitzkrieg E01",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucona Ameryka 3 (2)",
+   "en": "Cartoon Classics - Vol. 2: 25 Favorite Cartoons - 3 Hours",
+   "year": "2017",
+   "imdb": "tt12929420",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W trasie z Normanem Reedusem (2)",
+   "en": "W trasie z Normanem Reedusem (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Furioza (3)",
+   "en": "Furious",
+   "year": "2026",
+   "imdb": "tt36303968",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Montana: na dzikiej północy (4)",
+   "en": "Montana E04",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Anglia z góry. Stadiony (5)",
+   "en": "Anglia z góry. Stadiony",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polowanie na Hitlera (1)",
+   "en": "The Hunt for Hitler",
+   "year": "2021",
+   "imdb": "tt13967286",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jeremy (1)",
+   "en": "Jeremy Brooks Final Aug 1 2015",
+   "year": "2015",
+   "imdb": "tt5553192",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jeremy (2)",
+   "en": "Jérémy Ferrari: Vends 2 pièces à Beyrouth",
+   "year": "2017",
+   "imdb": "tt39281560",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka 4 (12)",
+   "en": "Pogotowie remontowe Wieśka",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bracia ze stali",
+   "en": "The Iron Claw",
+   "year": "2023",
+   "imdb": "tt21064584",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sprawa nierozwiązana (1/10)",
+   "en": "Sprawa nierozwiązana S01E01",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sprawa nierozwiązana (2)",
+   "en": "Sprawa nierozwiązana S01E02",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sprawa nierozwiązana (3)",
+   "en": "Sprawa nierozwiązana S01E03",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sprawa nierozwiązana (4)",
+   "en": "Sprawa nierozwiązana S01E04",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sprawa nierozwiązana (5)",
+   "en": "Sprawa nierozwiązana S01E05",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ocalona",
+   "en": "Survivor",
+   "year": "2015",
+   "imdb": "tt3247714",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Terapia dla par",
+   "en": "Under Therapy",
+   "year": "2023",
+   "imdb": "tt15977250",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Grantchester 11 (7)",
+   "en": "Premiera: Grantchester 11 (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Premiera: Grantchester 11 (8-ost.)",
+   "en": "Premiera: Grantchester 11 (8-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Plan ucieczki",
+   "en": "Escape Plan",
+   "year": "2013",
+   "imdb": "tt1211956",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Morderstwo na 3. piętrze",
+   "en": "Morderstwo na 3. piętrze",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pokusa",
+   "en": "Pokusa",
+   "year": "2012",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "identical"
+  },
+  {
+   "orig": "Król (4)",
+   "en": "The King of Warsaw S01E04",
+   "year": "2020",
+   "imdb": "tt10132320",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wspaniałe kilka minut",
+   "en": "Wspaniałe kilka minut",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Belfer 3 (4)",
+   "en": "Belfer 3 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "identical"
   }
  ]
 }
