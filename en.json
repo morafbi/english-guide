@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 270,
+ "source": "teleman.pl + IMDb verification + TMDB EN",
+ "count": 275,
  "pairs": [
   {
    "orig": "Normal",
@@ -2381,6 +2381,51 @@
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
+  },
+  {
+   "orig": "Światło, które nie gaśnie",
+   "en": "Światło, które nie gaśnie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wróbel w kominie",
+   "en": "The Sparrow in the Chimney",
+   "year": "2024",
+   "imdb": "5.7/10",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "tmdb-movie"
+  },
+  {
+   "orig": "Chronologia wody",
+   "en": "The Chronology of Water",
+   "year": "2025",
+   "imdb": "6.7/10",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "tmdb-movie"
+  },
+  {
+   "orig": "Zulu",
+   "en": "Zulu",
+   "year": "1964",
+   "imdb": "7.4/10",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "tmdb-movie"
+  },
+  {
+   "orig": "Dziwak",
+   "en": "Creep",
+   "year": "2014",
+   "imdb": "6.4/10",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "tmdb-movie"
   }
  ]
 }
