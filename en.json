@@ -1,0 +1,607 @@
+{
+ "updated": "2026-11-28",
+ "source": "teleman.pl + IMDb verification",
+ "count": 75,
+ "pairs": [
+  {
+   "orig": "Normal",
+   "en": "Normal",
+   "year": "2025",
+   "imdb": "tt31195136",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Gran Torino",
+   "en": "Gran Torino",
+   "year": 2008,
+   "imdb": "tt0485947",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Mroczny Rycerz powstaje",
+   "en": "The Dark Knight Rises",
+   "year": 2012,
+   "imdb": "tt1345836",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Abigail",
+   "en": "Abigail",
+   "year": 2024,
+   "imdb": "tt27489557",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Bękart",
+   "en": "The Promised Land",
+   "year": 2023,
+   "imdb": "tt20561152",
+   "ch": "HBO.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Kac Vegas",
+   "en": "The Hangover",
+   "year": 2009,
+   "imdb": "tt1119646",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Gorąca linia",
+   "en": "Never Use Alone",
+   "year": "2026",
+   "imdb": "tt32126584",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Lighthouse",
+   "en": "The Lighthouse",
+   "year": 2019,
+   "imdb": "tt7984734",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Złoto",
+   "en": "Gold",
+   "year": "2022",
+   "imdb": "tt6020800",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Ulepszeni",
+   "en": "Altered",
+   "year": "2025",
+   "imdb": "tt32123395",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Pianoforte",
+   "en": "Pianoforte",
+   "year": 2023,
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Cormoran Strike: Niespokojna krew",
+   "en": "C. B. Strike: Troubled Blood",
+   "year": 2022,
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Jedna bitwa po drugiej",
+   "en": "One Battle After Another",
+   "year": 2025,
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Zaułek koszmarów",
+   "en": "Nightmare Alley",
+   "year": 2021,
+   "imdb": "tt7740496",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Sicko",
+   "en": "Sicko",
+   "year": 2025,
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Rocky 4",
+   "en": "Rocky IV",
+   "year": 1985,
+   "imdb": "tt0089927",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "CJ7",
+   "en": "CJ7",
+   "year": 2008,
+   "imdb": "tt0940708",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Nigdy więcej słońca",
+   "en": "Sun Never Again",
+   "year": "2024",
+   "imdb": "tt14557146",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Pewnego razu... w Hollywood",
+   "en": "Once Upon a Time in Hollywood",
+   "year": 2019,
+   "imdb": "tt7131622",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Jutro o świcie",
+   "en": "When the Light Breaks",
+   "year": 2024,
+   "imdb": "tt28673100",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Zgubiony wątek",
+   "en": "The Lost Thread",
+   "year": 2025,
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Respekt - królowa soul",
+   "en": "Respect",
+   "year": 2021,
+   "imdb": "tt2452046",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Dziewczyna z Kolonii",
+   "en": "Cologne 75",
+   "year": "2025",
+   "imdb": "tt20414360",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Zion",
+   "en": "Zion",
+   "year": "2025",
+   "imdb": "tt30330486",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Hurikan",
+   "en": "Hurikán",
+   "year": "2024",
+   "imdb": "tt32559910",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Ave, Cezar!",
+   "en": "Hail, Caesar!",
+   "year": 2016,
+   "imdb": "tt0475290",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "The Office PL 6: Regan, mamy problem",
+   "en": "The Office PL S06E07",
+   "year": 2026,
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "The Office PL 6: Podsumowanie kwartału",
+   "en": "The Office PL S06E08",
+   "year": 2026,
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Desperat",
+   "en": "Dead Man's Wire",
+   "year": "2025",
+   "imdb": "tt15181326",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Wierny ogrodnik",
+   "en": "The Constant Gardener",
+   "year": 2005,
+   "imdb": "tt0387131",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Bałkańska vendetta 2",
+   "en": "Balkan Vendetta 2",
+   "year": 2024,
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Nie ma duchów w mieszkaniu na Dobrej",
+   "en": "No Ghosts in the Apartment on Dobra",
+   "year": 2025,
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Lili",
+   "en": "Lili",
+   "year": "2021",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Yellowjackets 4",
+   "en": "Yellowjackets",
+   "year": "2026",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Zabójca",
+   "en": "War",
+   "year": 2007,
+   "imdb": "tt0499552",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Fanatyczka",
+   "en": "Believer",
+   "year": "2024",
+   "imdb": "tt29793628",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Zabójcza orka",
+   "en": "Killer Whale",
+   "year": "2026",
+   "imdb": "tt33479805",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Wiarołom",
+   "en": "Wiarolom",
+   "year": "2022",
+   "imdb": "tt13360908",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Żurek",
+   "en": "Zurek",
+   "year": 2003,
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "To się nie dzieje",
+   "en": "This Is Not Happening",
+   "year": "2025",
+   "imdb": "tt37646600",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Wartownicy",
+   "en": "The Sentinels",
+   "year": "2025",
+   "imdb": "tt10094546",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Minuta ciszy",
+   "en": "A Minute of Silence",
+   "year": "2022",
+   "imdb": "tt15802666",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Trigger Point: Stan zagrożenia 2",
+   "en": "Trigger Point S02",
+   "year": 2024,
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Sortownia",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Miasta rytm: Warszawa 1937",
+   "en": "Miasta Rytm: Warszawa 1937",
+   "year": "2023",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "David Bowie: Ostatni akt",
+   "en": "Bowie: The Final Act",
+   "year": "2025",
+   "imdb": "tt38796013",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Miłość i seks w Dubaju",
+   "en": "Love and Sex in Dubai",
+   "year": 2024,
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Miłość i seks w Korei Południowej",
+   "en": "Love and Sex in South Korea",
+   "year": 2023,
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Salwador - kraj plaż i wulkanów",
+   "en": "El Salvador - Land of Beaches and Volcanoes",
+   "year": 2024,
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "13 posterunek 2",
+   "en": "13 Posterunek",
+   "year": "1997",
+   "imdb": "tt0140774",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Porzucone konstrukcje",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Cormoran Strike: Niespokojna krew: Part 3 (3)",
+   "en": "C. B. Strike: Troubled Blood S01E03",
+   "year": "2022",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Cormoran Strike: Niespokojna krew: Part 4 (4)",
+   "en": "C. B. Strike: Troubled Blood S01E04",
+   "year": "2022",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Łapu Capu",
+   "en": "Lapu Capu",
+   "year": "2026",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "O co biega? (9)",
+   "en": "O co biega? E09",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Chwile szczęścia (1)",
+   "en": "Moments of Happiness E01",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Chwile szczęścia (2)",
+   "en": "Moments of Happiness E02",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "W rytmie wolności: Miles Davis (5)",
+   "en": "W rytmie wolności: Miles Davis",
+   "year": "2020",
+   "imdb": "tt13694912",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "W rytmie wolności: Depeche Mode (6)",
+   "en": "W rytmie wolności: Depeche Mode",
+   "year": "2020",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Najniebezpieczniejsze miejsca na świecie (2)",
+   "en": "Most Dangerous Places E02",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 3 (5)",
+   "en": "Hot Roads",
+   "year": "2024",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Anglia z góry. Stadiony (4)",
+   "en": "Anglia z góry. Stadiony",
+   "year": "2026",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Łowcy tajemnic Bałtyku: Goya (8)",
+   "en": "Łowcy tajemnic Bałtyku: Goya",
+   "year": "2021",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Survivalowa rodzina (9)",
+   "en": "Survivalowa Rodzina",
+   "year": "2019",
+   "imdb": "tt11953610",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Survivalowa rodzina (10)",
+   "en": "Survivalowa Rodzina",
+   "year": "2019",
+   "imdb": "tt11953610",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka 4 (10)",
+   "en": "Pogotowie remontowe Wieśka",
+   "year": "2024",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka 4 (11)",
+   "en": "Pogotowie remontowe Wieśka",
+   "year": "2024",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Ukojenie",
+   "en": "Solace",
+   "year": "2015",
+   "imdb": "tt1291570",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Dom Glassów",
+   "en": "The Glass House",
+   "year": 2001,
+   "imdb": "tt0221218",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Król",
+   "en": "The King of Warsaw",
+   "year": "2020",
+   "imdb": "tt10132320",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Pierwszy taniec w chmurach",
+   "en": "Pierwszy taniec w chmurach",
+   "year": "2023",
+   "imdb": "tt33422176",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Nagie Oko",
+   "en": "Nagie oko",
+   "year": "2024",
+   "imdb": "tt33504832",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Fiber",
+   "en": "Fibre",
+   "year": 2024,
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Belfer 3",
+   "en": "The Teacher",
+   "year": "2016",
+   "imdb": "tt6281238",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl"
+  },
+  {
+   "orig": "Kill'em All 2",
+   "en": "Kill Em All 2",
+   "year": "2024",
+   "imdb": "tt6549510",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl"
+  }
+ ]
+}
