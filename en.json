@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28",
  "source": "teleman.pl + IMDb verification",
- "count": 250,
+ "count": 338,
  "pairs": [
   {
    "orig": "Normal",
@@ -2171,6 +2171,798 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "identical"
+  },
+  {
+   "orig": "Pán pravý",
+   "en": "From Italy with Amore",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Maria Montessori",
+   "en": "La Nouvelle femme",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Vianoce pri jazere",
+   "en": "Christmas on Mistletoe Lake",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Badman: Supersmoliar",
+   "en": "Superwho?",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Rýchlo a nemožne",
+   "en": "Only 3 Days Left",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Princezná a bodyguard",
+   "en": "The Princess and the Bodyguard",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Lassie: Nové dobrodružstvo",
+   "en": "Lassie: A New Adventure",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Všetko najlepšie",
+   "en": "Všechno nejlepší",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Dievča bez mena",
+   "en": "The Girl With No Name",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Dobrý človek",
+   "en": "A Good Person",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Roboti",
+   "en": "Robots",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Hľadanie pravej lásky",
+   "en": "The Love Hunt",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Sylvanian Families: Freyin darček",
+   "en": "Sylvanian Families The Movie: A Gift From Freya",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Zamilovaná smoliarka",
+   "en": "Luckless in Love",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Stretnutie na Manhattane",
+   "en": "A Match in Manhattan",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Boli sme v okovách",
+   "en": "No Chains No Masters",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Pátranie po Chráme Slnka",
+   "en": "El Dorado: Temple of the Sun",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Ako zachrániť draka",
+   "en": "Dragonkeeper",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Prekliate mesto",
+   "en": "Wickensburg",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Red Flags",
+   "en": "Red Flags",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Preteky v uliciach 2",
+   "en": "Manta, Manta - Zwoter Teil",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "June a John",
+   "en": "June and John",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Odsúdený",
+   "en": "Conviction",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Rýchly a zbesilý",
+   "en": "Born To Race",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Láska na svahu",
+   "en": "Two for the Win",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Lietadlá, vlaky a vianočné stromčeky",
+   "en": "Planes, Trains and Christmas Trees",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Pátranie po Zlatom kalendári",
+   "en": "El Dorado - City of Gold",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Kráľovská pestúnka",
+   "en": "The Royal Nanny",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Bitka o Monte Cassino",
+   "en": "Czerwone maki",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Pasca na rodinu",
+   "en": "Mommy’s Deadly Con Artist",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Dva dni v Paríži",
+   "en": "2 Days in Paris",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Upír junior",
+   "en": "The Little Vampire",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Čo by bolo, keby…",
+   "en": "Julia",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Palma",
+   "en": "Palma",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Panda a ja",
+   "en": "Moon the Panda",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Ničivý požiar",
+   "en": "On Fire",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Hranice odvahy",
+   "en": "The Crossing",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Zajtra je dnes",
+   "en": "Manana es hoy",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Posledná hranica",
+   "en": "The Last Frontier/Podoľskie kursanty",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Zúbková víla",
+   "en": "My Fairy Troublemaker",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Bella Mia",
+   "en": "Bella Mia",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Flashback Friday",
+   "en": "#FBF",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Veľké rodinné Vianoce",
+   "en": "Blending Christmas",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Nebezpečný Valentín",
+   "en": "The Wrong Valentine",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "2 dni v New Yorku",
+   "en": "2 Days in New York",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Môj kamarát delfín",
+   "en": "Bernie The Dolphin",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Futbal nie je žiadna veda",
+   "en": "Back of the Net",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Lee: fotografka v prvej línii",
+   "en": "Lee",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Šanca na lásku",
+   "en": "Our Take on Love",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Kevin Hart: Tvrdý oriešok 2",
+   "en": "Die Hart 2: Die Harter",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Rodinu si nevyberieš",
+   "en": "Le Sens de la famille / Family Swap",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Ja som: Céline Dion",
+   "en": "I Am: Celine Dion",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Tajomstvá Bella Vista",
+   "en": "The Secrets of Bella Vista",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Príkaz zabiť",
+   "en": "Black Warrant",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "P!nk: Všetko, čo (dosiaľ) viem",
+   "en": "P!nk: All I Know So Far",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Rodinka",
+   "en": "Rodinka",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Princezná a profesor",
+   "en": "A Royal Christmas Match",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Strieborné korčule",
+   "en": "Silver Skates",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Baby bez zábran",
+   "en": "Bottoms",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Citrónová romanca",
+   "en": "Love Under the Lemon Tree",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Láska podávaná za tepla",
+   "en": "Love Served Here",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Už teraz mi chýbaš",
+   "en": "Miss You Already",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Miliardové výkupné",
+   "en": "Take Down",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Doktor?",
+   "en": "A Good Doctor",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Len naoko",
+   "en": "Just for Showmance",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Spletenec",
+   "en": "Splice",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Bež, chlapče, bež",
+   "en": "Run Boy Run",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Rodina Addamsovcov 2",
+   "en": "The Addams Family 2",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Čarovné kráľovstvo",
+   "en": "Enchanted Kingdom 3D",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Vianočná ulička",
+   "en": "Candy Cane Lane",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Matka mi ukradla život",
+   "en": "My Mother Stole My Life",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Sin City: Ženská, pre ktorú by som vraždil",
+   "en": "Sin City: A Dame to Kill For",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Ako zmerať svet",
+   "en": "Measuring the World",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Malý princ",
+   "en": "The Little Prince",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Vianočný chvostík",
+   "en": "Christmas Tail",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Imelo ako druhá šanca",
+   "en": "Mistletoe Time Machine",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Saltburn",
+   "en": "Saltburn",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Vianočná zmluva",
+   "en": "The Christmas Contract",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Láska, lži a vražda",
+   "en": "Francesca Quinn, PI",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Pes zabijak",
+   "en": "Bullet Head",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Miloš Forman: Čo ťa nezabije…",
+   "en": "Miloš Forman: Co tě nezabije…",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Pieseň mien",
+   "en": "The Song of Names",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Zabudnutý princ",
+   "en": "Le prince oubliè",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Minna a továreň na sny",
+   "en": "Dreambuilders",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Upratovacia čata",
+   "en": "The Clean Up Crew",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Bláznivé Vianoce",
+   "en": "Christmas at Castlebury Hall",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Krycie meno Lev",
+   "en": "Le Lion",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
+  },
+  {
+   "orig": "Oheň",
+   "en": "Fire",
+   "year": "",
+   "imdb": "",
+   "ch": "JOJCinema",
+   "src": "tvprogram.online",
+   "via": "tvprogram-en"
   }
  ]
 }
