@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28",
- "source": "teleman.pl + IMDb verification",
- "count": 259,
+ "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
+ "count": 270,
  "pairs": [
   {
    "orig": "Normal",
@@ -2282,6 +2282,105 @@
    "ch": "HBO16E",
    "src": "tvprogram.online",
    "via": "source-en"
+  },
+  {
+   "orig": "Big Fish",
+   "en": "Big Fish",
+   "year": "2003",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "The Welcome Table",
+   "en": "The Welcome Table",
+   "year": "2026",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Eleanor the Great",
+   "en": "Eleanor the Great",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "The Dark Knight",
+   "en": "The Dark Knight",
+   "year": "2008",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Goodbye Christopher Robin",
+   "en": "Goodbye Christopher Robin",
+   "year": "2017",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Jack the Giant Slayer",
+   "en": "Jack the Giant Slayer",
+   "year": "2013",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Father Mother Sister Brother",
+   "en": "Father Mother Sister Brother",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Playdate",
+   "en": "Playdate",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "The Substance",
+   "en": "The Substance",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "A Real Pain",
+   "en": "A Real Pain",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Le Comte de Monte-Cristo",
+   "en": "Le Comte de Monte-Cristo",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO_CZ_11055",
+   "src": "tvprofil hbo-cz",
+   "via": "tvprofil-only"
   }
  ]
 }
