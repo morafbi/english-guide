@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28",
  "source": "teleman.pl + IMDb verification",
- "count": 338,
+ "count": 673,
  "pairs": [
   {
    "orig": "Normal",
@@ -170,55 +170,6 @@
    "src": "teleman.pl"
   },
   {
-   "orig": "Zgubiony wątek",
-   "en": "The Lost Thread",
-   "year": 2025,
-   "imdb": "",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Respekt - królowa soul",
-   "en": "Respect",
-   "year": 2021,
-   "imdb": "tt2452046",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Dziewczyna z Kolonii",
-   "en": "Cologne 75",
-   "year": "2025",
-   "imdb": "tt20414360",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Zion",
-   "en": "Zion",
-   "year": "2025",
-   "imdb": "tt30330486",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Hurikan",
-   "en": "Hurikán",
-   "year": "2024",
-   "imdb": "tt32559910",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Ave, Cezar!",
-   "en": "Hail, Caesar!",
-   "year": 2016,
-   "imdb": "tt0475290",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
-  },
-  {
    "orig": "The Office PL 6: Regan, mamy problem",
    "en": "The Office PL S06E07",
    "year": 2026,
@@ -332,95 +283,6 @@
    "src": "teleman.pl"
   },
   {
-   "orig": "Wartownicy",
-   "en": "The Sentinels",
-   "year": "2025",
-   "imdb": "tt10094546",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Minuta ciszy",
-   "en": "A Minute of Silence",
-   "year": "2022",
-   "imdb": "tt15802666",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Trigger Point: Stan zagrożenia 2",
-   "en": "Trigger Point S02",
-   "year": 2024,
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Sortownia",
-   "en": "Sortownia",
-   "year": "2023",
-   "imdb": "tt27683315",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Miasta rytm: Warszawa 1937",
-   "en": "Miasta Rytm: Warszawa 1937",
-   "year": "2023",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "David Bowie: Ostatni akt",
-   "en": "Bowie: The Final Act",
-   "year": "2025",
-   "imdb": "tt38796013",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Miłość i seks w Dubaju",
-   "en": "Love and Sex in Dubai",
-   "year": 2024,
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Miłość i seks w Korei Południowej",
-   "en": "Love and Sex in South Korea",
-   "year": 2023,
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Salwador - kraj plaż i wulkanów",
-   "en": "El Salvador - Land of Beaches and Volcanoes",
-   "year": 2024,
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "13 posterunek 2",
-   "en": "13 Posterunek",
-   "year": "1997",
-   "imdb": "tt0140774",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Porzucone konstrukcje",
-   "en": "Abandoned Engineering",
-   "year": "2016",
-   "imdb": "tt6667634",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
    "orig": "Cormoran Strike: Niespokojna krew: Part 3 (3)",
    "en": "C. B. Strike: Troubled Blood S01E03",
    "year": "2022",
@@ -442,110 +304,6 @@
    "year": "2026",
    "imdb": "",
    "ch": "CanalPlusFilm.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "O co biega? (9)",
-   "en": "O co biega? E09",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Chwile szczęścia (1)",
-   "en": "Moments of Happiness E01",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Chwile szczęścia (2)",
-   "en": "Moments of Happiness E02",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "W rytmie wolności: Miles Davis (5)",
-   "en": "W rytmie wolności: Miles Davis",
-   "year": "2020",
-   "imdb": "tt13694912",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "W rytmie wolności: Depeche Mode (6)",
-   "en": "W rytmie wolności: Depeche Mode",
-   "year": "2020",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Najniebezpieczniejsze miejsca na świecie (2)",
-   "en": "Most Dangerous Places E02",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 3 (5)",
-   "en": "Hot Roads",
-   "year": "2024",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Anglia z góry. Stadiony (4)",
-   "en": "Anglia z góry. Stadiony",
-   "year": "2026",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Łowcy tajemnic Bałtyku: Goya (8)",
-   "en": "Łowcy tajemnic Bałtyku: Goya",
-   "year": "2021",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Survivalowa rodzina (9)",
-   "en": "Survivalowa Rodzina",
-   "year": "2019",
-   "imdb": "tt11953610",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Survivalowa rodzina (10)",
-   "en": "Survivalowa Rodzina",
-   "year": "2019",
-   "imdb": "tt11953610",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Pogotowie remontowe Wieśka 4 (10)",
-   "en": "Pogotowie remontowe Wieśka",
-   "year": "2024",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Pogotowie remontowe Wieśka 4 (11)",
-   "en": "Pogotowie remontowe Wieśka",
-   "year": "2024",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
    "src": "teleman.pl"
   },
   {
@@ -1090,85 +848,6 @@
    "via": "teleman-only"
   },
   {
-   "orig": "Piękna rola",
-   "en": "Le beau rôle",
-   "year": "2024",
-   "imdb": "",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Kłamca, kłamca",
-   "en": "Liar Liar",
-   "year": "1997",
-   "imdb": "tt0119528",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Uciekające kurczaki",
-   "en": "Chicken Run",
-   "year": "2000",
-   "imdb": "tt0120630",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl"
-  },
-  {
-   "orig": "Wallace i Gromit: Klątwa królika",
-   "en": "Wallace & Gromit: The Curse of the Were-Rabbit",
-   "year": "2005",
-   "imdb": "tt0312004",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Światło, które nie gaśnie",
-   "en": "Światło, które nie gaśnie",
-   "year": "",
-   "imdb": "",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Wróbel w kominie",
-   "en": "Der Spatz im Kamin",
-   "year": "2024",
-   "imdb": "",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Chronologia wody",
-   "en": "The Chronology of Water",
-   "year": "2025",
-   "imdb": "tt8667404",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Zulu",
-   "en": "Zulu",
-   "year": "2013",
-   "imdb": "tt2249221",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Dziwak",
-   "en": "Dziwak",
-   "year": "2024",
-   "imdb": "",
-   "ch": "Cinemax2.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
    "orig": "Kawałek po kawałku",
    "en": "Piece by Piece",
    "year": "2024",
@@ -1399,240 +1078,6 @@
    "via": "identical"
   },
   {
-   "orig": "Miasta rytm: Warszawa 1937 (11)",
-   "en": "Miasta rytm: Warszawa 1937 (11)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Miasta rytm: Szczecin (3)",
-   "en": "Miasta rytm: Szczecin (3)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Cat's Eyes (1)",
-   "en": "Cat's Eye",
-   "year": "1985",
-   "imdb": "tt0088889",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Cat's Eyes (2)",
-   "en": "Cat's Eye",
-   "year": "1985",
-   "imdb": "tt0088889",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Baleary: Cztery piękne siostry (1)",
-   "en": "Baleary E01",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Baleary: Cztery piękne siostry (2)",
-   "en": "Baleary E02",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Łapu Capu Extra (11)",
-   "en": "Łapu Capu Extra E11",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Premiera: Naruto 7 (21)",
-   "en": "Premiera: Naruto 7 (21)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Premiera: Naruto 7 (22)",
-   "en": "Premiera: Naruto 7 (22)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Premiera: Naruto 7 (23)",
-   "en": "Premiera: Naruto 7 (23)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Mały Grand Hotel: Uciekający pan młody (7)",
-   "en": "Mały Grand Hotel E07",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "The Office PL 2: Dzieciaki (4)",
-   "en": "The Office PL 2: Dzieciaki (4)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "The Office PL 2: Wizyta (5)",
-   "en": "The Office PL 2: Wizyta (5)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "The Office PL 2: Kartka dla Michała (6)",
-   "en": "The Office PL S02E06",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Cat's Eyes (3)",
-   "en": "Cat's Eye",
-   "year": "1985",
-   "imdb": "tt0088889",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Cat's Eyes (4)",
-   "en": "Cat's Eye",
-   "year": "1985",
-   "imdb": "tt0088889",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Premiera: S.W.A.T. 2 (23)",
-   "en": "Premier amour",
-   "year": "2002",
-   "imdb": "tt0351586",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Premiera: S.W.A.T. 3 (1)",
-   "en": "Premier amour",
-   "year": "2002",
-   "imdb": "tt0351586",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Coldwater (1)",
-   "en": "Coldwater",
-   "year": "2025",
-   "imdb": "tt32778097",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Coldwater (2)",
-   "en": "Coldwater",
-   "year": "2025",
-   "imdb": "tt32778097",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Spartakus: Krew i piach (13)",
-   "en": "Spartacus",
-   "year": "2010",
-   "imdb": "tt1442449",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Spartakus: Bogowie areny (1)",
-   "en": "Spartacus: Gods of the Arena",
-   "year": "2011",
-   "imdb": "tt39020004",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Sortownia (5)",
-   "en": "Sortownia",
-   "year": "2023",
-   "imdb": "tt27683315",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Sortownia (6)",
-   "en": "Sortownia",
-   "year": "2023",
-   "imdb": "tt27683315",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Sortownia (7)",
-   "en": "Sortownia",
-   "year": "2023",
-   "imdb": "tt27683315",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Sortownia (8)",
-   "en": "Sortownia",
-   "year": "2023",
-   "imdb": "tt27683315",
-   "ch": "CanalPlusSeriale.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
    "orig": "Co ukrywa Elon Musk?",
    "en": "Co ukrywa Elon Musk?",
    "year": "",
@@ -1640,393 +1085,6 @@
    "ch": "CanalPlus1.pl",
    "src": "teleman.pl",
    "via": "identical"
-  },
-  {
-   "orig": "W rytmie wolności: Stevie Wonder (8)",
-   "en": "W rytmie wolności: Stevie Wonder",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Polska z góry 2: Żuławy (5)",
-   "en": "Polska z góry E05",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Polska z góry 2: Dolina Baryczy (6)",
-   "en": "Polska z góry E06",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Polska z góry 2: Biebrza (7)",
-   "en": "Polska z góry E07",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Oblężenie",
-   "en": "Siege",
-   "year": "1940",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Luca. Legenda Ferrari (1)",
-   "en": "The Red Spy",
-   "year": "2020",
-   "imdb": "tt13949854",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Luca. Legenda Ferrari (2)",
-   "en": "The Red Spy",
-   "year": "2020",
-   "imdb": "tt13949854",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Dynastia Kimów: Czas zemsty (1)",
-   "en": "Dynastia Kimów E01",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Dynastia Kimów: Czas zemsty (2)",
-   "en": "Dynastia Kimów E02",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Kwiat ośmiu gór",
-   "en": "The Eight Mountains",
-   "year": "2022",
-   "imdb": "tt14641542",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Gwadelupa. Od szczytów do głębin oceanu",
-   "en": "Gwadelupa. Od szczytów do głębin oceanu",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Świat zwierząt - rodzicielstwo (5)",
-   "en": "Świat zwierząt: rodzicielstwo E05",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Premiera: Bez końca",
-   "en": "Bez końca",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Mariinka",
-   "en": "Mariinka",
-   "year": "2026",
-   "imdb": "tt39442922",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Bojowniczki! One walczyły w getcie warszawskim",
-   "en": "Bojowniczki",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Twardzielki: Hanna Gujwan (10)",
-   "en": "Twardzielki: Hanna Gujwan (10)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "O co biega? (10)",
-   "en": "O co biega? (10)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Chwile szczęścia (3)",
-   "en": "Chwile szczęścia E03",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Chwile szczęścia (4)",
-   "en": "Chwile szczęścia E04",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "W rytmie wolności: Metallica (7)",
-   "en": "W rytmie wolności: Metallica",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlusDokument.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Anglia z góry. Stadiony (3)",
-   "en": "Anglia z góry. Stadiony (3)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Na straży (3)",
-   "en": "Na straży E03",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Zholowani: ciężarówki w opałach 7 (17)",
-   "en": "Zholowani E17",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Koleją przez świat 6 (4)",
-   "en": "Koleją przez świat E04",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Najbardziej ekstremalne miejsca na świecie 2 (2)",
-   "en": "Najbardziej ekstremalne miejsca na świecie E02",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Supersamoloty bojowe (2)",
-   "en": "Supersamoloty bojowe (2)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Niepokonany: droga na Denali",
-   "en": "Niepokonany: droga na Denali",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Kolacja z Gavinem Rossdale'em: Selma Blair (2)",
-   "en": "Kolacja z Gavinem Rossdale'em: Selma Blair (2)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Klopp: transfer stulecia",
-   "en": "Klopp: transfer stulecia",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Neymar: brazylijski numer jeden",
-   "en": "Neymar: brazylijski numer jeden",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Co poszło nie tak 5 (5)",
-   "en": "Co poszło nie tak E05",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Na krawędzi możliwości (7)",
-   "en": "Na krawędzi możliwości E07",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Na krawędzi możliwości (8)",
-   "en": "Na krawędzi możliwości E08",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "II wojna światowa w kolorze: największe bitwy: Blitzkrieg (1)",
-   "en": "WWII in Colour: Blitzkrieg E01",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Porzucona Ameryka 3 (2)",
-   "en": "Cartoon Classics - Vol. 2: 25 Favorite Cartoons - 3 Hours",
-   "year": "2017",
-   "imdb": "tt12929420",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "W trasie z Normanem Reedusem (2)",
-   "en": "W trasie z Normanem Reedusem (2)",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "identical"
-  },
-  {
-   "orig": "Furioza (3)",
-   "en": "Furious",
-   "year": "2026",
-   "imdb": "tt36303968",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Montana: na dzikiej północy (4)",
-   "en": "Montana E04",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Anglia z góry. Stadiony (5)",
-   "en": "Anglia z góry. Stadiony",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
-  },
-  {
-   "orig": "Polowanie na Hitlera (1)",
-   "en": "The Hunt for Hitler",
-   "year": "2021",
-   "imdb": "tt13967286",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Jeremy (1)",
-   "en": "Jeremy Brooks Final Aug 1 2015",
-   "year": "2015",
-   "imdb": "tt5553192",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Jeremy (2)",
-   "en": "Jérémy Ferrari: Vends 2 pièces à Beyrouth",
-   "year": "2017",
-   "imdb": "tt39281560",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "imdb-suggest"
-  },
-  {
-   "orig": "Pogotowie remontowe Wieśka 4 (12)",
-   "en": "Pogotowie remontowe Wieśka",
-   "year": "",
-   "imdb": "",
-   "ch": "CanalPlus360.pl",
-   "src": "teleman.pl",
-   "via": "teleman-only"
   },
   {
    "orig": "Bracia ze stali",
@@ -2963,6 +2021,3993 @@
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
+  },
+  {
+   "orig": "Obećanje",
+   "en": "The Promise",
+   "year": 2016,
+   "imdb": "tt4635372",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "David",
+   "en": "David",
+   "year": 2025,
+   "imdb": "",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Nož u leđa",
+   "en": "Knives Out",
+   "year": 2019,
+   "imdb": "tt8941698",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Lovci na blago: Tragom Keopsa",
+   "en": "Treasure Hunters: On the Tracks of Khufu",
+   "year": 2025,
+   "imdb": "tt34482468",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Legende u Vegasu",
+   "en": "Last Vegas",
+   "year": 2013,
+   "imdb": "tt799280",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Čudovišta iz olovke",
+   "en": "Monsters from the Sketchbook",
+   "year": 2024,
+   "imdb": "",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Pad Apolona, ep. 8",
+   "en": "Pad Apolona E08",
+   "year": "",
+   "imdb": "",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Nürnberg",
+   "en": "Nuremberg",
+   "year": 2025,
+   "imdb": "tt29567915",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Crna kutija leta 298",
+   "en": "Black Box",
+   "year": 2026,
+   "imdb": "tt32315584",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Vrana",
+   "en": "The Crow",
+   "year": 2024,
+   "imdb": "tt1340094",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Prisutnost",
+   "en": "Presence",
+   "year": 2024,
+   "imdb": "tt28249919",
+   "ch": "CineStarP1",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Šavko i čudovišna družina",
+   "en": "Stitch Head",
+   "year": 2025,
+   "imdb": "tt26720001",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Čovjek koji donosi kišu",
+   "en": "Let It Rain",
+   "year": 2025,
+   "imdb": "tt34250056",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Pjesma grbavog kita",
+   "en": "The Last Whale Singer",
+   "year": 2025,
+   "imdb": "tt13518550",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Reagan",
+   "en": "Reagan",
+   "year": 2024,
+   "imdb": "tt2140543",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Bijeg iz Gulaga",
+   "en": "The Way Back",
+   "year": 2010,
+   "imdb": "tt1023114",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Ispod zvijezda",
+   "en": "To the Stars",
+   "year": 2019,
+   "imdb": "",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Moonfall",
+   "en": "Moonfall",
+   "year": 2022,
+   "imdb": "tt5834426",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Majstori iluzije 3: Sad me vidiš, sad me ne vidiš",
+   "en": "Now You See Me: Now You Don't",
+   "year": 2025,
+   "imdb": "tt26744748",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Tragovi u snijegu",
+   "en": "Wind River",
+   "year": 2017,
+   "imdb": "tt5362988",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Nešto je u moru",
+   "en": "Something in the Water",
+   "year": 2024,
+   "imdb": "tt22863968",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Djevojka u vlaku",
+   "en": "The Girl on the Train",
+   "year": 2016,
+   "imdb": "tt5500218",
+   "ch": "CineStarP2",
+   "src": "cinestartvchannels.hr",
+   "via": "cinestar-verify"
+  },
+  {
+   "orig": "Majčinstvo",
+   "en": "Salve Maria",
+   "year": "2024",
+   "imdb": "tt21920688",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pozlaćeno Doba",
+   "en": "The Gilded Age",
+   "year": "2022",
+   "imdb": "tt4406178",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Društvena Mreža",
+   "en": "The Social Network",
+   "year": "2010",
+   "imdb": "tt1285016",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tajna Kraljevskog Božića",
+   "en": "A Royal Christmas Secret",
+   "year": "2026",
+   "imdb": "tt37345055",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Amanet 2: Testament",
+   "en": "The Will",
+   "year": "2025",
+   "imdb": "tt31548844",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter I Kamen Mudraca",
+   "en": "Harry Potter and the Philosopher's Stone",
+   "year": "2001",
+   "imdb": "tt0241527",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter I Odaja Tajni",
+   "en": "Harry Potter and the Chamber of Secrets",
+   "year": "2002",
+   "imdb": "tt0295297",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Blok 5",
+   "en": "Block 5",
+   "year": "2024",
+   "imdb": "tt31990054",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Milijun Minuta",
+   "en": "A Million Minutes",
+   "year": "2024",
+   "imdb": "tt28618089",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Spider Man: Put Bez Povratka",
+   "en": "Spider-Man: No Way Home",
+   "year": "2021",
+   "imdb": "tt10872600",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Američki Talac",
+   "en": "American Hostage",
+   "year": "2026",
+   "imdb": "tt30051064",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tajni Agent",
+   "en": "The Secret Agent",
+   "year": "2025",
+   "imdb": "tt27847051",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tko Preživi, Pričat Će",
+   "en": "A Million Ways to Die in the West",
+   "year": "2014",
+   "imdb": "tt2557490",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "M3gan",
+   "en": "M3GAN",
+   "year": "2022",
+   "imdb": "tt8760708",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Duh Lorda Farquaada",
+   "en": "Shrek 3-D",
+   "year": "2004",
+   "imdb": "tt0360985",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Rode",
+   "en": "Storks",
+   "year": "2016",
+   "imdb": "tt4624424",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter I Zatočenik Azkabana",
+   "en": "Harry Potter and the Prisoner of Azkaban",
+   "year": "2004",
+   "imdb": "tt0304141",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter I Plameni Pehar",
+   "en": "Harry Potter and the Goblet of Fire",
+   "year": "2005",
+   "imdb": "tt0330373",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pregled Proteklog Tjedna S Johnom Oliverom",
+   "en": "Pregled Proteklog Tjedna S Johnom Oliverom",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Proslave I Prijatelji",
+   "en": "Long Story Short",
+   "year": "2025",
+   "imdb": "tt33350035",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tata Je Glavni",
+   "en": "The Breadwinner",
+   "year": "2026",
+   "imdb": "tt34459219",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Komičari",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tuđinka: Krv Moje Krvi",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mumija: Film Leeja Cronina",
+   "en": "Lee Cronin's The Mummy",
+   "year": "2026",
+   "imdb": "tt32612507",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Igraj Prljavo",
+   "en": "Play Dirty",
+   "year": "2025",
+   "imdb": "tt18392014",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sisu",
+   "en": "Sisu",
+   "year": "2022",
+   "imdb": "tt14846026",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Na Vrhu",
+   "en": "Mountainhead",
+   "year": "2025",
+   "imdb": "tt35396529",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter I Red Feniksa",
+   "en": "Harry Potter and the Order of the Phoenix",
+   "year": "2007",
+   "imdb": "tt0373889",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter I Princ Miješane Krvi",
+   "en": "Harry Potter and the Half-Blood Prince",
+   "year": "2009",
+   "imdb": "tt0417741",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Spider Man: Putovanje Kroz Spider Svijet",
+   "en": "Spider-Man: Across the Spider-Verse",
+   "year": "2023",
+   "imdb": "tt9362722",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Smrt Jednog Glumca",
+   "en": "Death of a Comedian",
+   "year": "2025",
+   "imdb": "tt22014400",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zbogom, Christopher Robin",
+   "en": "Goodbye Christopher Robin",
+   "year": "2017",
+   "imdb": "tt1653665",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tate U Akciji",
+   "en": "Playdate",
+   "year": "2025",
+   "imdb": "tt31425731",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Posljednji Zaron",
+   "en": "Last Swim",
+   "year": "2025",
+   "imdb": "tt30918821",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sjevernjak",
+   "en": "The Northman",
+   "year": "2022",
+   "imdb": "tt11138512",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sisu: Put Do Osvete",
+   "en": "Sisu: Road to Revenge",
+   "year": "2025",
+   "imdb": "tt31844586",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Grad Lopova",
+   "en": "The Town",
+   "year": "2010",
+   "imdb": "tt0840361",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Andrea Bocelli: Zato Što Vjerujem",
+   "en": "Andrea Bocelli: Because I Believe",
+   "year": "2025",
+   "imdb": "tt28756343",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter I Darovi Smrti. Dio",
+   "en": "Harry Potter and the Deathly Hallows: Part 2",
+   "year": "2011",
+   "imdb": "tt1201607",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hollywood: Na Snimanju",
+   "en": "Hollywood: Na Snimanju",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Dobro Došli U Marwen",
+   "en": "Welcome to Marwen",
+   "year": "2018",
+   "imdb": "tt3289724",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Arene",
+   "en": "Arenas",
+   "year": "2025",
+   "imdb": "tt29942429",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kaskader",
+   "en": "The Fall Guy",
+   "year": "2024",
+   "imdb": "tt1684562",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Dodir",
+   "en": "Touch",
+   "year": "2024",
+   "imdb": "tt23468836",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sos Telefon",
+   "en": "Sos Telefon",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kukavica",
+   "en": "Cuckoo",
+   "year": "2024",
+   "imdb": "tt12349832",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "O, Bok",
+   "en": "Oh, Hi!",
+   "year": "2025",
+   "imdb": "tt33292655",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Srebrna Zvijezda",
+   "en": "Silver Star",
+   "year": "2025",
+   "imdb": "tt8980622",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Računovođa 2",
+   "en": "The Accountant²",
+   "year": "2025",
+   "imdb": "tt7068946",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kraljica Ringa",
+   "en": "Queen of the Ring",
+   "year": "2025",
+   "imdb": "tt28070202",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Čudesne Zvijeri: Grindelwaldova Zlodjela",
+   "en": "Fantastic Beasts: The Crimes of Grindelwald",
+   "year": "2018",
+   "imdb": "tt4123430",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Božić S Tesarom",
+   "en": "A Carpenter Christmas Romance",
+   "year": "2024",
+   "imdb": "tt32481874",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Najveći Showman",
+   "en": "The Greatest Showman",
+   "year": "2017",
+   "imdb": "tt1485796",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Teorija Velikog Praska",
+   "en": "The Big Bang Theory",
+   "year": "2007",
+   "imdb": "tt0898266",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Crveni",
+   "en": "Red One",
+   "year": "2024",
+   "imdb": "tt14948432",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Supergirl",
+   "en": "Supergirl",
+   "year": "2026",
+   "imdb": "tt8814476",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Američka Priča",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Victor Frankenstein",
+   "en": "Victor Frankenstein",
+   "year": "2015",
+   "imdb": "tt1976009",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Revolveraši",
+   "en": "Gunslingers",
+   "year": "2025",
+   "imdb": "tt24850708",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Znam Što Si Radila Prošlog Ljeta",
+   "en": "I Know What You Did Last Summer",
+   "year": "2025",
+   "imdb": "tt4045450",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zvijer Iznutra",
+   "en": "The Beast Within",
+   "year": "2024",
+   "imdb": "tt14539318",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vozač",
+   "en": "Baby Driver",
+   "year": "2017",
+   "imdb": "tt3890160",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pogodi Tko Dolazi Na Večeru",
+   "en": "Guess Who",
+   "year": "2005",
+   "imdb": "tt0372237",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zlato Za Gotovinu",
+   "en": "Cash for Gold",
+   "year": "2024",
+   "imdb": "tt8609504",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ljetna Škola",
+   "en": "Ljetna Škola",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Lutka",
+   "en": "The Doll",
+   "year": "2026",
+   "imdb": "tt36749000",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "U Parku Jane Austen",
+   "en": "Austenland",
+   "year": "2013",
+   "imdb": "tt1985019",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Njezina Slika",
+   "en": "A Picture of Her",
+   "year": "2023",
+   "imdb": "tt26593219",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pjevam U Snovima",
+   "en": "Singing in My Sleep",
+   "year": "2025",
+   "imdb": "tt16341624",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Požari",
+   "en": "The Fires",
+   "year": "2025",
+   "imdb": "tt31272500",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Oprosti, Ljubavi",
+   "en": "Sorry, Baby",
+   "year": "2025",
+   "imdb": "tt32843349",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nezaboravno Ljeto",
+   "en": "Snack Shack",
+   "year": "2024",
+   "imdb": "tt22004344",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Creed: Legenda Je Rođena",
+   "en": "Creed",
+   "year": "2015",
+   "imdb": "tt3076658",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Prvak",
+   "en": "Last Routine",
+   "year": "2026",
+   "imdb": "tt34861373",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Noa",
+   "en": "Noah",
+   "year": "2014",
+   "imdb": "tt1959490",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ona",
+   "en": "Her",
+   "year": "2013",
+   "imdb": "tt1798709",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Imaginarni Prijatelji",
+   "en": "IF",
+   "year": "2024",
+   "imdb": "tt11152168",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Moraš Vjerovati",
+   "en": "You Gotta Believe",
+   "year": "2024",
+   "imdb": "tt15685360",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Radna Skupina",
+   "en": "Task",
+   "year": "2025",
+   "imdb": "tt28013708",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Posljednji Dani",
+   "en": "Running on Empty",
+   "year": "2024",
+   "imdb": "tt21045564",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kraljevi Kvarta",
+   "en": "Street Kings",
+   "year": "2008",
+   "imdb": "tt0421073",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Creed 2",
+   "en": "Creed II",
+   "year": "2018",
+   "imdb": "tt6343314",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ulica Noćnih Mora",
+   "en": "Nightmare Alley",
+   "year": "2021",
+   "imdb": "tt7740496",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mjesto Tišine: Dan Prvi",
+   "en": "A Quiet Place: Day One",
+   "year": "2024",
+   "imdb": "tt13433802",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kroz Oscarove Oči",
+   "en": "Camera",
+   "year": "2024",
+   "imdb": "tt27516178",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tvorac",
+   "en": "The Creator",
+   "year": "2023",
+   "imdb": "tt11858890",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Queen U Montrealu",
+   "en": "We Will Rock You",
+   "year": "1982",
+   "imdb": "tt0084892",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Propali Hitmejker",
+   "en": "No Hit Wonder",
+   "year": "2025",
+   "imdb": "tt36987599",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Božić Pod Reflektorima",
+   "en": "Christmas in the Spotlight",
+   "year": "2024",
+   "imdb": "tt33338383",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Noćna Kuja",
+   "en": "Nightbitch",
+   "year": "2024",
+   "imdb": "tt12810074",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Creed 3",
+   "en": "Creed III",
+   "year": "2023",
+   "imdb": "tt11145118",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Bajkeri",
+   "en": "The Bikeriders",
+   "year": "2024",
+   "imdb": "tt21454134",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jedna Bitka Za Drugom",
+   "en": "One Battle After Another",
+   "year": "2025",
+   "imdb": "tt30144839",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Dtf St. Louis",
+   "en": "DTF St. Louis",
+   "year": "2026",
+   "imdb": "tt34385331",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Bliski Odnosi",
+   "en": "Closer",
+   "year": "2004",
+   "imdb": "tt0376541",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Predsjednički Kandidat",
+   "en": "Up in the Air",
+   "year": "2009",
+   "imdb": "tt1193138",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Problemist",
+   "en": "Problemista",
+   "year": "2024",
+   "imdb": "tt15078804",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Prijatelji",
+   "en": "Friends",
+   "year": "1994",
+   "imdb": "tt0108778",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mačak U Čizmama",
+   "en": "Puss in Boots",
+   "year": "2011",
+   "imdb": "tt0448694",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mačak U Čizmama: Posljednja Želja",
+   "en": "Puss in Boots: The Last Wish",
+   "year": "2022",
+   "imdb": "tt3915174",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kralj Arthur: Legenda O Maču",
+   "en": "King Arthur: Legend of the Sword",
+   "year": "2017",
+   "imdb": "tt1972591",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mamurluk",
+   "en": "The Hangover",
+   "year": "2009",
+   "imdb": "tt1119646",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Svita",
+   "en": "Entourage",
+   "year": "2015",
+   "imdb": "tt1674771",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Obitelj Soprano",
+   "en": "The Sopranos",
+   "year": "1999",
+   "imdb": "tt0141842",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Privilegirani",
+   "en": "Privilegirani",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Posljednja Pošiljka",
+   "en": "The Pickup",
+   "year": "2025",
+   "imdb": "tt30445556",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Christy",
+   "en": "Christy",
+   "year": "2025",
+   "imdb": "tt32263650",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ukleti Muzej: Pakleni Cirkus",
+   "en": "The Haunted Museum: 3 Ring Inferno",
+   "year": "2022",
+   "imdb": "tt16161744",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Najbolje Što Možeš",
+   "en": "The Best You Can",
+   "year": "2025",
+   "imdb": "tt30150769",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Moj Teniski Velemajstor",
+   "en": "My Tennis Maestro",
+   "year": "2025",
+   "imdb": "tt5179884",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Lov Na Divljake",
+   "en": "Hunt for the Wilderpeople",
+   "year": "2016",
+   "imdb": "tt4698684",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Srdačno Ste Pozvani",
+   "en": "You're Cordially Invited",
+   "year": "2025",
+   "imdb": "tt21227864",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mrgud Se Zaljubio",
+   "en": "Long Good Thursday",
+   "year": "2024",
+   "imdb": "tt29048536",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jumanji: Dobro Došli U Džunglu",
+   "en": "Jumanji: Welcome to the Jungle",
+   "year": "2017",
+   "imdb": "tt2283362",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mamurluk 2",
+   "en": "The Hangover Part II",
+   "year": "2011",
+   "imdb": "tt1411697",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "28 Dana Kasnije",
+   "en": "28 Days Later",
+   "year": "2002",
+   "imdb": "tt0289043",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ne Diši",
+   "en": "Don't Breathe",
+   "year": "2016",
+   "imdb": "tt4160708",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Bez Prečaca",
+   "en": "Bez Prečaca",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Obitelj Miller",
+   "en": "We're the Millers",
+   "year": "2013",
+   "imdb": "tt1723121",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "One To One: John &amp; Yoko",
+   "en": "One to One: John & Yoko",
+   "year": "2025",
+   "imdb": "tt33029955",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jane Austen Mi Je Uništila Život",
+   "en": "Jane Austen Wrecked My Life",
+   "year": "2025",
+   "imdb": "tt31112509",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Loši Momci",
+   "en": "The Bad Guys",
+   "year": "2022",
+   "imdb": "tt8115900",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sentimentalna Vrijednost",
+   "en": "Sentimental Value",
+   "year": "2025",
+   "imdb": "tt27714581",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sunshine",
+   "en": "Sunshine",
+   "year": "2007",
+   "imdb": "tt0448134",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mamurluk 3",
+   "en": "The Hangover Part III",
+   "year": "2013",
+   "imdb": "tt1951261",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Industrija",
+   "en": "Industrija",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vruće Suparništvo",
+   "en": "Heated Rivalry",
+   "year": "2025",
+   "imdb": "tt35495073",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "28 Tjedana Poslije",
+   "en": "28 Weeks Later",
+   "year": "2007",
+   "imdb": "tt0463854",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ne Diši 2",
+   "en": "Don't Breathe 2",
+   "year": "2021",
+   "imdb": "tt6246322",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "The Murder Of Grace Millane: A Faking It Special",
+   "en": "The Murder Of Grace Millane: A Faking It Special",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pirati! Banda Nepoželjnih",
+   "en": "The Pirates! In an Adventure with Scientists!",
+   "year": "2012",
+   "imdb": "tt1430626",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Avenija Divova",
+   "en": "The Optimist",
+   "year": "2026",
+   "imdb": "tt27803347",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Karate Kid: Legende",
+   "en": "Karate Kid: Legends",
+   "year": "2025",
+   "imdb": "tt1674782",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Igrač Broj 1",
+   "en": "Ready Player One",
+   "year": "2018",
+   "imdb": "tt1677720",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Stvarna Bol",
+   "en": "A Real Pain",
+   "year": "2024",
+   "imdb": "tt21823606",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Anakonda",
+   "en": "Anaconda",
+   "year": "2025",
+   "imdb": "tt33244668",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Oobah: Prijevare Za Bolje Sutra",
+   "en": "Oobah: Prijevare Za Bolje Sutra",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "28 Godina Kasnije",
+   "en": "28 Years Later",
+   "year": "2025",
+   "imdb": "tt10548174",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "28 Godina Kasnije 2.dio: Hram Lubanja",
+   "en": "28 Years Later: The Bone Temple",
+   "year": "2026",
+   "imdb": "tt32141377",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Žica",
+   "en": "The Wire",
+   "year": "2002",
+   "imdb": "tt0306414",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Bolje Ne Može",
+   "en": "As Good as It Gets",
+   "year": "1997",
+   "imdb": "tt0119822",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "American Made",
+   "en": "American Made",
+   "year": "2017",
+   "imdb": "tt3532216",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ime",
+   "en": "What's in a Name",
+   "year": "2012",
+   "imdb": "tt2179121",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nevidljiva Borba",
+   "en": "The Invisible Fight",
+   "year": "2023",
+   "imdb": "tt20420790",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Za Ljude U Nevolji",
+   "en": "For People in Trouble",
+   "year": "2023",
+   "imdb": "tt23158470",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zimski Limuni",
+   "en": "Winter Lemons",
+   "year": "2023",
+   "imdb": "tt26903181",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Us Palmese",
+   "en": "U.S. Palmese",
+   "year": "2025",
+   "imdb": "tt27614382",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zajedljivi Susjed",
+   "en": "Next Door",
+   "year": "2021",
+   "imdb": "tt11080676",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Terminator: Genisys",
+   "en": "Terminator Genisys",
+   "year": "2015",
+   "imdb": "tt1340138",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jastog",
+   "en": "The Lobster",
+   "year": "2015",
+   "imdb": "tt3464902",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vikend",
+   "en": "The Weekend",
+   "year": "2024",
+   "imdb": "tt32151255",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kišni Čovjek",
+   "en": "Rain Man",
+   "year": "1988",
+   "imdb": "tt0095953",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mješanka",
+   "en": "Hafekasi",
+   "year": "2023",
+   "imdb": "tt27609396",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Medeni Mjesec",
+   "en": "Honeymoon",
+   "year": "2025",
+   "imdb": "tt31039377",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Južnjačke Kronike",
+   "en": "Južnjačke Kronike",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sve Što Jesi",
+   "en": "Every You Every Me",
+   "year": "2024",
+   "imdb": "tt29102244",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vruće Mlijeko",
+   "en": "Hot Milk",
+   "year": "2025",
+   "imdb": "tt17538632",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Rođeni Ubojice",
+   "en": "Natural Born Killers",
+   "year": "1994",
+   "imdb": "tt0110632",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zatvorenik",
+   "en": "Wasteman",
+   "year": "2026",
+   "imdb": "tt29028515",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Westhampton",
+   "en": "Westhampton",
+   "year": "2026",
+   "imdb": "tt8760450",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Republika Učenjaka",
+   "en": "Egghead Republic",
+   "year": "2025",
+   "imdb": "tt26749593",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Oslobodite Kokoši",
+   "en": "Free the Chickens",
+   "year": "2024",
+   "imdb": "tt32600901",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pustolovine U Talijanskom Stilu 2",
+   "en": "Adventures Italian Style",
+   "year": "2020",
+   "imdb": "tt11157186",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Flavia",
+   "en": "Flavia",
+   "year": "2026",
+   "imdb": "tt11662534",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Očevi",
+   "en": "Breaking Walls",
+   "year": "2025",
+   "imdb": "tt22185974",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Čovjek Koji Je Vidio Medvjeda",
+   "en": "The Man Who Saw the Bear",
+   "year": "2025",
+   "imdb": "tt36364025",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Gluha",
+   "en": "Deaf",
+   "year": "2025",
+   "imdb": "tt26923797",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Od Ožujka Do Svibnja",
+   "en": "March to May",
+   "year": "2024",
+   "imdb": "tt32478174",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Steve Jobs",
+   "en": "Steve Jobs",
+   "year": "2015",
+   "imdb": "tt2080374",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ex Machina",
+   "en": "Ex Machina",
+   "year": "2015",
+   "imdb": "tt0470752",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Peraja",
+   "en": "Peraja",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Malu",
+   "en": "Malu",
+   "year": "2024",
+   "imdb": "tt28500076",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Thinestra",
+   "en": "Thinestra",
+   "year": "2026",
+   "imdb": "tt29720283",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Carissa",
+   "en": "Carissa",
+   "year": "2025",
+   "imdb": "tt28522108",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Njemačka",
+   "en": "Alemania",
+   "year": "2024",
+   "imdb": "tt15475516",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Čekanje",
+   "en": "Doprovázení",
+   "year": "2024",
+   "imdb": "tt35261508",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Banda Amazonki",
+   "en": "Unsubmissives",
+   "year": "2025",
+   "imdb": "tt34477899",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nebo U Listopadu",
+   "en": "October Sky",
+   "year": "1999",
+   "imdb": "tt0132477",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Unutarnje Boje",
+   "en": "The Colors Within",
+   "year": "2024",
+   "imdb": "tt23951384",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Oči Širom Zatvorene",
+   "en": "Eyes Wide Shut",
+   "year": "1999",
+   "imdb": "tt0120663",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Bilo Jednom U Gazi",
+   "en": "Once Upon a Time in Gaza",
+   "year": "2025",
+   "imdb": "tt34734841",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Dvije Zlatne Žene",
+   "en": "Two Women",
+   "year": "2025",
+   "imdb": "tt31066723",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Troje",
+   "en": "Throuple",
+   "year": "2026",
+   "imdb": "tt16985868",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tri Dana Pecanja",
+   "en": "Three Days of Fish",
+   "year": "2025",
+   "imdb": "tt27999621",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Trijumf",
+   "en": "Triumph",
+   "year": "2024",
+   "imdb": "tt21905244",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Dok Nas Jackpot Ne Rastavi",
+   "en": "What Happens in Vegas",
+   "year": "2008",
+   "imdb": "tt1033643",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Prije Zaborava",
+   "en": "Before We Forget",
+   "year": "2025",
+   "imdb": "tt17499100",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Drugi Život",
+   "en": "A Second Life",
+   "year": "2026",
+   "imdb": "tt36591115",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sve Dok Smo Zajedno",
+   "en": "Hunting & Gathering",
+   "year": "2007",
+   "imdb": "tt0792965",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Predsjednikova Torta",
+   "en": "The President's Cake",
+   "year": "2026",
+   "imdb": "tt36580119",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Licem U Lice",
+   "en": "Josephine",
+   "year": "2021",
+   "imdb": "tt8422726",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Veliko Ništa",
+   "en": "Big Nothing",
+   "year": "2006",
+   "imdb": "tt0488085",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Transformers: Doba Izumiranja",
+   "en": "Transformers: Age of Extinction",
+   "year": "2014",
+   "imdb": "tt2109248",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Uključi Me",
+   "en": "Turn Me On",
+   "year": "2024",
+   "imdb": "tt18161082",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Imperij",
+   "en": "The Empire",
+   "year": "2024",
+   "imdb": "tt17375596",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ići Kući Plivajući",
+   "en": "Swimming Home",
+   "year": "2024",
+   "imdb": "tt10225378",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Julian",
+   "en": "Julian",
+   "year": "2025",
+   "imdb": "tt13597298",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "3 Mwh",
+   "en": "3 Mwh",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Bob Dylan: Potpuni Neznanac",
+   "en": "A Complete Unknown",
+   "year": "2024",
+   "imdb": "tt11563598",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Da Vincijev Kod",
+   "en": "The Da Vinci Code",
+   "year": "2006",
+   "imdb": "tt0382625",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Otrovana Ljubav",
+   "en": "Poison",
+   "year": "2024",
+   "imdb": "tt3594464",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kad Jaganjci Utihnu",
+   "en": "The Silence of the Lambs",
+   "year": "1991",
+   "imdb": "tt0102926",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pjesnik",
+   "en": "A Poet",
+   "year": "2025",
+   "imdb": "tt36544524",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Povratnik",
+   "en": "The Revenant",
+   "year": "2015",
+   "imdb": "tt1663202",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ulovljen",
+   "en": "The Capture",
+   "year": "2024",
+   "imdb": "tt31828781",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Čovjek Magnet",
+   "en": "The Magnet Man",
+   "year": "2024",
+   "imdb": "tt7730376",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kroz Stijene I Oblake",
+   "en": "Through Rocks and Clouds",
+   "year": "2024",
+   "imdb": "tt30970632",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vrijedan Mladi Židov",
+   "en": "A Nice Jewish Boy",
+   "year": "2024",
+   "imdb": "tt16160544",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Interstellar",
+   "en": "Interstellar",
+   "year": "2014",
+   "imdb": "tt0816692",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Norah",
+   "en": "Norah",
+   "year": "2024",
+   "imdb": "tt9376490",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Moje Mjesto Je Ovdje",
+   "en": "My Place is Here",
+   "year": "2024",
+   "imdb": "tt11771316",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Respect",
+   "en": "Respect",
+   "year": "2021",
+   "imdb": "tt2452150",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tajanstveni Pogled Plamenca",
+   "en": "The Mysterious Gaze of the Flamingo",
+   "year": "2025",
+   "imdb": "tt22237964",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Osam",
+   "en": "8",
+   "year": "2025",
+   "imdb": "tt31419483",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mozzarella",
+   "en": "'A Muzzarell'",
+   "year": "2024",
+   "imdb": "tt29924763",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Na Rubu",
+   "en": "Outerlands",
+   "year": "2025",
+   "imdb": "tt35319790",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Samo Nekoliko Dana",
+   "en": "Just a Couple of Days",
+   "year": "2024",
+   "imdb": "tt30309698",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Noć I Dan",
+   "en": "Knight and Day",
+   "year": "2010",
+   "imdb": "tt1013743",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pikseli",
+   "en": "Pixels",
+   "year": "2015",
+   "imdb": "tt2120120",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tenet",
+   "en": "Tenet",
+   "year": "2020",
+   "imdb": "tt6723592",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tornado",
+   "en": "Tornado",
+   "year": "2025",
+   "imdb": "tt27721490",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "40 Jutara",
+   "en": "40 Acres",
+   "year": "2025",
+   "imdb": "tt29634843",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nebrušeni Dijamant",
+   "en": "Wild Diamond",
+   "year": "2024",
+   "imdb": "tt28319139",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nepřivolávej nic zlého",
+   "en": "Speak No Evil",
+   "year": "2024",
+   "imdb": "tt27534307",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pozlacený věk IV.",
+   "en": "Pozlacený věk IV.",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sociální síť",
+   "en": "The Social Network",
+   "year": "2010",
+   "imdb": "tt1285016",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Petr Pan",
+   "en": "Peter Pan",
+   "year": "2003",
+   "imdb": "tt0316396",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "P.S. Miluji Tě",
+   "en": "P.S. I Love You",
+   "year": "2007",
+   "imdb": "tt0431308",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter a Kámen mudrců",
+   "en": "Harry Potter and the Philosopher's Stone",
+   "year": "2001",
+   "imdb": "tt0241527",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter a tajemná komnata",
+   "en": "Harry Potter and the Chamber of Secrets",
+   "year": "2002",
+   "imdb": "tt0295297",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Před kamerou XXIII.",
+   "en": "Před kamerou XXIII.",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zataženo, občas trakaře",
+   "en": "Cloudy with a Chance of Meatballs",
+   "year": "2009",
+   "imdb": "tt0844471",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zataženo, občas trakaře 2",
+   "en": "Cloudy with a Chance of Meatballs 2",
+   "year": "2013",
+   "imdb": "tt1985966",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Opravdová bolest",
+   "en": "A Real Pain",
+   "year": "2024",
+   "imdb": "tt21823606",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Rukojmí v přímém přenosu",
+   "en": "American Hostage",
+   "year": "2026",
+   "imdb": "tt30051064",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tajný agent",
+   "en": "The Secret Agent",
+   "year": "2025",
+   "imdb": "tt27847051",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Město",
+   "en": "The Town",
+   "year": "2010",
+   "imdb": "tt0840361",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Birth/Rebirth",
+   "en": "Birth/Rebirth",
+   "year": "2023",
+   "imdb": "tt9048804",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nightbitch",
+   "en": "Nightbitch",
+   "year": "2024",
+   "imdb": "tt12810074",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Spider-Man - Napříč paralelními světy",
+   "en": "Spider-Man: Across the Spider-Verse",
+   "year": "2023",
+   "imdb": "tt9362722",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter a vězeň z Azkabanu",
+   "en": "Harry Potter and the Prisoner of Azkaban",
+   "year": "2004",
+   "imdb": "tt0304141",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter a Ohnivý pohár",
+   "en": "Harry Potter and the Goblet of Fire",
+   "year": "2005",
+   "imdb": "tt0330373",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "John Oliver",
+   "en": "Last Week Tonight with John Oliver",
+   "year": "2014",
+   "imdb": "tt3530232",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Wolfgang - Neobyčejný příběh",
+   "en": "Wolfgang",
+   "year": "2025",
+   "imdb": "tt32676674",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Parachute",
+   "en": "Parachute",
+   "year": "2024",
+   "imdb": "tt21057800",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Stále v kurzu V.",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Cizinka",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hrabě Monte Christo",
+   "en": "The Count of Monte Cristo",
+   "year": "2024",
+   "imdb": "tt26446278",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Seveřan",
+   "en": "The Northman",
+   "year": "2022",
+   "imdb": "tt11138512",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jedna bitva za druhou",
+   "en": "One Battle After Another",
+   "year": "2025",
+   "imdb": "tt30144839",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Neberte nám hřiště!",
+   "en": "Block 5",
+   "year": "2024",
+   "imdb": "tt31990054",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sbohem Kryštůfku Robine",
+   "en": "Goodbye Christopher Robin",
+   "year": "2017",
+   "imdb": "tt1653665",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter a Fénixův řád",
+   "en": "Harry Potter and the Order of the Phoenix",
+   "year": "2007",
+   "imdb": "tt0373889",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter a Princ dvojí krve",
+   "en": "Harry Potter and the Half-Blood Prince",
+   "year": "2009",
+   "imdb": "tt0417741",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sčítání",
+   "en": "Addition",
+   "year": "2026",
+   "imdb": "tt27722524",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kaskadér",
+   "en": "The Fall Guy",
+   "year": "2024",
+   "imdb": "tt1684562",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Duna",
+   "en": "Dune",
+   "year": "2021",
+   "imdb": "tt1160419",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jdeme si hrát",
+   "en": "Playdate",
+   "year": "2025",
+   "imdb": "tt31425731",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Lee Cronin - Mumie",
+   "en": "Lee Cronin's The Mummy",
+   "year": "2026",
+   "imdb": "tt32612507",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "S větrem o závod",
+   "en": "On Swift Horses",
+   "year": "2025",
+   "imdb": "tt15042300",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Potomci lidí",
+   "en": "Children of Men",
+   "year": "2006",
+   "imdb": "tt0206634",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Poslední Vermeer",
+   "en": "The Last Vermeer",
+   "year": "2019",
+   "imdb": "tt8337320",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nejlepší z nejlepších - GOAT",
+   "en": "GOAT",
+   "year": "2026",
+   "imdb": "tt27613895",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Harry Potter a Relikvie smrti",
+   "en": "Harry Potter and the Deathly Hallows: Part 2",
+   "year": "2011",
+   "imdb": "tt1201607",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pan Popper a jeho tučňáci",
+   "en": "Mr. Popper's Penguins",
+   "year": "2011",
+   "imdb": "tt1396218",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mountainhead",
+   "en": "Mountainhead",
+   "year": "2025",
+   "imdb": "tt35396529",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Duna - Část druhá",
+   "en": "Dune: Part Two",
+   "year": "2024",
+   "imdb": "tt15239678",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Dotek",
+   "en": "Touch",
+   "year": "2024",
+   "imdb": "tt23468836",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hotline",
+   "en": "Holiday Hotline",
+   "year": "2023",
+   "imdb": "tt29499210",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Milost",
+   "en": "La Grazia",
+   "year": "2025",
+   "imdb": "tt34886821",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zúčtování 2",
+   "en": "The Accountant²",
+   "year": "2025",
+   "imdb": "tt7068946",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Královna ringu",
+   "en": "Queen of the Ring",
+   "year": "2025",
+   "imdb": "tt28070202",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Fantastická zvířata",
+   "en": "Fantastic Beasts: The Crimes of Grindelwald",
+   "year": "2018",
+   "imdb": "tt4123430",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vánoce na hřebíku",
+   "en": "A Carpenter Christmas Romance",
+   "year": "2024",
+   "imdb": "tt32481874",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Největší showman",
+   "en": "The Greatest Showman",
+   "year": "2017",
+   "imdb": "tt1485796",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Teorie velkého třesku III.",
+   "en": "The Big Bang Theory",
+   "year": "2007",
+   "imdb": "tt0898266",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Red One",
+   "en": "Red One",
+   "year": "2024",
+   "imdb": "tt14948432",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Fotbalový talent VIII.",
+   "en": "Fotbalový talent VIII.",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Viktor Frankenstein",
+   "en": "Victor Frankenstein",
+   "year": "2015",
+   "imdb": "tt1976009",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pistolníci",
+   "en": "Gunslingers",
+   "year": "2025",
+   "imdb": "tt24850708",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tajemství loňského léta",
+   "en": "I Know What You Did Last Summer",
+   "year": "1997",
+   "imdb": "tt0119345",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nestvůra",
+   "en": "The Beast Within",
+   "year": "2024",
+   "imdb": "tt14539318",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Baby Driver",
+   "en": "Baby Driver",
+   "year": "2017",
+   "imdb": "tt3890160",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hádej kdo?",
+   "en": "Guess Who",
+   "year": "2005",
+   "imdb": "tt0372237",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Výkup zlata",
+   "en": "Cash for Gold",
+   "year": "2024",
+   "imdb": "tt8609504",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Letní škola, 2001",
+   "en": "Summer School, 2001",
+   "year": "2025",
+   "imdb": "tt37534718",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Panenka",
+   "en": "Panenka",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "V zemi Jane Austenové",
+   "en": "Austenland",
+   "year": "2013",
+   "imdb": "tt1985019",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Její portrét",
+   "en": "A Picture of Her",
+   "year": "2023",
+   "imdb": "tt26593219",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zpívám ze spaní",
+   "en": "Singing in My Sleep",
+   "year": "2025",
+   "imdb": "tt16341624",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ohně",
+   "en": "Ohně",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sorry, Baby",
+   "en": "Sorry, Baby",
+   "year": "2025",
+   "imdb": "tt32843349",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Stánek u bazénu",
+   "en": "Snack Shack",
+   "year": "2024",
+   "imdb": "tt22004344",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Creed",
+   "en": "Creed",
+   "year": "2015",
+   "imdb": "tt3076658",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Šampión",
+   "en": "Last Routine",
+   "year": "2026",
+   "imdb": "tt34861373",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Noe",
+   "en": "Noah",
+   "year": "2014",
+   "imdb": "tt1959490",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Imaginární přátelé",
+   "en": "IF",
+   "year": "2024",
+   "imdb": "tt11152168",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Prostě věř",
+   "en": "You Gotta Believe",
+   "year": "2024",
+   "imdb": "tt15685360",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jednotka",
+   "en": "Task",
+   "year": "2025",
+   "imdb": "tt28013708",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jedeme naprázdno",
+   "en": "Running on Empty",
+   "year": "2024",
+   "imdb": "tt21045564",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Street Kings",
+   "en": "Street Kings",
+   "year": "2008",
+   "imdb": "tt0421073",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Creed II.",
+   "en": "Creed II",
+   "year": "2018",
+   "imdb": "tt6343314",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ulička přízraků",
+   "en": "Nightmare Alley",
+   "year": "2021",
+   "imdb": "tt7740496",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tiché místo",
+   "en": "A Quiet Place: Day One",
+   "year": "2024",
+   "imdb": "tt13433802",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Foťák",
+   "en": "Camera",
+   "year": "2024",
+   "imdb": "tt27516178",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Stvořitel",
+   "en": "The Creator",
+   "year": "2023",
+   "imdb": "tt11858890",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Queen Rock Montreal",
+   "en": "We Will Rock You",
+   "year": "1982",
+   "imdb": "tt0084892",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hvězda bez hitu",
+   "en": "No Hit Wonder",
+   "year": "2025",
+   "imdb": "tt36987599",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vánoce ve světle reflektorů",
+   "en": "Christmas in the Spotlight",
+   "year": "2024",
+   "imdb": "tt33338383",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "M. R. D. Saint Louis",
+   "en": "DTF St. Louis",
+   "year": "2026",
+   "imdb": "tt34385331",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Na dotek",
+   "en": "Closer",
+   "year": "2004",
+   "imdb": "tt0376541",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hlavní kandidát",
+   "en": "The Front Runner",
+   "year": "2018",
+   "imdb": "tt7074886",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Problémista",
+   "en": "Problemista",
+   "year": "2024",
+   "imdb": "tt15078804",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Přátelé VII.",
+   "en": "Přátelé VII.",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kocour v botách",
+   "en": "Puss in Boots",
+   "year": "2011",
+   "imdb": "tt0448694",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kocour v botách - Poslední přání",
+   "en": "Puss in Boots: The Last Wish",
+   "year": "2022",
+   "imdb": "tt3915174",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Král Artuš - Legenda o meči",
+   "en": "King Arthur: Legend of the Sword",
+   "year": "2017",
+   "imdb": "tt1972591",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Creed III.",
+   "en": "Creed III",
+   "year": "2023",
+   "imdb": "tt11145118",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pařba ve Vegas",
+   "en": "The Hangover",
+   "year": "2009",
+   "imdb": "tt1119646",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vincentův svět III.",
+   "en": "Entourage",
+   "year": "2004",
+   "imdb": "tt0387199",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Rodina Sopranů II.",
+   "en": "The Sopranos",
+   "year": "1999",
+   "imdb": "tt0141842",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Privilegia",
+   "en": "Privilegia",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Kurýři",
+   "en": "The Pickup",
+   "year": "2025",
+   "imdb": "tt30445556",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Strašidelné muzeum - Ohnivý cirkus",
+   "en": "The Haunted Museum: 3 Ring Inferno",
+   "year": "2022",
+   "imdb": "tt16161744",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nečekané spojení",
+   "en": "The Best You Can",
+   "year": "2025",
+   "imdb": "tt30150769",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tenisový maestro",
+   "en": "My Tennis Maestro",
+   "year": "2025",
+   "imdb": "tt5179884",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hon na pačlověky",
+   "en": "Hunt for the Wilderpeople",
+   "year": "2016",
+   "imdb": "tt4698684",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Srdečně vás zveme",
+   "en": "You're Cordially Invited",
+   "year": "2025",
+   "imdb": "tt21227864",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Když se zamiluje mrzout",
+   "en": "Long Good Thursday",
+   "year": "2024",
+   "imdb": "tt29048536",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jumanji - Vítejte v džungli!",
+   "en": "Jumanji: Welcome to the Jungle",
+   "year": "2017",
+   "imdb": "tt2283362",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pařba v Bangkoku",
+   "en": "The Hangover Part II",
+   "year": "2011",
+   "imdb": "tt1411697",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "28 dní poté",
+   "en": "28 Days Later",
+   "year": "2002",
+   "imdb": "tt0289043",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Smrt ve tmě",
+   "en": "Don't Breathe",
+   "year": "2016",
+   "imdb": "tt4160708",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Cesta za snem",
+   "en": "Clika",
+   "year": "2026",
+   "imdb": "tt28334938",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Millerovi na tripu",
+   "en": "We're the Millers",
+   "year": "2013",
+   "imdb": "tt1723121",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "One to One - John &amp; Yoko",
+   "en": "One to One - John &amp; Yoko",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jak mi Jane Austenová zničila život",
+   "en": "Jane Austen Wrecked My Life",
+   "year": "2025",
+   "imdb": "tt31112509",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zlouni",
+   "en": "The Bad Guys",
+   "year": "2022",
+   "imdb": "tt8115900",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Citová hodnota",
+   "en": "Sentimental Value",
+   "year": "2025",
+   "imdb": "tt27714581",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pařba na třetí",
+   "en": "The Hangover Part III",
+   "year": "2013",
+   "imdb": "tt1951261",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Sektor IV.",
+   "en": "Sektor IV.",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Spalující rivalita",
+   "en": "Heated Rivalry",
+   "year": "2025",
+   "imdb": "tt35495073",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "28 týdnů poté",
+   "en": "28 Weeks Later",
+   "year": "2007",
+   "imdb": "tt0463854",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Smrt ve tmě 2",
+   "en": "Don't Breathe 2",
+   "year": "2021",
+   "imdb": "tt6246322",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Vražda Grace Millane: - Speciál o falešnosti",
+   "en": "Vražda Grace Millane: - Speciál o falešnosti",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Piráti",
+   "en": "Piráti",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Alej velikánů",
+   "en": "The Optimist",
+   "year": "2026",
+   "imdb": "tt27803347",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Karate Kid",
+   "en": "Karate Kid: Legends",
+   "year": "2025",
+   "imdb": "tt1674782",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ready Player One - Hra začíná",
+   "en": "Ready Player One",
+   "year": "2018",
+   "imdb": "tt1677720",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Rodina Sopranů III.",
+   "en": "The Sopranos",
+   "year": "1999",
+   "imdb": "tt0141842",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Oobah",
+   "en": "Oobah",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "28 let poté",
+   "en": "28 Years Later",
+   "year": "2025",
+   "imdb": "tt10548174",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "The Wire - Špína Baltimoru II.",
+   "en": "The Wire - Špína Baltimoru II.",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Lepší už to nebude",
+   "en": "As Good as It Gets",
+   "year": "1997",
+   "imdb": "tt0119822",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Barry Seal - Nebeský gauner",
+   "en": "American Made",
+   "year": "2017",
+   "imdb": "tt3532216",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jméno",
+   "en": "What's in a Name",
+   "year": "2012",
+   "imdb": "tt2179121",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Neviditelný boj",
+   "en": "The Invisible Fight",
+   "year": "2023",
+   "imdb": "tt20420790",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Rocky IV",
+   "en": "Rocky IV",
+   "year": "1985",
+   "imdb": "tt0089927",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pro lidi v nesnázích",
+   "en": "Pro lidi v nesnázích",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Citrónovník",
+   "en": "Winter Lemons",
+   "year": "2023",
+   "imdb": "tt26903181",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "U. S. Palmese",
+   "en": "U.S. Palmese",
+   "year": "2025",
+   "imdb": "tt27614382",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Soused",
+   "en": "Next Door",
+   "year": "2021",
+   "imdb": "tt11080676",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Terminator Genisys",
+   "en": "Terminator Genisys",
+   "year": "2015",
+   "imdb": "tt1340138",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Humr",
+   "en": "The Lobster",
+   "year": "2015",
+   "imdb": "tt3464902",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Poslední víkend",
+   "en": "The Weekend",
+   "year": "2024",
+   "imdb": "tt32151255",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Rain Man",
+   "en": "Rain Man",
+   "year": "1988",
+   "imdb": "tt0095953",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mezi světy",
+   "en": "Mezi světy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Líbánky",
+   "en": "Líbánky",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Šiauliaiská kronika",
+   "en": "Southern Chronicles",
+   "year": "2025",
+   "imdb": "tt14064760",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Každé tvoje já",
+   "en": "Every You Every Me",
+   "year": "2024",
+   "imdb": "tt29102244",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Hot Milk",
+   "en": "Hot Milk",
+   "year": "2025",
+   "imdb": "tt17538632",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Takoví normální zabijáci",
+   "en": "Natural Born Killers",
+   "year": "1994",
+   "imdb": "tt0110632",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Spodina",
+   "en": "Wasteman",
+   "year": "2026",
+   "imdb": "tt29028515",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Egghead Republic",
+   "en": "Egghead Republic",
+   "year": "2025",
+   "imdb": "tt26749593",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Svobodu slepicím!",
+   "en": "Free the Chickens",
+   "year": "2024",
+   "imdb": "tt32600901",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Last minute 2 - Zpátky na východ",
+   "en": "Adventures Italian Style Reloaded",
+   "year": "2025",
+   "imdb": "tt33998444",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tátové",
+   "en": "Breaking Walls",
+   "year": "2025",
+   "imdb": "tt22185974",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Muž, který viděl medvěda",
+   "en": "The Man Who Saw the Bear",
+   "year": "2025",
+   "imdb": "tt36364025",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Slyšíš mě?",
+   "en": "Deaf",
+   "year": "2025",
+   "imdb": "tt26923797",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Od marca do mája",
+   "en": "March to May",
+   "year": "2024",
+   "imdb": "tt32478174",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ploutev",
+   "en": "The Fin",
+   "year": "2026",
+   "imdb": "tt37538626",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Alemánie",
+   "en": "Alemania",
+   "year": "2024",
+   "imdb": "tt15475516",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Doprovázení",
+   "en": "Doprovázení",
+   "year": "2024",
+   "imdb": "tt35261508",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Gang Amazonek",
+   "en": "Unsubmissives",
+   "year": "2025",
+   "imdb": "tt34477899",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Říjnové nebe",
+   "en": "October Sky",
+   "year": "1999",
+   "imdb": "tt0132477",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tvoje barva",
+   "en": "Tvoje barva",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Spalující touha",
+   "en": "Eyes Wide Shut",
+   "year": "1999",
+   "imdb": "tt0120663",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Touhy žen",
+   "en": "Two Women",
+   "year": "2025",
+   "imdb": "tt31066723",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mezi třemi",
+   "en": "Throuple",
+   "year": "2026",
+   "imdb": "tt16985868",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Host a ryba třetího dne",
+   "en": "Three Days of Fish",
+   "year": "2025",
+   "imdb": "tt27999621",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Triumf",
+   "en": "Triumf",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mejdan v Las Vegas",
+   "en": "What Happens in Vegas",
+   "year": "2008",
+   "imdb": "tt1033643",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Duino - Než zapomeneme",
+   "en": "Before We Forget",
+   "year": "2025",
+   "imdb": "tt17499100",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Druhý život",
+   "en": "A Second Life",
+   "year": "2026",
+   "imdb": "tt36591115",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Prostě spolu",
+   "en": "Hunting & Gathering",
+   "year": "2007",
+   "imdb": "tt0792965",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Dort pro prezidenta",
+   "en": "The President's Cake",
+   "year": "2026",
+   "imdb": "tt36580119",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nic ve zlém",
+   "en": "Nothing Personal",
+   "year": "2026",
+   "imdb": "tt15487888",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Nula od Nuly pojde",
+   "en": "Big Nothing",
+   "year": "2006",
+   "imdb": "tt0488085",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Transformers - Zánik",
+   "en": "Transformers: Age of Extinction",
+   "year": "2014",
+   "imdb": "tt2109248",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Probuď mě",
+   "en": "Turn Me On",
+   "year": "2024",
+   "imdb": "tt18161082",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Impérium",
+   "en": "The Empire",
+   "year": "2024",
+   "imdb": "tt17375596",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Žena z bazénu",
+   "en": "Swimming Home",
+   "year": "2024",
+   "imdb": "tt10225378",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "3 MWh",
+   "en": "3 MWh",
+   "year": "2024",
+   "imdb": "tt37061862",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Bob Dylan - Úplně neznámý",
+   "en": "A Complete Unknown",
+   "year": "2024",
+   "imdb": "tt11563598",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Šifra mistra Leonarda",
+   "en": "The Da Vinci Code",
+   "year": "2006",
+   "imdb": "tt0382625",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Otrava - Příběh lásky",
+   "en": "Poison",
+   "year": "2024",
+   "imdb": "tt3594464",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mlčení jehňátek",
+   "en": "The Silence of the Lambs",
+   "year": "1991",
+   "imdb": "tt0102926",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Poeta",
+   "en": "A Poet",
+   "year": "2025",
+   "imdb": "tt36544524",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "REVENANT Zmrtvýchvstání",
+   "en": "The Revenant",
+   "year": "2015",
+   "imdb": "tt1663202",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ve vazbě",
+   "en": "The Capture",
+   "year": "2024",
+   "imdb": "tt31828781",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Magnetický muž",
+   "en": "The Magnet Man",
+   "year": "2024",
+   "imdb": "tt7730376",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Přes mraky a skály",
+   "en": "Through Rocks and Clouds",
+   "year": "2024",
+   "imdb": "tt30970632",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Slušný židovský chlapec",
+   "en": "A Nice Jewish Boy",
+   "year": "2024",
+   "imdb": "tt16160544",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Mé místo je tady",
+   "en": "My Place is Here",
+   "year": "2024",
+   "imdb": "tt11771316",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Záhadný pohled plameňáka",
+   "en": "The Mysterious Gaze of the Flamingo",
+   "year": "2025",
+   "imdb": "tt22237964",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Osm",
+   "en": "8",
+   "year": "2025",
+   "imdb": "tt31419483",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Ve stínu města",
+   "en": "Ve stínu města",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Jen na pár dní",
+   "en": "Just a Couple of Days",
+   "year": "2024",
+   "imdb": "tt30309698",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Zatím spolu, zatím živi",
+   "en": "Knight and Day",
+   "year": "2010",
+   "imdb": "tt1013743",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Pixely",
+   "en": "Pixels",
+   "year": "2015",
+   "imdb": "tt2120120",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
+  },
+  {
+   "orig": "Tornádo - poslední samurajka.",
+   "en": "Tornado",
+   "year": "2025",
+   "imdb": "tt27721490",
+   "ch": "HBO16E",
+   "src": "hbo_en.json",
+   "via": "app-map"
   }
  ]
 }
