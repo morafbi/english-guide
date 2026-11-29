@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28",
- "source": "teleman.pl + IMDb verification + TMDB EN + poland-guide",
- "count": 285,
+ "updated": "2026-11-29",
+ "source": "teleman.pl + tvprofil tvprogram + IMDb verification",
+ "count": 355,
  "pairs": [
   {
    "orig": "Normal",
@@ -2516,6 +2516,636 @@
    "ch": "Cinemax2.pl",
    "src": "teleman.pl",
    "via": "poland-guide"
+  },
+  {
+   "orig": "Dolazak",
+   "en": "Arrival",
+   "year": "2016",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Jack, ubojica divova",
+   "en": "Jack the Giant Slayer",
+   "year": "2013",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "GOAT: Okus pobjede",
+   "en": "Goat",
+   "year": "2026",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Knjiga zmajeva",
+   "en": "Book of Dragons",
+   "year": "2011",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Jane Eyre",
+   "en": "Jane Eyre",
+   "year": "2011",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Hollywood: Na snimanju 23, ep. 48",
+   "en": "Hollywood: Na snimanju 23, ep. 48",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Žena koja je voljela brojeve",
+   "en": "Addition",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Čudesni Spider-Man 2",
+   "en": "The Amazing Spider-Man 2",
+   "year": "2014",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Milijun minuta",
+   "en": "Eine Million Minuten",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Nakon lova",
+   "en": "After the Hunt",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Blade Runner 2049",
+   "en": "Blade Runner 2049",
+   "year": "2017",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Back to black",
+   "en": "Back to Black",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Pozlaćeno doba 4, ep. 5",
+   "en": "Pozlaćeno doba 4, ep. 5",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Špijunka",
+   "en": "Spy",
+   "year": "2015",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Sumrak Saga: Praskozorje 1. dio",
+   "en": "The Twilight Saga: Breaking Dawn - Part 1",
+   "year": "2011",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Lopov s krova",
+   "en": "Roofman",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Badnjak u zemlji čudesa",
+   "en": "The Night Before Christmas in Wonderland",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Loši momci",
+   "en": "The Bad Guys",
+   "year": "2022",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Čudesne zvijeri: Dumbledoreove tajne",
+   "en": "Fantastic Beasts: The Secrets of Dumbledore",
+   "year": "2022",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Sumrak Saga: Praskozorje 2. Dio",
+   "en": "The Twilight Saga: Breaking Dawn - Part 2",
+   "year": "2012",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Srdačno ste pozvani",
+   "en": "You're Cordially Invited",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Crni član KKKlana",
+   "en": "Blackkklansman",
+   "year": "2018",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Igraj prljavo",
+   "en": "Play Dirty",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "22 Jump Street",
+   "en": "22 Jump Street",
+   "year": "2014",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Tajni agent",
+   "en": "O Agente Secreto",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Kralj Arthur: Legenda o maču",
+   "en": "King Arthur: Legend of the Sword",
+   "year": "2017",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Labirint: Lijek smrti",
+   "en": "Maze Runner: The Death Cure",
+   "year": "2018",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Rastava 2, ep. 1",
+   "en": "Rastava 2, ep. 1",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Rastava 2, ep. 2",
+   "en": "Rastava 2, ep. 2",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Fokus",
+   "en": "Focus",
+   "year": "2015",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Kaskader",
+   "en": "The Fall Guy",
+   "year": "2024",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "A Simple Favor 2",
+   "en": "Another Simple Favor",
+   "year": "2025",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Tuđinka: Krv moje krvi 2, ep. 7",
+   "en": "Tuđinka: Krv moje krvi 2, ep. 7",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Vruće suparništvo 1, ep. 3",
+   "en": "Vruće suparništvo 1, ep. 3",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Američki talac 1, ep. 4",
+   "en": "Američki talac 1, ep. 4",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Pozlaćeno doba 4, ep. 4",
+   "en": "Pozlaćeno doba 4, ep. 4",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "DTF St. Louis 1, ep. 6",
+   "en": "DTF St. Louis 1, ep. 6",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Noćni let 2, ep. 3",
+   "en": "Noćni let 2, ep. 3",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Noćni let 2, ep. 4",
+   "en": "Noćni let 2, ep. 4",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Komičari 5, ep. 7",
+   "en": "Komičari 5, ep. 7",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Komičari 5, ep. 8",
+   "en": "Komičari 5, ep. 8",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Smrtonosna bitka",
+   "en": "Mortal Kombat",
+   "year": "2021",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Mortal Kombat II",
+   "en": "Mortal Kombat II",
+   "year": "2026",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Donald Trump: Raskrinkavanje",
+   "en": "Donald Trump - A Faking It Special",
+   "year": "2020",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Barry Seal - Američki original",
+   "en": "American Made",
+   "year": "2017",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Arabellina otmica",
+   "en": "The Kidnapping of Arabella",
+   "year": "2025",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Total recall: Potpuno sjećanje",
+   "en": "Total Recall",
+   "year": "2012",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Gore je nebo, u dolini sam ja",
+   "en": "Hore je nebo, v doline som ja",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Poznati dodir",
+   "en": "Familiar Touch",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Ništa za prijaviti",
+   "en": "Rien à déclarer",
+   "year": "2010",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Rocky 5",
+   "en": "Rocky V",
+   "year": "1990",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Kingsman: Zlatni krug",
+   "en": "Kingsman: The Golden Circle",
+   "year": "2017",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Žica 2, ep. 5",
+   "en": "Žica 2, ep. 5",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Žica 2, ep. 6",
+   "en": "Žica 2, ep. 6",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Milijunaš s ulice",
+   "en": "Slumdog Millionaire",
+   "year": "2008",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Mješanka",
+   "en": "Hafekasi",
+   "year": "2023",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Ples živih",
+   "en": "La lucha",
+   "year": "2025",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Oblak",
+   "en": "Nube",
+   "year": "2023",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Francuski ministar",
+   "en": "Quai d'Orsay",
+   "year": "2013",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Eina",
+   "en": "Eina",
+   "year": "2023",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Panoptikon",
+   "en": "Panoptikoni",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Vrabac u kaminu",
+   "en": "The Sparrow in the Chimney",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Lažljivac",
+   "en": "Liar Liar",
+   "year": "1997",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Devet kraljica",
+   "en": "Nueve Reinas",
+   "year": "2000",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Nježno lišće",
+   "en": "Soft Leaves",
+   "year": "2025",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Bijeli puž",
+   "en": "White Snail",
+   "year": "2025",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Derište",
+   "en": "Urchin",
+   "year": "2025",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Hamlet",
+   "en": "Hamlet",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Foxcatcher: Priča koja je šokirala svijet",
+   "en": "Foxcatcher",
+   "year": "2014",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
+  },
+  {
+   "orig": "Mikado",
+   "en": "Mikado",
+   "year": "2024",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "tvprofil tvprogram",
+   "via": "tvprofil-only"
   }
  ]
 }
