@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-30",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 355,
+ "source": "teleman.pl + IMDb verification",
+ "count": 443,
  "pairs": [
   {
    "orig": "Normal",
@@ -107,7 +107,7 @@
    "orig": "Jedna bitwa po drugiej",
    "en": "One Battle After Another",
    "year": 2025,
-   "imdb": "",
+   "imdb": "tt30144839",
    "ch": "HBO3.pl",
    "src": "teleman.pl"
   },
@@ -205,7 +205,7 @@
    "orig": "Bałkańska vendetta 2",
    "en": "Balkan Vendetta 2",
    "year": 2024,
-   "imdb": "",
+   "imdb": "tt6549510",
    "ch": "CanalPlusPremium.pl",
    "src": "teleman.pl"
   },
@@ -270,7 +270,7 @@
    "orig": "Żurek",
    "en": "Zurek",
    "year": 2003,
-   "imdb": "",
+   "imdb": "tt0380832",
    "ch": "CanalPlusFilm.pl",
    "src": "teleman.pl"
   },
@@ -401,7 +401,7 @@
    "orig": "Ostatnia sesja w Paryżu",
    "en": "A Private Life",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt33852162",
    "ch": "HBO.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -444,7 +444,7 @@
    "orig": "Wcielenie",
    "en": "The Beast Within",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt14539318",
    "ch": "HBO.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -753,7 +753,7 @@
    "orig": "Sama radość",
    "en": "If You're Happy",
    "year": "2023",
-   "imdb": "",
+   "imdb": "tt26735637",
    "ch": "Cinemax.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -833,7 +833,7 @@
    "orig": "Clodagh",
    "en": "Clodagh",
    "year": "",
-   "imdb": "",
+   "imdb": "nm9542206",
    "ch": "Cinemax.pl",
    "src": "teleman.pl",
    "via": "identical"
@@ -842,7 +842,7 @@
    "orig": "Niepowstrzymany",
    "en": "Unstoppable",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt3864060",
    "ch": "Cinemax.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -859,7 +859,7 @@
    "orig": "Niania w Nowym Jorku",
    "en": "Niania w Nowym Jorku",
    "year": "",
-   "imdb": "",
+   "imdb": "/family-entertainment-guide/",
    "ch": "CanalPlusPremium.pl",
    "src": "teleman.pl",
    "via": "identical"
@@ -868,7 +868,7 @@
    "orig": "Pod gwiaździstym niebem",
    "en": "Under the Stars",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt31614921",
    "ch": "CanalPlusPremium.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -930,7 +930,7 @@
    "orig": "7 snajperów",
    "en": "7 Snipers",
    "year": "2026",
-   "imdb": "",
+   "imdb": "tt36926359",
    "ch": "CanalPlusPremium.pl",
    "src": "teleman.pl"
   },
@@ -965,7 +965,7 @@
    "orig": "Mikołaj i ekipa",
    "en": "SuperKlaus",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt24659406",
    "ch": "CanalPlusFilm.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -1001,7 +1001,7 @@
    "orig": "Kiedy nadchodzi jesień",
    "en": "When Fall Is Coming",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt29482291",
    "ch": "CanalPlusFilm.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -1010,7 +1010,7 @@
    "orig": "Thelma",
    "en": "Thelma",
    "year": "",
-   "imdb": "",
+   "imdb": "/family-entertainment-guide/",
    "ch": "CanalPlusFilm.pl",
    "src": "teleman.pl",
    "via": "identical"
@@ -1028,7 +1028,7 @@
    "orig": "Pogłoski",
    "en": "Rumours",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt30841606",
    "ch": "CanalPlusFilm.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
@@ -1198,7 +1198,7 @@
    "orig": "Pokusa",
    "en": "Pokusa",
    "year": "2012",
-   "imdb": "",
+   "imdb": "tt1496422",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "identical"
@@ -1225,7 +1225,7 @@
    "orig": "Belfer 3 (4)",
    "en": "Belfer 3 (4)",
    "year": "",
-   "imdb": "",
+   "imdb": "nm1065454",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "identical"
@@ -1279,7 +1279,7 @@
    "orig": "Princezná a bodyguard",
    "en": "The Princess and the Bodyguard",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0000496",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1306,7 +1306,7 @@
    "orig": "Dievča bez mena",
    "en": "The Girl With No Name",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0424318",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1315,7 +1315,7 @@
    "orig": "Dobrý človek",
    "en": "A Good Person",
    "year": "",
-   "imdb": "",
+   "imdb": "tt36615989",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1369,7 +1369,7 @@
    "orig": "Boli sme v okovách",
    "en": "No Chains No Masters",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0000985",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1378,7 +1378,7 @@
    "orig": "Pátranie po Chráme Slnka",
    "en": "El Dorado: Temple of the Sun",
    "year": "",
-   "imdb": "",
+   "imdb": "tt32580460",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1387,7 +1387,7 @@
    "orig": "Ako zachrániť draka",
    "en": "Dragonkeeper",
    "year": "",
-   "imdb": "",
+   "imdb": "tt27403870",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1396,7 +1396,7 @@
    "orig": "Prekliate mesto",
    "en": "Wickensburg",
    "year": "",
-   "imdb": "",
+   "imdb": "tt34580495",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1459,7 +1459,7 @@
    "orig": "Lietadlá, vlaky a vianočné stromčeky",
    "en": "Planes, Trains and Christmas Trees",
    "year": "",
-   "imdb": "",
+   "imdb": "tt12915962",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1522,7 +1522,7 @@
    "orig": "Čo by bolo, keby…",
    "en": "Julia",
    "year": "",
-   "imdb": "",
+   "imdb": "nm3400186",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1531,7 +1531,7 @@
    "orig": "Palma",
    "en": "Palma",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0000361",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1540,7 +1540,7 @@
    "orig": "Panda a ja",
    "en": "Moon the Panda",
    "year": "",
-   "imdb": "",
+   "imdb": "nm5937946",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1594,7 +1594,7 @@
    "orig": "Bella Mia",
    "en": "Bella Mia",
    "year": "",
-   "imdb": "",
+   "imdb": "nm10304419",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1648,7 +1648,7 @@
    "orig": "Futbal nie je žiadna veda",
    "en": "Back of the Net",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0144657",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1657,7 +1657,7 @@
    "orig": "Lee: fotografka v prvej línii",
    "en": "Lee",
    "year": "",
-   "imdb": "",
+   "imdb": "/family-entertainment-guide/",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1684,7 +1684,7 @@
    "orig": "Rodinu si nevyberieš",
    "en": "Le Sens de la famille / Family Swap",
    "year": "",
-   "imdb": "",
+   "imdb": "tt39460571",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1738,7 +1738,7 @@
    "orig": "Princezná a profesor",
    "en": "A Royal Christmas Match",
    "year": "",
-   "imdb": "",
+   "imdb": "/family-entertainment-guide/",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1756,7 +1756,7 @@
    "orig": "Baby bez zábran",
    "en": "Bottoms",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0000961",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1774,7 +1774,7 @@
    "orig": "Láska podávaná za tepla",
    "en": "Love Served Here",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0517053",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1819,7 +1819,7 @@
    "orig": "Spletenec",
    "en": "Splice",
    "year": "",
-   "imdb": "",
+   "imdb": "tt42206747",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1828,7 +1828,7 @@
    "orig": "Bež, chlapče, bež",
    "en": "Run Boy Run",
    "year": "",
-   "imdb": "",
+   "imdb": "tt21997258",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1837,7 +1837,7 @@
    "orig": "Rodina Addamsovcov 2",
    "en": "The Addams Family 2",
    "year": "",
-   "imdb": "",
+   "imdb": "in0000313",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1855,7 +1855,7 @@
    "orig": "Vianočná ulička",
    "en": "Candy Cane Lane",
    "year": "",
-   "imdb": "",
+   "imdb": "/family-entertainment-guide/",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1864,7 +1864,7 @@
    "orig": "Matka mi ukradla život",
    "en": "My Mother Stole My Life",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0284524",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1936,7 +1936,7 @@
    "orig": "Láska, lži a vražda",
    "en": "Francesca Quinn, PI",
    "year": "",
-   "imdb": "",
+   "imdb": "nm10835449",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1963,7 +1963,7 @@
    "orig": "Pieseň mien",
    "en": "The Song of Names",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0000279",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -2008,7 +2008,7 @@
    "orig": "Krycie meno Lev",
    "en": "Le Lion",
    "year": "",
-   "imdb": "",
+   "imdb": "tt0149018",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -2080,7 +2080,7 @@
    "orig": "Pad Apolona, ep. 8",
    "en": "Pad Apolona E08",
    "year": "",
-   "imdb": "",
+   "imdb": "nm13113784",
    "ch": "CineStarP1",
    "src": "cinestartvchannels.hr",
    "via": "cinestar-verify"
@@ -2269,7 +2269,7 @@
    "orig": "Tohle světlo nikdy nezhasne",
    "en": "A Light That Never Goes Out",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt28865633",
    "ch": "HBO16E",
    "src": "tvprogram.online",
    "via": "source-en"
@@ -2278,7 +2278,7 @@
    "orig": "Slepice",
    "en": "Hen",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt29283995",
    "ch": "HBO16E",
    "src": "tvprogram.online",
    "via": "source-en"
@@ -2287,7 +2287,7 @@
    "orig": "Big Fish",
    "en": "Big Fish",
    "year": "2003",
-   "imdb": "",
+   "imdb": "tt0319061",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2296,7 +2296,7 @@
    "orig": "The Welcome Table",
    "en": "The Welcome Table",
    "year": "2026",
-   "imdb": "",
+   "imdb": "tt42907611",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2305,7 +2305,7 @@
    "orig": "Eleanor the Great",
    "en": "Eleanor the Great",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt30268321",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2314,7 +2314,7 @@
    "orig": "The Dark Knight",
    "en": "The Dark Knight",
    "year": "2008",
-   "imdb": "",
+   "imdb": "tt0468569",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2323,7 +2323,7 @@
    "orig": "Goodbye Christopher Robin",
    "en": "Goodbye Christopher Robin",
    "year": "2017",
-   "imdb": "",
+   "imdb": "tt1653665",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2332,7 +2332,7 @@
    "orig": "Jack the Giant Slayer",
    "en": "Jack the Giant Slayer",
    "year": "2013",
-   "imdb": "",
+   "imdb": "tt1351685",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2341,7 +2341,7 @@
    "orig": "Father Mother Sister Brother",
    "en": "Father Mother Sister Brother",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt31189315",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2350,7 +2350,7 @@
    "orig": "Playdate",
    "en": "Playdate",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt31425731",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2359,7 +2359,7 @@
    "orig": "The Substance",
    "en": "The Substance",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt17526714",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2368,7 +2368,7 @@
    "orig": "A Real Pain",
    "en": "A Real Pain",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt21823606",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2377,7 +2377,7 @@
    "orig": "Le Comte de Monte-Cristo",
    "en": "Le Comte de Monte-Cristo",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt26446278",
    "ch": "HBO_CZ_11055",
    "src": "tvprofil hbo-cz",
    "via": "tvprofil-only"
@@ -2431,7 +2431,7 @@
    "orig": "Zgubiony wątek",
    "en": "The Lost Thread",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt36298828",
    "ch": "Cinemax2.pl",
    "src": "teleman.pl",
    "via": "poland-guide"
@@ -2521,7 +2521,7 @@
    "orig": "Dolazak",
    "en": "Arrival",
    "year": "2016",
-   "imdb": "",
+   "imdb": "tt2543164",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2530,7 +2530,7 @@
    "orig": "Jack, ubojica divova",
    "en": "Jack the Giant Slayer",
    "year": "2013",
-   "imdb": "",
+   "imdb": "tt1351685",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2539,7 +2539,7 @@
    "orig": "GOAT: Okus pobjede",
    "en": "Goat",
    "year": "2026",
-   "imdb": "",
+   "imdb": "tt27613895",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2548,7 +2548,7 @@
    "orig": "Knjiga zmajeva",
    "en": "Book of Dragons",
    "year": "2011",
-   "imdb": "",
+   "imdb": "tt2113625",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2557,7 +2557,7 @@
    "orig": "Jane Eyre",
    "en": "Jane Eyre",
    "year": "2011",
-   "imdb": "",
+   "imdb": "tt1229822",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2575,7 +2575,7 @@
    "orig": "Žena koja je voljela brojeve",
    "en": "Addition",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt27722524",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2584,7 +2584,7 @@
    "orig": "Čudesni Spider-Man 2",
    "en": "The Amazing Spider-Man 2",
    "year": "2014",
-   "imdb": "",
+   "imdb": "tt1872181",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2593,7 +2593,7 @@
    "orig": "Milijun minuta",
    "en": "Eine Million Minuten",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt28618089",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2602,7 +2602,7 @@
    "orig": "Nakon lova",
    "en": "After the Hunt",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt32159989",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2611,7 +2611,7 @@
    "orig": "Blade Runner 2049",
    "en": "Blade Runner 2049",
    "year": "2017",
-   "imdb": "",
+   "imdb": "tt1856101",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2620,7 +2620,7 @@
    "orig": "Back to black",
    "en": "Back to Black",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt21261712",
    "ch": "HBO.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2638,7 +2638,7 @@
    "orig": "Špijunka",
    "en": "Spy",
    "year": "2015",
-   "imdb": "",
+   "imdb": "tt3079380",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2647,7 +2647,7 @@
    "orig": "Sumrak Saga: Praskozorje 1. dio",
    "en": "The Twilight Saga: Breaking Dawn - Part 1",
    "year": "2011",
-   "imdb": "",
+   "imdb": "tt1324999",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2656,7 +2656,7 @@
    "orig": "Lopov s krova",
    "en": "Roofman",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt4627382",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2665,7 +2665,7 @@
    "orig": "Badnjak u zemlji čudesa",
    "en": "The Night Before Christmas in Wonderland",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt32919749",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2674,7 +2674,7 @@
    "orig": "Loši momci",
    "en": "The Bad Guys",
    "year": "2022",
-   "imdb": "",
+   "imdb": "tt8115900",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2683,7 +2683,7 @@
    "orig": "Čudesne zvijeri: Dumbledoreove tajne",
    "en": "Fantastic Beasts: The Secrets of Dumbledore",
    "year": "2022",
-   "imdb": "",
+   "imdb": "tt4123432",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2692,7 +2692,7 @@
    "orig": "Sumrak Saga: Praskozorje 2. Dio",
    "en": "The Twilight Saga: Breaking Dawn - Part 2",
    "year": "2012",
-   "imdb": "",
+   "imdb": "tt1673434",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2701,7 +2701,7 @@
    "orig": "Srdačno ste pozvani",
    "en": "You're Cordially Invited",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt21227864",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2710,7 +2710,7 @@
    "orig": "Crni član KKKlana",
    "en": "Blackkklansman",
    "year": "2018",
-   "imdb": "",
+   "imdb": "tt7349662",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2719,7 +2719,7 @@
    "orig": "Igraj prljavo",
    "en": "Play Dirty",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt18392014",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2728,7 +2728,7 @@
    "orig": "22 Jump Street",
    "en": "22 Jump Street",
    "year": "2014",
-   "imdb": "",
+   "imdb": "tt2294449",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2737,7 +2737,7 @@
    "orig": "Tajni agent",
    "en": "O Agente Secreto",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt27847051",
    "ch": "HBO2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2746,7 +2746,7 @@
    "orig": "Kralj Arthur: Legenda o maču",
    "en": "King Arthur: Legend of the Sword",
    "year": "2017",
-   "imdb": "",
+   "imdb": "tt1972591",
    "ch": "HBO3.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2755,7 +2755,7 @@
    "orig": "Labirint: Lijek smrti",
    "en": "Maze Runner: The Death Cure",
    "year": "2018",
-   "imdb": "",
+   "imdb": "tt4500922",
    "ch": "HBO3.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2782,7 +2782,7 @@
    "orig": "Fokus",
    "en": "Focus",
    "year": "2015",
-   "imdb": "",
+   "imdb": "tt2381941",
    "ch": "HBO3.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2791,7 +2791,7 @@
    "orig": "Kaskader",
    "en": "The Fall Guy",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt1684562",
    "ch": "HBO3.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2800,7 +2800,7 @@
    "orig": "A Simple Favor 2",
    "en": "Another Simple Favor",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt20214908",
    "ch": "HBO3.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2890,7 +2890,7 @@
    "orig": "Smrtonosna bitka",
    "en": "Mortal Kombat",
    "year": "2021",
-   "imdb": "",
+   "imdb": "tt0293429",
    "ch": "HBO3.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2899,7 +2899,7 @@
    "orig": "Mortal Kombat II",
    "en": "Mortal Kombat II",
    "year": "2026",
-   "imdb": "",
+   "imdb": "tt17490712",
    "ch": "HBO3.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2917,7 +2917,7 @@
    "orig": "Barry Seal - Američki original",
    "en": "American Made",
    "year": "2017",
-   "imdb": "",
+   "imdb": "tt3532216",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2926,7 +2926,7 @@
    "orig": "Arabellina otmica",
    "en": "The Kidnapping of Arabella",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt33292601",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2935,7 +2935,7 @@
    "orig": "Total recall: Potpuno sjećanje",
    "en": "Total Recall",
    "year": "2012",
-   "imdb": "",
+   "imdb": "tt1386703",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2944,7 +2944,7 @@
    "orig": "Gore je nebo, u dolini sam ja",
    "en": "Hore je nebo, v doline som ja",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt28444100",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2953,7 +2953,7 @@
    "orig": "Poznati dodir",
    "en": "Familiar Touch",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt32928666",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2971,7 +2971,7 @@
    "orig": "Rocky 5",
    "en": "Rocky V",
    "year": "1990",
-   "imdb": "",
+   "imdb": "tt0100507",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -2980,7 +2980,7 @@
    "orig": "Kingsman: Zlatni krug",
    "en": "Kingsman: The Golden Circle",
    "year": "2017",
-   "imdb": "",
+   "imdb": "tt4649466",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3007,7 +3007,7 @@
    "orig": "Milijunaš s ulice",
    "en": "Slumdog Millionaire",
    "year": "2008",
-   "imdb": "",
+   "imdb": "tt1010048",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3016,7 +3016,7 @@
    "orig": "Mješanka",
    "en": "Hafekasi",
    "year": "2023",
-   "imdb": "",
+   "imdb": "tt27609396",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3025,7 +3025,7 @@
    "orig": "Ples živih",
    "en": "La lucha",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt31948486",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3043,7 +3043,7 @@
    "orig": "Francuski ministar",
    "en": "Quai d'Orsay",
    "year": "2013",
-   "imdb": "",
+   "imdb": "tt2609222",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3052,7 +3052,7 @@
    "orig": "Eina",
    "en": "Eina",
    "year": "2023",
-   "imdb": "",
+   "imdb": "tt26997907",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3061,7 +3061,7 @@
    "orig": "Panoptikon",
    "en": "Panoptikoni",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt21958116",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3070,7 +3070,7 @@
    "orig": "Vrabac u kaminu",
    "en": "The Sparrow in the Chimney",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt32359054",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3079,7 +3079,7 @@
    "orig": "Lažljivac",
    "en": "Liar Liar",
    "year": "1997",
-   "imdb": "",
+   "imdb": "tt0119528",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3088,7 +3088,7 @@
    "orig": "Devet kraljica",
    "en": "Nueve Reinas",
    "year": "2000",
-   "imdb": "",
+   "imdb": "tt0247586",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3097,7 +3097,7 @@
    "orig": "Nježno lišće",
    "en": "Soft Leaves",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt28308317",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3106,7 +3106,7 @@
    "orig": "Bijeli puž",
    "en": "White Snail",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt36558094",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3115,7 +3115,7 @@
    "orig": "Derište",
    "en": "Urchin",
    "year": "2025",
-   "imdb": "",
+   "imdb": "tt35715953",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3133,7 +3133,7 @@
    "orig": "Foxcatcher: Priča koja je šokirala svijet",
    "en": "Foxcatcher",
    "year": "2014",
-   "imdb": "",
+   "imdb": "tt1100089",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -3142,10 +3142,802 @@
    "orig": "Mikado",
    "en": "Mikado",
    "year": "2024",
-   "imdb": "",
+   "imdb": "tt31193064",
    "ch": "Cinemax2.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
+  },
+  {
+   "orig": "Piotruś Pan",
+   "en": "Piotruś Pan",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tak się poznaliśmy",
+   "en": "Tak się poznaliśmy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Pozłacany wiek 4 (5)",
+   "en": "Premiera: Pozłacany wiek 4 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Amerykański zakładnik (5)",
+   "en": "Premiera: Amerykański zakładnik (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koniec ulicy Dębowej",
+   "en": "Koniec ulicy Dębowej",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Life",
+   "en": "Life Is Beautiful",
+   "year": "1997",
+   "imdb": "tt0118799",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nim nadejdzie czwartek",
+   "en": "Nim nadejdzie czwartek",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Boska Sarah Bernhardt",
+   "en": "The Divine Sarah Bernhardt",
+   "year": "2024",
+   "imdb": "tt33298403",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (13)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Social Network",
+   "en": "The Social Network",
+   "year": "2010",
+   "imdb": "tt1285016",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Agentka",
+   "en": "Spy",
+   "year": "2015",
+   "imdb": "tt3079380",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Assassin's Creed",
+   "en": "Assassin's Creed",
+   "year": "2016",
+   "imdb": "tt2094766",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rewolwerowcy",
+   "en": "Gunslingers",
+   "year": "2025",
+   "imdb": "tt24850708",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nie oddychaj",
+   "en": "Don't Breathe",
+   "year": "2016",
+   "imdb": "tt4160708",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Birth/Rebirth",
+   "en": "Jurassic World: Rebirth",
+   "year": "2025",
+   "imdb": "tt31036941",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miasto złodziei",
+   "en": "Miasto złodziei",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dražen",
+   "en": "Dražen",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prawdziwy ból",
+   "en": "Prawdziwy ból",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 3: The Return of the King (17)",
+   "en": "The Lord of the Rings: The Return of the King",
+   "year": "2012",
+   "imdb": "tt13380356",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 3: The Resurrection (18)",
+   "en": "Three Kingdoms",
+   "year": "2008",
+   "imdb": "tt0882978",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodzina Soprano 3: Fortunate Son (3)",
+   "en": "Rodzina Soprano 3: Fortunate Son (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Branża 4 (1)",
+   "en": "Branża 4 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klika",
+   "en": "The Clique",
+   "year": "2008",
+   "imdb": "tt1059905",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pozłacany wiek 4 (5)",
+   "en": "Pozłacany wiek 4 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Amerykański zakładnik (5)",
+   "en": "Amerykański zakładnik (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Requiem",
+   "en": "Requiem for a Dream",
+   "year": "2000",
+   "imdb": "tt0180093",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Krótkie lato",
+   "en": "Krótkie lato",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Erin Brockovich",
+   "en": "Erin Brockovich",
+   "year": "2000",
+   "imdb": "tt0195685",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "RoboCop",
+   "en": "RoboCop",
+   "year": "1987",
+   "imdb": "tt0093870",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Siedem",
+   "en": "Seven",
+   "year": "1995",
+   "imdb": "tt0114369",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Raport",
+   "en": "Pilecki's Report",
+   "year": "2023",
+   "imdb": "tt11912616",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na skraju nadziei",
+   "en": "On the Edge of Hope",
+   "year": "2025",
+   "imdb": "tt22085248",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Między nami bliźniętami",
+   "en": "Między nami bliźniętami",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Śniadanie na Plutonie",
+   "en": "Śniadanie na Plutonie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stażyści",
+   "en": "Stażyści",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Transformers: Ostatni rycerz",
+   "en": "Transformers: The Last Knight",
+   "year": "2017",
+   "imdb": "tt3371366",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miasto kłamstw",
+   "en": "Miasto kłamstw",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Republika Jajogłowych",
+   "en": "Republika Jajogłowych",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królowe dragu i zombie",
+   "en": "Królowe dragu i zombie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Całe szczęście",
+   "en": "Całe szczęście",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wolna krowa",
+   "en": "Wolna krowa",
+   "year": "2023",
+   "imdb": "tt28183739",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Saga \"Zmierzch\": Zaćmienie",
+   "en": "Saga \"Zmierzch\": Zaćmienie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. Exiles (5)",
+   "en": "Premiera: S.W.A.T. Exiles (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mexicali. Ziemia bezprawia",
+   "en": "Mexicali. Ziemia bezprawia",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Yellowjackets 4 (1)",
+   "en": "Yellowjackets",
+   "year": "2021",
+   "imdb": "tt11041332",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kopnięci w czasie",
+   "en": "Kopnięci w czasie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wieczór wojenny: Lucky Strike",
+   "en": "Wieczór wojenny: Lucky Strike",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wieczór wojenny: Jeniec wojenny",
+   "en": "Wieczór wojenny: Jeniec wojenny",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasteczko Shelby Oaks",
+   "en": "Shelby Oaks",
+   "year": "2024",
+   "imdb": "tt14999684",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cudownie ocalony",
+   "en": "Cudownie ocalony",
+   "year": "2004",
+   "imdb": "tt0413931",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Baleary: Cztery piękne siostry (3)",
+   "en": "Baleary: Cztery piękne siostry (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Baleary: Cztery piękne siostry (4)",
+   "en": "Baleary: Cztery piękne siostry (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Captain Tsubasa (25)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (26)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (27)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Maria Antonina (1)",
+   "en": "Marie Antoinette",
+   "year": "2006",
+   "imdb": "tt0422720",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Maria Antonina (2)",
+   "en": "Marie Antoinette",
+   "year": "2006",
+   "imdb": "tt0422720",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Walking Dead: Dead City 3 (1)",
+   "en": "The Walking Dead: Dead City",
+   "year": "2023",
+   "imdb": "tt18546730",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Walking Dead: Dead City 3 (2)",
+   "en": "The Walking Dead: Dead City",
+   "year": "2023",
+   "imdb": "tt18546730",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miłość i seks w Dubaju",
+   "en": "Miłość i seks w Dubaju",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premierowa jazda: Rafał Kowalski",
+   "en": "Premierowa jazda: Rafał Kowalski",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Agnieszka Radwańska. Anatomia zwycięstwa (1)",
+   "en": "Agnieszka Radwańska. Anatomia zwycięstwa (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Agnieszka Radwańska. Anatomia zwycięstwa (2)",
+   "en": "Agnieszka Radwańska. Anatomia zwycięstwa (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Auschwitz. Głosy świadków (3)",
+   "en": "Auschwitz. Głosy świadków (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Auschwitz. Głosy świadków (4)",
+   "en": "Auschwitz. Głosy świadków (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Auschwitz. Głosy świadków (5)",
+   "en": "Auschwitz. Głosy świadków (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (12)",
+   "en": "O co biega? (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chwile szczęścia (7)",
+   "en": "Chwile szczęścia (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chwile szczęścia (8)",
+   "en": "Chwile szczęścia (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Gdańsk (3)",
+   "en": "Miasta rytm: Gdańsk (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Kraków (4)",
+   "en": "Miasta rytm: Kraków (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Złombol (1)",
+   "en": "Złombol (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lotnisko na Alasce 6 (3)",
+   "en": "V sest rano na letisti",
+   "year": "1958",
+   "imdb": "tt0354146",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Okręty wojenne (3)",
+   "en": "Okręty wojenne (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 8 (7)",
+   "en": "Zholowani: ciężarówki w opałach 8 (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Lotnisko na Alasce 6 (4)",
+   "en": "Premiera: Lotnisko na Alasce 6 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na krawędzi możliwości (9)",
+   "en": "Na krawędzi możliwości (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na krawędzi możliwości (10)",
+   "en": "Na krawędzi możliwości (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na straży (4)",
+   "en": "Na straży (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (36)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porzucone konstrukcje (5)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najniebezpieczniejsze miejsca na świecie (3)",
+   "en": "Najniebezpieczniejsze miejsca na świecie (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Detektyw Foyle (1)",
+   "en": "Foyle's War",
+   "year": "2002",
+   "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Szpieg",
+   "en": "Tinker Tailor Soldier Spy",
+   "year": "2011",
+   "imdb": "tt1340800",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Paryż w ogniu. Paris Has Fallen (7)",
+   "en": "Paryż w ogniu. Paris Has Fallen (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Paryż w ogniu. Paris Has Fallen (8)",
+   "en": "Paryż w ogniu. Paris Has Fallen (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ciepło",
+   "en": "Ciepło",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zakończenie programu (przerwa techniczna)",
+   "en": "Zakończenie programu (przerwa techniczna)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
   }
  ]
 }
