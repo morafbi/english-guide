@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-01",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 443,
+ "source": "teleman.pl + IMDb verification",
+ "count": 494,
  "pairs": [
   {
    "orig": "Normal",
@@ -3935,6 +3935,465 @@
    "en": "Zakończenie programu (przerwa techniczna)",
    "year": "",
    "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Holland",
+   "en": "Holland",
+   "year": "2025",
+   "imdb": "tt3045628",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Martwe zło: Przebudzenie",
+   "en": "Martwe zło: Przebudzenie",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Christy",
+   "en": "Christy",
+   "year": "2025",
+   "imdb": "tt32323252",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ben nie ma lekko",
+   "en": "American Housewife",
+   "year": "2016",
+   "imdb": "tt5396394",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sojusznicy",
+   "en": "Heads of State",
+   "year": "2025",
+   "imdb": "tt13357520",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Joe Baby",
+   "en": "Joe Baby",
+   "year": "2024",
+   "imdb": "tt8950154",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Salve Maria",
+   "en": "Salve Maria",
+   "year": "2024",
+   "imdb": "tt21920688",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zaginiona dziewczyna",
+   "en": "Gone Girl",
+   "year": "2014",
+   "imdb": "tt2267998",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hacks 5 (9)",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hacks 5 (10)",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (8)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Poeta",
+   "en": "A Poet",
+   "year": "2025",
+   "imdb": "tt36544524",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ciało i dusza",
+   "en": "Ciało i dusza",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Jak bracia",
+   "en": "Homebound",
+   "year": "2025",
+   "imdb": "tt26733325",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mechaniczna pomarańcza",
+   "en": "Mechaniczna pomarańcza",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Natatorium",
+   "en": "Natatorium",
+   "year": "2024",
+   "imdb": "tt24177962",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Vitrival",
+   "en": "Vitrival",
+   "year": "2025",
+   "imdb": "tt35332621",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Co się zdarzyło w Las Vegas",
+   "en": "Co się zdarzyło w Las Vegas",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Eksperyment: Odsiadka 2 (5)",
+   "en": "Eksperyment Odsiadka",
+   "year": "2025",
+   "imdb": "tt39218857",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Amerykański gangster",
+   "en": "Amerykański gangster",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wyrwa",
+   "en": "The Breach",
+   "year": "2023",
+   "imdb": "tt25377908",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wszyscy święci",
+   "en": "Wszyscy święci",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rocznica",
+   "en": "Anniversary",
+   "year": "2025",
+   "imdb": "tt12583926",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pornografia",
+   "en": "Pornography",
+   "year": "2003",
+   "imdb": "tt0357037",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Czarne stokrotki (1)",
+   "en": "Strange Angels",
+   "year": "2024",
+   "imdb": "tt21142854",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Czarne stokrotki (2)",
+   "en": "Strange Angels",
+   "year": "2024",
+   "imdb": "tt21142854",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Żmijowisko (1)",
+   "en": "Żmijowisko (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żmijowisko (2)",
+   "en": "Żmijowisko (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żmijowisko (3)",
+   "en": "Żmijowisko (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żmijowisko (4)",
+   "en": "Żmijowisko (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Zrabowane dzieła sztuki (1)",
+   "en": "Miasta rytm: Zrabowane dzieła sztuki (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: I Follow Rivers. Mam rzekę we krwi",
+   "en": "Premiera: I Follow Rivers. Mam rzekę we krwi",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prawdziwa historia szeregowca Ryana",
+   "en": "Prawdziwa historia szeregowca Ryana",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wschodnia Kanada - mroźna kraina",
+   "en": "Wschodnia Kanada - mroźna kraina",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (13)",
+   "en": "O co biega? (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łowcy tajemnic Bałtyku: ORP Wicher (1)",
+   "en": "Łowcy tajemnic Bałtyku: ORP Wicher (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łowcy tajemnic Bałtyku: Terra (2)",
+   "en": "Łowcy tajemnic Bałtyku: Terra (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Łódź (5)",
+   "en": "Miasta rytm: Łódź (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Wrocław (6)",
+   "en": "Miasta rytm: Wrocław (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje (6)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najniebezpieczniejsze miejsca na świecie (4)",
+   "en": "Najniebezpieczniejsze miejsca na świecie (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 3 (6)",
+   "en": "Hot Roads - Najniebezpieczniejsze drogi świata 3 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Anglia z góry. Stadiony (7)",
+   "en": "Anglia z góry. Stadiony (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polowanie na Hitlera (3)",
+   "en": "The Hunt for Hitler",
+   "year": "2021",
+   "imdb": "tt13967286",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka (1)",
+   "en": "Pogotowie remontowe Wieśka (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka (2)",
+   "en": "Pogotowie remontowe Wieśka (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W rytmie wolności: The Rolling Stones (1)",
+   "en": "W rytmie wolności: The Rolling Stones (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Martwych nie boli",
+   "en": "The Dead Don't Hurt",
+   "year": "2023",
+   "imdb": "tt22773644",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ból i blask",
+   "en": "Ból i blask",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Król (6)",
+   "en": "Król (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Belfer 3 (6)",
+   "en": "Belfer 3 (6)",
+   "year": "",
+   "imdb": "nm1065454",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
