@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-03",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 494,
+ "source": "teleman.pl + IMDb verification",
+ "count": 600,
  "pairs": [
   {
    "orig": "Normal",
@@ -4394,6 +4394,960 @@
    "en": "Belfer 3 (6)",
    "year": "",
    "imdb": "nm1065454",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Po drugiej stronie globu",
+   "en": "Across the Universe",
+   "year": "2007",
+   "imdb": "tt0445922",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na planie 23 (48)",
+   "en": "The Eiger Sanction",
+   "year": "1975",
+   "imdb": "tt0072926",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Euforia: Powrót",
+   "en": "Euforia: Powrót",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Harry Potter i Zakon Feniksa",
+   "en": "Harry Potter and the Order of the Phoenix",
+   "year": "2007",
+   "imdb": "tt0373889",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Harry Potter i Książę Półkrwi",
+   "en": "Harry Potter i Książę Półkrwi",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Karate Kid: Legendy",
+   "en": "Karate Kid: Legends",
+   "year": "2025",
+   "imdb": "tt1674782",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Noc przed świętami w Krainie Czarów",
+   "en": "Noc przed świętami w Krainie Czarów",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Po prostu uwierz",
+   "en": "Believe",
+   "year": "2000",
+   "imdb": "tt0207333",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Horton słyszy Ktosia",
+   "en": "Horton słyszy Ktosia",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królewskie święta",
+   "en": "Królewskie święta",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Wielki Gatsby",
+   "en": "Premiera: Wielki Gatsby",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Saipan",
+   "en": "Saipan",
+   "year": "2025",
+   "imdb": "tt33093531",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nasz syn",
+   "en": "Not Our Son",
+   "year": "1995",
+   "imdb": "tt0110691",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "A potem się zobaczy",
+   "en": "A potem się zobaczy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Quad Gods: Gra o wszystko",
+   "en": "Molly's Game",
+   "year": "2017",
+   "imdb": "tt4209788",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Eleanor Wspaniała",
+   "en": "Eleanor Wspaniała",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 4: The Love Car Displacement (13)",
+   "en": "Teoria wielkiego podrywu 4: The Love Car Displacement (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 4: The Thespian Catalyst (14)",
+   "en": "Teoria wielkiego podrywu 4: The Thespian Catalyst (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 4: The Benefactor Factor (15)",
+   "en": "Teoria wielkiego podrywu 4: The Benefactor Factor (15)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Akademia Pana Kleksa",
+   "en": "Kleks Academy",
+   "year": "2023",
+   "imdb": "tt20857676",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Shrek ma wielkie oczy",
+   "en": "Scared Shrekless",
+   "year": "2010",
+   "imdb": "tt1725156",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Za duży na bajki 2",
+   "en": "Za duży na bajki 2",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Baby Driver",
+   "en": "Baby Driver",
+   "year": "2017",
+   "imdb": "tt3890160",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Diuna: Część druga",
+   "en": "Diuna: Część druga",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pan Wilk i spółka. Bad Guys",
+   "en": "Pan Wilk i spółka. Bad Guys",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Przyjaciele 7: The One with Monica and Chandler's Wedding: Part 1 (23)",
+   "en": "Przyjaciele 7: The One with Monica and Chandler's Wedding: Part 1 (23)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Przyjaciele 7: The One with Monica and Chandler's Wedding: Part 2 (24)",
+   "en": "Przyjaciele 7: The One with Monica and Chandler's Wedding: Part 2 (24)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Na planie 23 (45)",
+   "en": "Premiera: Na planie 23 (45)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czarne bractwo",
+   "en": "BlacKkKlansman",
+   "year": "2018",
+   "imdb": "tt7349662",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niewidzialna walka",
+   "en": "The Invisible Fight",
+   "year": "2023",
+   "imdb": "tt20420790",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mężczyzna, który widział niedźwiedzia",
+   "en": "Mężczyzna, który widział niedźwiedzia",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pod szarym niebem",
+   "en": "Under the Grey Sky",
+   "year": "2024",
+   "imdb": "tt32145913",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sępy",
+   "en": "Sępy",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Byłyśmy niebezpieczne",
+   "en": "Byłyśmy niebezpieczne",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tenet",
+   "en": "Tenet",
+   "year": "2020",
+   "imdb": "tt6723592",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Napięta struna",
+   "en": "Napięta struna",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Negocjator",
+   "en": "Landman",
+   "year": "2024",
+   "imdb": "tt14186672",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prawo ulicy 2 (7)",
+   "en": "The Wire",
+   "year": "2002",
+   "imdb": "tt0306414",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prawo ulicy 2 (8)",
+   "en": "The Wire",
+   "year": "2002",
+   "imdb": "tt0306414",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niemcy",
+   "en": "Naked Attraction - Dating Hautnah",
+   "year": "2017",
+   "imdb": "tt9048884",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mój stryj Jens",
+   "en": "Mój stryj Jens",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kłopoty rodzinne",
+   "en": "Kłopoty rodzinne",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Słone lato",
+   "en": "Słone lato",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Jedenaste: Znaj sąsiada swego",
+   "en": "Jedenaste: Znaj sąsiada swego",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Valmont",
+   "en": "Valmont",
+   "year": "1989",
+   "imdb": "tt0098575",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zanim zapomnimy",
+   "en": "Before We Forget",
+   "year": "2024",
+   "imdb": "tt17499100",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Przed końcem lata",
+   "en": "Przed końcem lata",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gdyby ulica Beale umiała mówić",
+   "en": "Gdyby ulica Beale umiała mówić",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Barwy dźwięków",
+   "en": "Barwy dźwięków",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kiler-ów 2-óch",
+   "en": "Kiler-ów 2-óch",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "LARP. Miłość, trolle i inne questy",
+   "en": "LARP. Miłość, trolle i inne questy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Girl Climber. Wspinaczka",
+   "en": "Girl Climber. Wspinaczka",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Arco",
+   "en": "Arco",
+   "year": "2025",
+   "imdb": "tt14883538",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pan Tadeusz",
+   "en": "Sir Thaddeus",
+   "year": "1999",
+   "imdb": "tt0170351",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Balony",
+   "en": "Balony",
+   "year": "2025",
+   "imdb": "tt38706626",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hollywood Buzz",
+   "en": "Hollywood Buzz",
+   "year": "1998",
+   "imdb": "tt0185803",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Trzy miłości",
+   "en": "Trzy miłości",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królestwo",
+   "en": "Królestwo",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królowa chmur",
+   "en": "Królowa chmur",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Call me lala",
+   "en": "Call Me Lala",
+   "year": "2024",
+   "imdb": "tt31324124",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "O psie, który jeździł koleją 2",
+   "en": "O psie, który jeździł koleją 2",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chopin, Chopin!",
+   "en": "Chopin, Chopin!",
+   "year": "2025",
+   "imdb": "tt33305572",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Skok na milion",
+   "en": "Le million",
+   "year": "2025",
+   "imdb": "tt32250381",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miasta rytm: Szczecin (3)",
+   "en": "Miasta rytm: Szczecin (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Wałbrzych (9)",
+   "en": "Miasta rytm: Wałbrzych (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Zakopane (4)",
+   "en": "Miasta rytm: Zakopane (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: Zatoka Tajlandzka, piękno tajskiego wybrzeża (8)",
+   "en": "Wszystkie kolory świata: Zatoka Tajlandzka, piękno tajskiego wybrzeża (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Naruto 7 (24)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 7 (25)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 7 (26)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Planeta Singli. Osiem historii: Test (3)",
+   "en": "Planeta Singli. Osiem historii",
+   "year": "2021",
+   "imdb": "tt15844710",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Planeta Singli. Osiem historii: Usłysz mnie (4)",
+   "en": "Planeta Singli. Osiem historii: Usłysz mnie (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Byłem królem: Paweł Brożek (5)",
+   "en": "Byłem królem: Paweł Brożek (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Byłem królem: Marcin Robak (6)",
+   "en": "Byłem królem: Marcin Robak (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Warszawa (8)",
+   "en": "Dan Cruickshank: Resurrecting History: Warsaw",
+   "year": "2015",
+   "imdb": "tt5269836",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "O co biega? (15)",
+   "en": "O co biega? (15)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łowcy tajemnic Bałtyku: Nowe odkrycie (5)",
+   "en": "Łowcy tajemnic Bałtyku: Nowe odkrycie (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łowcy tajemnic Bałtyku: Flugssicherungsschiff Boelcke (6)",
+   "en": "Łowcy tajemnic Bałtyku: Flugssicherungsschiff Boelcke (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Poznań (9)",
+   "en": "Miasta rytm: Poznań (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 3: Małopolska - region UNESCO (7)",
+   "en": "Polska z góry 3: Małopolska - region UNESCO (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 3: Od Wałbrzycha do Wrocławia (8)",
+   "en": "Polska z góry 3: Od Wałbrzycha do Wrocławia (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 3: Podgórze Rzeszowskie (9)",
+   "en": "Polska z góry 3: Podgórze Rzeszowskie (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (5)",
+   "en": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (6)",
+   "en": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W rytmie wolności: ABBA (2)",
+   "en": "W rytmie wolności: ABBA (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W rytmie wolności: Eric Clapton (3)",
+   "en": "W rytmie wolności: Eric Clapton (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (31)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (32)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hit the Mic - Zostań komentatorem! (6)",
+   "en": "Hit the Mic - Zostań komentatorem! (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Najniebezpieczniejsze miejsca na świecie (5)",
+   "en": "Najniebezpieczniejsze miejsca na świecie (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Złombol (6)",
+   "en": "Złombol (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Z archiwów historii: Nefretete (4)",
+   "en": "Z archiwów historii: Nefretete (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Futbolowa gorączka. Bitwa o Premier League (3)",
+   "en": "Futbolowa gorączka. Bitwa o Premier League (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Futbolowa gorączka. Bitwa o Premier League (4)",
+   "en": "Futbolowa gorączka. Bitwa o Premier League (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje (7)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 8 (12)",
+   "en": "Zholowani: ciężarówki w opałach 8 (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Belfer 3 (7)",
+   "en": "Belfer 3 (7)",
+   "year": "",
+   "imdb": "nm1065454",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Belfer 3 (8-ost.)",
+   "en": "Belfer 3",
+   "year": "2022",
+   "imdb": "tt31713942",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Polska z góry 3: Łużyce Górne (2)",
+   "en": "Polska z góry 3: Łużyce Górne (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL: Krzyż (11)",
+   "en": "The Office PL: Krzyż (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL: Prezentacja (12-ost.)",
+   "en": "The Office PL: Prezentacja (12-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Detektyw Foyle (3)",
+   "en": "Foyle's War",
+   "year": "2002",
+   "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Van der Valk 3 (3-ost.)",
+   "en": "Toos: De van der Valk ontvoering",
+   "year": "2026",
+   "imdb": "tt38681811",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Stan gry",
+   "en": "State of Play",
+   "year": "2009",
+   "imdb": "tt0473705",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Detektyw Foyle (4)",
+   "en": "Foyle's War",
+   "year": "2002",
+   "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Była sobie dziewczyna",
+   "en": "Premiera: Była sobie dziewczyna",
+   "year": "",
+   "imdb": "",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
