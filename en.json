@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-04",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 600,
+ "source": "teleman.pl + IMDb verification",
+ "count": 703,
  "pairs": [
   {
    "orig": "Normal",
@@ -5351,6 +5351,933 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
+  },
+  {
+   "orig": "Harry Potter i Insygnia Śmierci: część 1",
+   "en": "Harry Potter i Insygnia Śmierci: część 1",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Harry Potter i Insygnia Śmierci: Część 2",
+   "en": "Harry Potter i Insygnia Śmierci: Część 2",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Longing",
+   "en": "Longing",
+   "year": "2024",
+   "imdb": "tt8442220",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Na planie 23 (49)",
+   "en": "Premiera: Na planie 23 (49)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pies i Robot",
+   "en": "Robot Dreams",
+   "year": "2023",
+   "imdb": "tt13429870",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jumanji: Przygoda w dżungli",
+   "en": "Jumanji: Przygoda w dżungli",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bez wyjścia",
+   "en": "Bez wyjścia",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: W samym sercu morza",
+   "en": "In the Heart of the Sea",
+   "year": "2015",
+   "imdb": "tt1390411",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mortal Kombat",
+   "en": "Mortal Kombat II",
+   "year": "2026",
+   "imdb": "tt17490712",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Więzień labiryntu",
+   "en": "Więzień labiryntu",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Milcząca przyjaciółka",
+   "en": "Milcząca przyjaciółka",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W ogniu pasji",
+   "en": "Soul on Fire",
+   "year": "2025",
+   "imdb": "tt28078628",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zła kuratorka",
+   "en": "Zła kuratorka",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 4: The Cohabitation Formulation (16)",
+   "en": "Teoria wielkiego podrywu 4: The Cohabitation Formulation (16)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 4: The Toast Derivation (17)",
+   "en": "Teoria wielkiego podrywu 4: The Toast Derivation (17)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 4: The Prestidigitation Approximation (18)",
+   "en": "Teoria wielkiego podrywu 4: The Prestidigitation Approximation (18)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niesamowity Spider-Man",
+   "en": "The Amazing Spider-Man",
+   "year": "2012",
+   "imdb": "tt0948470",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Focus",
+   "en": "Focus",
+   "year": "2015",
+   "imdb": "tt2381941",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pewny kandydat. Jak nie zostać prezydentem",
+   "en": "Pewny kandydat. Jak nie zostać prezydentem",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dziki robot",
+   "en": "The Wild Robot",
+   "year": "2024",
+   "imdb": "tt29623480",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Batman - Początek",
+   "en": "Batman - Początek",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sprawa Friedy",
+   "en": "Capturing the Friedmans",
+   "year": "2003",
+   "imdb": "tt0342172",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Przyjaciele 8: The One After I Do (1)",
+   "en": "Przyjaciele 8: The One After I Do (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Przyjaciele 8: The One with the Red Sweater (2)",
+   "en": "Przyjaciele 8: The One with the Red Sweater (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Władca Pierścieni: Drużyna Pierścienia",
+   "en": "Władca Pierścieni: Drużyna Pierścienia",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodzina Potwornickich",
+   "en": "The Munsters Today",
+   "year": "1988",
+   "imdb": "tt0094518",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wielka mała koza",
+   "en": "Wielka mała koza",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oobah: Przekręt w słusznej sprawie (2)",
+   "en": "Oobah: Przekręt w słusznej sprawie (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Spinal Tap II: To nie koniec",
+   "en": "Spinal Tap II: The End Continues",
+   "year": "2025",
+   "imdb": "tt20222166",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 4: The Dream Team (5)",
+   "en": "The Dream Team",
+   "year": "1989",
+   "imdb": "tt0097235",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 4: The WeHo Ho (6)",
+   "en": "Ekipa 4: The WeHo Ho (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodzina Soprano 3: Second Opinion (7)",
+   "en": "Rodzina Soprano 3: Second Opinion (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Happyend",
+   "en": "Happyend",
+   "year": "2024",
+   "imdb": "tt29279903",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ella i John",
+   "en": "The Leisure Seeker",
+   "year": "2017",
+   "imdb": "tt3741632",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dziś wieczorem nie schodźmy na psy",
+   "en": "Dziś wieczorem nie schodźmy na psy",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Daremny hołd dla matczynej miłości",
+   "en": "Daremny hołd dla matczynej miłości",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "40 akrów",
+   "en": "40 akrów",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Do szpiku kości",
+   "en": "Do szpiku kości",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Solomama",
+   "en": "Solomamma",
+   "year": "2025",
+   "imdb": "tt35485652",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zima w Sokcho",
+   "en": "Winter in Sokcho",
+   "year": "2024",
+   "imdb": "tt30519830",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Szalona wiosna",
+   "en": "When Fucking Spring Is in the Air",
+   "year": "2024",
+   "imdb": "tt28756749",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Tort dla prezydenta",
+   "en": "The President's Cake",
+   "year": "2025",
+   "imdb": "tt36580119",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Za palmami",
+   "en": "Death in Paradise",
+   "year": "2011",
+   "imdb": "tt1888075",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Biały ślimak",
+   "en": "Biały ślimak",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Imię",
+   "en": "Imię",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kwiat ośmiu gór",
+   "en": "Kwiat ośmiu gór",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "MTV Unplugged: Maryla Rodowicz",
+   "en": "MTV Unplugged: Maryla Rodowicz",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Historia Apple'a. Jak sprzedać rewolucję",
+   "en": "Historia Apple'a. Jak sprzedać rewolucję",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Extrawurst",
+   "en": "Extrawurst",
+   "year": "2026",
+   "imdb": "tt36586751",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Yellowjackets 4 (2)",
+   "en": "Premiera: Yellowjackets 4 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Most do Terabithii",
+   "en": "Bridge to Terabithia",
+   "year": "2007",
+   "imdb": "tt0398808",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zwierzaki na zakręcie",
+   "en": "Zwierzaki na zakręcie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ida",
+   "en": "Ida",
+   "year": "2013",
+   "imdb": "tt2718492",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Liza Minnelli. Niesamowita historia absolutnie prawdziwa",
+   "en": "Liza Minnelli. Niesamowita historia absolutnie prawdziwa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zmiennokształtni 2",
+   "en": "Zmiennokształtni 2",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Brat",
+   "en": "Brother",
+   "year": "1997",
+   "imdb": "tt0118767",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cudowne życie",
+   "en": "Cudowne życie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Najpierw strzelaj, potem zwiedzaj",
+   "en": "In Bruges",
+   "year": "2008",
+   "imdb": "tt0780536",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miłość, seks & pandemia (2)",
+   "en": "Miłość, seks & pandemia (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry. Zamki, dworki, pałace: Dolny Śląsk (9)",
+   "en": "Polska z góry. Zamki, dworki, pałace: Dolny Śląsk (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry. Zamki, dworki, pałace: Na ziemi łódzkiej (10)",
+   "en": "Polska z góry. Zamki, dworki, pałace: Na ziemi łódzkiej (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Naruto 7 (18)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 7 (19)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 7 (20)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To nie jest zagadka kryminalna (5)",
+   "en": "This Is Not a Murder Mystery",
+   "year": "2025",
+   "imdb": "tt16528504",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To nie jest zagadka kryminalna (6)",
+   "en": "This Is Not a Murder Mystery",
+   "year": "2025",
+   "imdb": "tt16528504",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Making of CANAL+",
+   "en": "Canals: The Making of a Nation",
+   "year": "2015",
+   "imdb": "tt4974736",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (28)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (29)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nadzieja",
+   "en": "The Last Spark of Hope",
+   "year": "2023",
+   "imdb": "tt27989255",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "O co biega? (16)",
+   "en": "O co biega? (16)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łowcy tajemnic Bałtyku: Akademik Karpinsky (7)",
+   "en": "Łowcy tajemnic Bałtyku: Akademik Karpinsky (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łowcy tajemnic Bałtyku: Goya (8)",
+   "en": "Łowcy tajemnic Bałtyku: Goya (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Białystok (1)",
+   "en": "Miasta rytm: Białystok (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Sopot (2)",
+   "en": "Miasta rytm: Sopot (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 3: Śląsk Cieszyński (10)",
+   "en": "Polska z góry 3: Śląsk Cieszyński (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 3: Powiat Tatrzański (11)",
+   "en": "Polska z góry 3: Powiat Tatrzański (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry 3: Grodzisk Mazowiecki (12)",
+   "en": "Polska z góry 3: Grodzisk Mazowiecki (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oscar Schindler: trudne dziedzictwo",
+   "en": "Oscar Schindler: trudne dziedzictwo",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Larger than Life: Złota era boysbandów",
+   "en": "Larger than Life: Złota era boysbandów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ash Dykes: Wyprawa wzdłuż Żółtej Rzeki (1)",
+   "en": "Ash Dykes: Wyprawa wzdłuż Żółtej Rzeki (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (33)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (34)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Haaland podbija Anglię",
+   "en": "Haaland podbija Anglię",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Najniebezpieczniejsze miejsca na świecie (6)",
+   "en": "Najniebezpieczniejsze miejsca na świecie (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Co poszło nie tak 5 (1)",
+   "en": "Co poszło nie tak 5 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kolacja z Gavinem Rossdale'em (3)",
+   "en": "Kolacja z Gavinem Rossdale'em (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Odprawa przedmeczowa: Zapowiedź 17. kolejki Ekstraklasy",
+   "en": "Odprawa przedmeczowa: Zapowiedź 17. kolejki Ekstraklasy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje (8)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 8 (13)",
+   "en": "Zholowani: ciężarówki w opałach 8 (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Okręty wojenne (8)",
+   "en": "Okręty wojenne (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Złombol (5)",
+   "en": "Złombol (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lotnisko na Alasce 6 (7)",
+   "en": "V sest rano na letisti",
+   "year": "1958",
+   "imdb": "tt0354146",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Moje stare",
+   "en": "Moje stare",
+   "year": "2023",
+   "imdb": "tt28786908",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Polska z góry 3: Z biegiem Wisły. Od Czerwińska do Torunia (3)",
+   "en": "Polska z góry 3: Z biegiem Wisły. Od Czerwińska do Torunia (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W pamięci",
+   "en": "W pamięci",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W kogo ja się wrodziłem?",
+   "en": "W kogo ja się wrodziłem?",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Fuks",
+   "en": "Fluke",
+   "year": "1999",
+   "imdb": "tt0210056",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 2: Parapetówka (1)",
+   "en": "The Office PL 2: Parapetówka (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 2: Kurs BHP (2)",
+   "en": "The Office PL 2: Kurs BHP (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Karen Pirie (1/3)",
+   "en": "Dune: Part Three",
+   "year": "2026",
+   "imdb": "tt31378509",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na pustyni nie ma cienia",
+   "en": "No Ghosts on Good Street",
+   "year": "2025",
+   "imdb": "tt37592728",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Detektyw Foyle 2 (1)",
+   "en": "Foyle's War",
+   "year": "2002",
+   "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
   }
  ]
 }
