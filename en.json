@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-05",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 703,
+ "source": "teleman.pl + IMDb verification",
+ "count": 797,
  "pairs": [
   {
    "orig": "Normal",
@@ -6275,6 +6275,852 @@
    "en": "Foyle's War",
    "year": "2002",
    "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Noc w zoo",
+   "en": "Night of the Zoopocalypse",
+   "year": "2024",
+   "imdb": "tt29544253",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Budka z przekąskami",
+   "en": "Budka z przekąskami",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Strażniczka smoków",
+   "en": "Premiera: Strażniczka smoków",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Świąteczna modlitwa",
+   "en": "Premiera: Świąteczna modlitwa",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Order: Ciche braterstwo",
+   "en": "The Order",
+   "year": "2024",
+   "imdb": "tt26625693",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Panna młoda!",
+   "en": "Panna młoda!",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Źródło",
+   "en": "Źródło",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niesamowity Spider-Man 2",
+   "en": "The Amazing Spider-Man 2",
+   "year": "2014",
+   "imdb": "tt1872181",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Srebrna Gwiazda",
+   "en": "Silver Star",
+   "year": "2024",
+   "imdb": "tt8980622",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ostatnie wielkie dzieło",
+   "en": "Ostatnie wielkie dzieło",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lisa Frankenstein",
+   "en": "Lisa Frankenstein",
+   "year": "2024",
+   "imdb": "tt21188080",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mrugnij dwa razy",
+   "en": "Blink Twice",
+   "year": "2024",
+   "imdb": "tt14858658",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "G20",
+   "en": "G20",
+   "year": "2025",
+   "imdb": "tt23476986",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Milion minut",
+   "en": "A Million Minutes",
+   "year": "2024",
+   "imdb": "tt28618089",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Władca Pierścieni: Dwie wieże",
+   "en": "Władca Pierścieni: Dwie wieże",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Okiem Oscara",
+   "en": "Camera",
+   "year": "2024",
+   "imdb": "tt27516178",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Na planie 23 (46)",
+   "en": "Premiera: Na planie 23 (46)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ścieżki życia",
+   "en": "Ścieżki życia",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ona",
+   "en": "Ona",
+   "year": "",
+   "imdb": "nm0336125",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "All American 8 (8)",
+   "en": "All 8",
+   "year": "2017",
+   "imdb": "tt6097476",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (9)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (10)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (11)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "All American 8 (12)",
+   "en": "All American",
+   "year": "2018",
+   "imdb": "tt7414406",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Nieczysta gra",
+   "en": "Premiera: Nieczysta gra",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dziewięć królowych",
+   "en": "Dziewięć królowych",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wybuchowa para",
+   "en": "Knight and Day",
+   "year": "2010",
+   "imdb": "tt1013743",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Raport mniejszości",
+   "en": "Raport mniejszości",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tornado",
+   "en": "Tornado",
+   "year": "2025",
+   "imdb": "tt27721490",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Podziemny krąg",
+   "en": "Podziemny krąg",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Marzyciel",
+   "en": "Finding Neverland",
+   "year": "2004",
+   "imdb": "tt0308644",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hafekasi",
+   "en": "Hafekasi",
+   "year": "2023",
+   "imdb": "tt27609396",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dosięgnąć kosmosu",
+   "en": "Dosięgnąć kosmosu",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pan od muzyki",
+   "en": "The Chorus",
+   "year": "2004",
+   "imdb": "tt0372824",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miesiąc miodowy",
+   "en": "Miesiąc miodowy",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wpatrując się w słońce",
+   "en": "Wpatrując się w słońce",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Made in EU",
+   "en": "Made in EU",
+   "year": "2025",
+   "imdb": "tt37660486",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dawno temu w Gazie",
+   "en": "Once Upon a Time in America",
+   "year": "1984",
+   "imdb": "tt0087843",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Po prostu razem",
+   "en": "Hunting and Gathering",
+   "year": "2007",
+   "imdb": "tt0792965",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dla tych w kłopotach",
+   "en": "Dla tych w kłopotach",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacock",
+   "en": "Peacock",
+   "year": "2010",
+   "imdb": "tt1188113",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Charlie",
+   "en": "Charlie",
+   "year": "",
+   "imdb": "/family-entertainment-guide/",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cudowne dni",
+   "en": "Holy Days",
+   "year": "2026",
+   "imdb": "tt14734016",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Ojczyzna",
+   "en": "Premiera: Ojczyzna",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Norymberga",
+   "en": "Nuremberg",
+   "year": "2025",
+   "imdb": "tt29567915",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Death Race: Wyścig śmierci",
+   "en": "Death Race: Wyścig śmierci",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Megan is Missing",
+   "en": "Megan Is Missing",
+   "year": "2011",
+   "imdb": "tt1087461",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zmierzch",
+   "en": "Twilight",
+   "year": "2008",
+   "imdb": "tt1099212",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gdy zgasną światła",
+   "en": "Gdy zgasną światła",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Przebudzenie",
+   "en": "Awake",
+   "year": "2007",
+   "imdb": "tt0211933",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (1)",
+   "en": "Premiera: Naruto 8 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (2)",
+   "en": "Premiera: Naruto 8 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (3)",
+   "en": "Premiera: Naruto 8 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gorzko",
+   "en": "Kiss, Kiss!",
+   "year": "2022",
+   "imdb": "tt12858434",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 2: Młodzieżowy wyraz roku (7)",
+   "en": "The Office PL 2: Młodzieżowy wyraz roku (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 2: Wadliwa partia (8)",
+   "en": "The Office PL 2: Wadliwa partia (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 2: Pożegnania (9)",
+   "en": "The Office PL 2: Pożegnania (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cat's Eyes (5)",
+   "en": "Cat's Eye",
+   "year": "1985",
+   "imdb": "tt0088889",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cat's Eyes (6)",
+   "en": "Cat's Eye",
+   "year": "1985",
+   "imdb": "tt0088889",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (4)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (5)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Coldwater (3)",
+   "en": "Coldwater",
+   "year": "2025",
+   "imdb": "tt32778097",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hrabstwo Kerry: Dzika Irlandia (2)",
+   "en": "Hrabstwo Kerry: Dzika Irlandia (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Życie lwów",
+   "en": "Życie lwów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 5: Albania (1)",
+   "en": "Wszystkie kolory świata 5: Albania (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 5: Alentejo (2)",
+   "en": "Wszystkie kolory świata 5: Alentejo (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 5: Zachodnia Sumatra (3)",
+   "en": "Wszystkie kolory świata 5: Zachodnia Sumatra (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Narodziny dyktatury. Droga Hitlera do władzy",
+   "en": "Narodziny dyktatury. Droga Hitlera do władzy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Skandynawia. Nowa zimna wojna",
+   "en": "Putin, Russia and the West",
+   "year": "2011",
+   "imdb": "tt2131951",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "KarakoRun",
+   "en": "KarakoRun",
+   "year": "2023",
+   "imdb": "tt35853368",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Tragedia Titana - ostatnia wyprawa do wraku Titanica",
+   "en": "Tragedia Titana - ostatnia wyprawa do wraku Titanica",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt: zaskakujące pokrewieństwa",
+   "en": "Świat zwierząt: zaskakujące pokrewieństwa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (17)",
+   "en": "O co biega? (17)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Speedshop: warsztat marzeń (1)",
+   "en": "Speedshop: warsztat marzeń (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Planeta Abstrakcja - podróże poza szlakiem (1)",
+   "en": "Planeta Abstrakcja - podróże poza szlakiem (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Śladami Marco Polo (1)",
+   "en": "Śladami Marco Polo (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat: Mandalay (1)",
+   "en": "Koleją przez świat: Mandalay (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Co poszło nie tak 5 (6)",
+   "en": "Co poszło nie tak 5 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zabójcze drogi (1)",
+   "en": "Zabójcze drogi (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucona Ameryka 3 (3)",
+   "en": "Captain America: Civil War",
+   "year": "2016",
+   "imdb": "tt3498820",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W trasie z Normanem Reedusem (3)",
+   "en": "W trasie z Normanem Reedusem (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Furioza (4)",
+   "en": "Furious",
+   "year": "2026",
+   "imdb": "tt36303968",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W imię dziecka",
+   "en": "W imię dziecka",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stan wyjątkowy",
+   "en": "Stan wyjątkowy",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Podwójna gra",
+   "en": "Podwójna gra",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Anatomia strachu",
+   "en": "Trespass",
+   "year": "2011",
+   "imdb": "tt1674784",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zapowiedź",
+   "en": "Zapowiedź",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Każdy twój oddech",
+   "en": "Każdy twój oddech",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD: La Famiglia Patologgia (1)",
+   "en": "Edukacja XD: La Famiglia Patologgia (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD: Stolica (2)",
+   "en": "Edukacja XD: Stolica (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD (3)",
+   "en": "Devilish Education",
+   "year": "1995",
+   "imdb": "tt0114655",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Edukacja XD: Zasiedzenie (4)",
+   "en": "Edukacja XD: Zasiedzenie (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD: Pochówek okazjonalny (5)",
+   "en": "Edukacja XD: Pochówek okazjonalny (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Misie polarne",
+   "en": "Misie polarne",
+   "year": "2023",
+   "imdb": "tt28681325",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
