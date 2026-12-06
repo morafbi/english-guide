@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-06",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 797,
+ "source": "teleman.pl + IMDb verification",
+ "count": 889,
  "pairs": [
   {
    "orig": "Normal",
@@ -7124,6 +7124,834 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
+  },
+  {
+   "orig": "Supergirl",
+   "en": "Supergirl",
+   "year": "2026",
+   "imdb": "tt8814476",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Creed: Narodziny legendy",
+   "en": "Creed",
+   "year": "2015",
+   "imdb": "tt3076658",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Dzieci Audrey",
+   "en": "Premiera: Dzieci Audrey",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Materialiści",
+   "en": "Materialiści",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czempion",
+   "en": "Champion",
+   "year": "1949",
+   "imdb": "tt0041239",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pozłacany wiek 4 (6)",
+   "en": "Pozłacany wiek 4 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dźwiękowiec",
+   "en": "Dźwiękowiec",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Istoty fantastyczne",
+   "en": "IF",
+   "year": "2024",
+   "imdb": "tt11152168",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Emotki. Film",
+   "en": "The Emoji Movie",
+   "year": "2017",
+   "imdb": "tt4877122",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Warzywne opowieści: Piraci, którzy nic nie robią",
+   "en": "Warzywne opowieści: Piraci, którzy nic nie robią",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Przedświąteczny napad na bank",
+   "en": "Przedświąteczny napad na bank",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żywiciel rodziny",
+   "en": "Żywiciel rodziny",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Red Rocket",
+   "en": "Red Rocket",
+   "year": "2021",
+   "imdb": "tt13453006",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Killer's Game",
+   "en": "The Killer's Game",
+   "year": "2024",
+   "imdb": "tt0327785",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prawa ludzi",
+   "en": "Laws of Man",
+   "year": "2024",
+   "imdb": "tt18469390",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mumia: Film Lee Cronina",
+   "en": "Lee Cronin's The Mummy",
+   "year": "2026",
+   "imdb": "tt32612507",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Król rozrywki",
+   "en": "Król rozrywki",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królowa ringu",
+   "en": "Królowa ringu",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gorąca rywalizacja (4)",
+   "en": "Gorąca rywalizacja (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chętni na seks (7)",
+   "en": "Chętni na seks (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nocny lot 2 (5)",
+   "en": "Red Eye",
+   "year": "2024",
+   "imdb": "tt23897504",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nocny lot 2 (6)",
+   "en": "Red Eye",
+   "year": "2024",
+   "imdb": "tt23897504",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sisu: Droga do zemsty",
+   "en": "Sisu: Road to Revenge",
+   "year": "2025",
+   "imdb": "tt31844586",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rubieże",
+   "en": "Rubieże",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wrześniowe dzieci",
+   "en": "Wrześniowe dzieci",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mr. Deeds - milioner z przypadku",
+   "en": "Mr. Deeds",
+   "year": "2002",
+   "imdb": "tt0280590",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Piksele",
+   "en": "Pixels",
+   "year": "2015",
+   "imdb": "tt2120120",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rocky Balboa",
+   "en": "Rocky Balboa",
+   "year": "2006",
+   "imdb": "tt0479143",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Terminator",
+   "en": "The Terminator",
+   "year": "1984",
+   "imdb": "tt0088247",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Skąd pochodzimy",
+   "en": "Skąd pochodzimy",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Drugie życie",
+   "en": "Drugie życie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Delikatne liście",
+   "en": "Delikatne liście",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Skąd się bierze wiatr",
+   "en": "Skąd się bierze wiatr",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nade mną niebo, w dolinie ja",
+   "en": "Nade mną niebo, w dolinie ja",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Fala",
+   "en": "The Other End",
+   "year": "2016",
+   "imdb": "tt5657776",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Whiplash",
+   "en": "Whiplash",
+   "year": "2014",
+   "imdb": "tt2582802",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Powrót Saturna",
+   "en": "Powrót Saturna",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Westhampton",
+   "en": "Westhampton",
+   "year": "2025",
+   "imdb": "tt8760450",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Lepiej być nie może",
+   "en": "Lepiej być nie może",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Pogoń za sukcesem (9)",
+   "en": "The Office PL 6: Pogoń za sukcesem (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Karaoke (10)",
+   "en": "The Office PL 6: Karaoke (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Piłka nożna: PKO BP Ekstraklasa",
+   "en": "Piłka nożna: PKO BP Ekstraklasa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Gwiazdka w środku lata",
+   "en": "Premiera: Gwiazdka w środku lata",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Strefa uderzenia",
+   "en": "Blackout",
+   "year": "2026",
+   "imdb": "tt34673881",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Przepis na morderstwo",
+   "en": "How to Make a Killing",
+   "year": "2026",
+   "imdb": "tt4357198",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Masz na imię Justine",
+   "en": "Masz na imię Justine",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Saga \"Zmierzch\": Księżyc w nowiu",
+   "en": "Saga \"Zmierzch\": Księżyc w nowiu",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Afterburn",
+   "en": "Canal+ Film w akcji: Afterburn",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Mexicali. Ziemia bezprawia",
+   "en": "Canal+ Film w akcji: Mexicali. Ziemia bezprawia",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Skarbek",
+   "en": "Skarbek i tajemnica magicznego sreberka",
+   "year": "2025",
+   "imdb": "tt12869464",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dom 1000 trupów",
+   "en": "Dom 1000 trupów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polana pośród brzeziny",
+   "en": "Polana pośród brzeziny",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (4)",
+   "en": "Premiera: Naruto 8 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (5)",
+   "en": "Premiera: Naruto 8 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (6)",
+   "en": "Premiera: Naruto 8 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry. Zamki, dworki, pałace: Jura Krakowsko-Częstochowska (4/12)",
+   "en": "Polska z góry. Zamki, dworki, pałace: Jura Krakowsko-Częstochowska (4/12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry. Zamki, dworki, pałace: Pomorze Środkowe (5)",
+   "en": "Polska z góry. Zamki, dworki, pałace: Pomorze Środkowe (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry. Zamki, dworki, pałace: Opolszczyzna (6)",
+   "en": "Polska z góry. Zamki, dworki, pałace: Opolszczyzna (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: True Beauty (7)",
+   "en": "Premiera: True Beauty (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Lovely Runner (7)",
+   "en": "Premiera: Lovely Runner (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (6)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (7)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Król (3)",
+   "en": "Król (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Holiday",
+   "en": "The Holiday",
+   "year": "2006",
+   "imdb": "tt0457939",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Katastrofy z góry: okiem satelity (5)",
+   "en": "Katastrofy z góry: okiem satelity (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Katastrofy z góry: okiem satelity (6)",
+   "en": "Katastrofy z góry: okiem satelity (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 5: Drôme (4)",
+   "en": "Wszystkie kolory świata 5: Drôme (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 5: Gabon (5)",
+   "en": "Wszystkie kolory świata 5: Gabon (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wyspa olbrzymów",
+   "en": "Wyspa olbrzymów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W smartfonach prezydentów",
+   "en": "W smartfonach prezydentów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zapaleńcy. Historia polskiego filmu animowanego",
+   "en": "Zapaleńcy. Historia polskiego filmu animowanego",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czy AI zabija internet?",
+   "en": "Czy AI zabija internet?",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Maria Callas. Nieznane lata",
+   "en": "Maria Callas. Nieznane lata",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lasy Atlantyckie Brazylii",
+   "en": "Lasy Atlantyckie Brazylii",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (18)",
+   "en": "O co biega? (18)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Ja, żołnierz (3)",
+   "en": "Rekruci: Ja, żołnierz (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na krawędzi możliwości (11)",
+   "en": "Na krawędzi możliwości (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na krawędzi możliwości (12)",
+   "en": "Na krawędzi możliwości (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Na straży (5)",
+   "en": "Premiera: Na straży (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Najbardziej ekstremalne miejsca na świecie 2 (4)",
+   "en": "Najbardziej ekstremalne miejsca na świecie 2 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Montana: na dzikiej północy (5)",
+   "en": "Montana: na dzikiej północy (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Off road: na ratunek (1)",
+   "en": "Premiera: Off road: na ratunek (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na straży (5)",
+   "en": "Na straży (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hit the Mic - Zostań komentatorem! (5)",
+   "en": "Hit the Mic - Zostań komentatorem! (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "P.S. Kocham Cię",
+   "en": "P.S. Kocham Cię",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Van der Valk 4 (1/3)",
+   "en": "Dune: Part Three",
+   "year": "2026",
+   "imdb": "tt31378509",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W pokoju obok",
+   "en": "The Room Next Door",
+   "year": "2024",
+   "imdb": "tt29439114",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Edukacja XD: Dziedzictwo dyrektora Bogusiaka (6)",
+   "en": "Edukacja XD: Dziedzictwo dyrektora Bogusiaka (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD: Śladami Szmula Rojzmana (7)",
+   "en": "Edukacja XD: Śladami Szmula Rojzmana (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD: Ojczyzna przodków (8)",
+   "en": "Edukacja XD: Ojczyzna przodków (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD: Sekret Arcychama (9)",
+   "en": "Edukacja XD: Sekret Arcychama (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Edukacja XD: Jak sprzedałem Polskę Żydom (10)",
+   "en": "Edukacja XD: Jak sprzedałem Polskę Żydom (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
   }
  ]
 }
