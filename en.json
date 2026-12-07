@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-07",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 889,
+ "source": "teleman.pl + IMDb verification",
+ "count": 969,
  "pairs": [
   {
    "orig": "Normal",
@@ -1405,7 +1405,7 @@
    "orig": "Red Flags",
    "en": "Red Flags",
    "year": "",
-   "imdb": "",
+   "imdb": "tt38494756",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1432,7 +1432,7 @@
    "orig": "Odsúdený",
    "en": "Conviction",
    "year": "",
-   "imdb": "",
+   "imdb": "tt39848167",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1468,7 +1468,7 @@
    "orig": "Pátranie po Zlatom kalendári",
    "en": "El Dorado - City of Gold",
    "year": "",
-   "imdb": "",
+   "imdb": "nm0544764",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -1990,7 +1990,7 @@
    "orig": "Upratovacia čata",
    "en": "The Clean Up Crew",
    "year": "",
-   "imdb": "",
+   "imdb": "tt52723241",
    "ch": "JOJCinema",
    "src": "tvprogram.online",
    "via": "tvprogram-en"
@@ -3034,7 +3034,7 @@
    "orig": "Oblak",
    "en": "Nube",
    "year": "2023",
-   "imdb": "",
+   "imdb": "tt33257545",
    "ch": "Cinemax.pl",
    "src": "tvprofil tvprogram",
    "via": "tvprofil-only"
@@ -7952,6 +7952,726 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
+  },
+  {
+   "orig": "Dzieci Audrey",
+   "en": "Audrey's Children",
+   "year": "2024",
+   "imdb": "tt12704978",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Twórca",
+   "en": "Twórca",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Pozłacany wiek 4 (6)",
+   "en": "Premiera: Pozłacany wiek 4 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Amerykański zakładnik (6)",
+   "en": "Premiera: Amerykański zakładnik (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Fachowiec",
+   "en": "A Working Man",
+   "year": "2025",
+   "imdb": "tt9150192",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Oddaj ją",
+   "en": "Oddaj ją",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gerta Schnirch (1)",
+   "en": "Gerta Schnirch",
+   "year": "2026",
+   "imdb": "tt36941840",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gerta Schnirch (2)",
+   "en": "Gerta Schnirch",
+   "year": "2026",
+   "imdb": "tt36941840",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Batman",
+   "en": "Batman Begins",
+   "year": "2005",
+   "imdb": "tt0372784",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sypiając z innymi",
+   "en": "Sypiając z innymi",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wiking",
+   "en": "The Northman",
+   "year": "2022",
+   "imdb": "tt11138512",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ostatni wiking",
+   "en": "The Last Viking",
+   "year": "2025",
+   "imdb": "tt27817389",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dzień Bastylii",
+   "en": "Dzień Bastylii",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dalekie od polityki",
+   "en": "Dalekie od polityki",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nowy początek",
+   "en": "Nowy początek",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 4: The Day Fu*kers (7)",
+   "en": "Ekipa 4: The Day Fu*kers (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 4: Gary's Desk (8)",
+   "en": "Ekipa 4: Gary's Desk (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodzina Soprano 3: He Is Risen (8)",
+   "en": "Rodzina Soprano 3: He Is Risen (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Branża 4 (2)",
+   "en": "Branża 4 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Motocykliści",
+   "en": "Premiera: Motocykliści",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Amerykański zakładnik (6)",
+   "en": "Amerykański zakładnik (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gioia to radość",
+   "en": "Gioia to radość",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nowe życie",
+   "en": "Nowe życie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chcę być jak ty",
+   "en": "Chcę być jak ty",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Powrót",
+   "en": "Powrót",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Luzaczki",
+   "en": "Freaks and Geeks",
+   "year": "1999",
+   "imdb": "tt0193676",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Deszcze nad klubem Babel",
+   "en": "Rains Over Babel",
+   "year": "2025",
+   "imdb": "tt32808757",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Triumf",
+   "en": "Triumph",
+   "year": "2024",
+   "imdb": "tt21905244",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gorzkie złoto",
+   "en": "Gorzkie złoto",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Małe miłości",
+   "en": "Małe miłości",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Omaha",
+   "en": "Omaha",
+   "year": "2025",
+   "imdb": "tt29253299",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Więzień",
+   "en": "Więzień",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Malu",
+   "en": "Malu",
+   "year": "2024",
+   "imdb": "tt28500076",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Co ci jest, dziewczyno",
+   "en": "Little Trouble Girls",
+   "year": "2025",
+   "imdb": "tt28834646",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mozzarella",
+   "en": "Mozzarella Stories",
+   "year": "2011",
+   "imdb": "tt1667438",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Listy miłosne",
+   "en": "Listy miłosne",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Norah",
+   "en": "Norah",
+   "year": "2023",
+   "imdb": "tt9376490",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wicked",
+   "en": "Wicked",
+   "year": "2024",
+   "imdb": "tt1262426",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. Exiles (6)",
+   "en": "Premiera: S.W.A.T. Exiles (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Młode matki",
+   "en": "Młode matki",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Yellowjackets 4 (2)",
+   "en": "Yellowjackets",
+   "year": "2021",
+   "imdb": "tt11041332",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zakochany bez pamięci",
+   "en": "Zakochany bez pamięci",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Silniejszy",
+   "en": "Shocker",
+   "year": "1989",
+   "imdb": "tt0098320",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pompeje",
+   "en": "Pompeii",
+   "year": "2014",
+   "imdb": "tt1921064",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wieczór polityczny: Pogłoski",
+   "en": "Wieczór polityczny: Pogłoski",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wieczór polityczny: Norymberga",
+   "en": "Wieczór polityczny: Norymberga",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lwica",
+   "en": "Wildcat",
+   "year": "2025",
+   "imdb": "tt36153493",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (28)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (29)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (30)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Maria Antonina (3)",
+   "en": "Marie Antoinette",
+   "year": "2006",
+   "imdb": "tt0422720",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Maria Antonina (4)",
+   "en": "Marie Antoinette",
+   "year": "2006",
+   "imdb": "tt0422720",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Walking Dead: Dead City 3 (3)",
+   "en": "The Walking Dead: Dead City",
+   "year": "2023",
+   "imdb": "tt18546730",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Walking Dead: Dead City 3 (4)",
+   "en": "The Walking Dead: Dead City",
+   "year": "2023",
+   "imdb": "tt18546730",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Small World (1)",
+   "en": "Refugee Kids: One Small School Takes on the World",
+   "year": "2014",
+   "imdb": "tt3560414",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wszystkie kolory świata 5: Południowy Wietnam (6)",
+   "en": "Wszystkie kolory świata 5: Południowy Wietnam (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 5: Jukatan (7)",
+   "en": "Wszystkie kolory świata 5: Jukatan (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "24 godziny na kole podbiegunowym",
+   "en": "Open All Hours",
+   "year": "1976",
+   "imdb": "tt0074036",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Julia Pirotte. Piękno i siła",
+   "en": "Julia Pirotte. Piękno i siła",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Arktyczna przyroda Laponii",
+   "en": "Arktyczna przyroda Laponii",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Victor Wembanyama",
+   "en": "Victor Wembanyama - Nike Once a Year Nike X NBA",
+   "year": "2024",
+   "imdb": "tt36678387",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Tybet kontra Chiny",
+   "en": "Tybet kontra Chiny",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (19)",
+   "en": "O co biega? (19)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Polegamy na sobie (5)",
+   "en": "Rekruci: Polegamy na sobie (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Walka płci (6)",
+   "en": "Rekruci: Walka płci (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Twardzielki: Dominika Rembelska (4)",
+   "en": "Twardzielki: Dominika Rembelska (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lotnisko na Alasce 6 (8)",
+   "en": "V sest rano na letisti",
+   "year": "1958",
+   "imdb": "tt0354146",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Lotnisko na Alasce 6 (9)",
+   "en": "Premiera: Lotnisko na Alasce 6 (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (3)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porzucone konstrukcje (10)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najbardziej ekstremalne miejsca na świecie 2 (2)",
+   "en": "Najbardziej ekstremalne miejsca na świecie 2 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sekret Madeleine Collins",
+   "en": "Madeleine Collins",
+   "year": "2021",
+   "imdb": "tt11310670",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Detektyw Foyle 2 (2)",
+   "en": "Foyle's War",
+   "year": "2002",
+   "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niewierny",
+   "en": "Infidel",
+   "year": "2019",
+   "imdb": "tt11229780",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Blizna (1/8)",
+   "en": "The Hateful Eight",
+   "year": "2015",
+   "imdb": "tt3460252",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Blizna (2)",
+   "en": "Feliz NaviDAD",
+   "year": "2020",
+   "imdb": "tt11192852",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dziewczyna z igłą",
+   "en": "Dziewczyna z igłą",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prosta sprawa (1/6)",
+   "en": "6 Underground",
+   "year": "2019",
+   "imdb": "tt8106534",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kot",
+   "en": "The Cat in the Hat",
+   "year": "2026",
+   "imdb": "tt2321555",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Minuta ciszy (1/6)",
+   "en": "6 Underground",
+   "year": "2019",
+   "imdb": "tt8106534",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
   }
  ]
 }
