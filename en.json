@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-08",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 969,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1052,
  "pairs": [
   {
    "orig": "Normal",
@@ -8669,6 +8669,753 @@
    "en": "6 Underground",
    "year": "2019",
    "imdb": "tt8106534",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Merv",
+   "en": "Merv",
+   "year": "2025",
+   "imdb": "tt31281659",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Cormoran Strike: Wartka śmierć (1)",
+   "en": "Premiera: Cormoran Strike: Wartka śmierć (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Cormoran Strike: Wartka śmierć (2)",
+   "en": "Premiera: Cormoran Strike: Wartka śmierć (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Outlander: Krew z krwi 2 (9)",
+   "en": "Premiera: Outlander: Krew z krwi 2 (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nikt",
+   "en": "Nobody",
+   "year": "2021",
+   "imdb": "tt7888964",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koszmar minionego lata",
+   "en": "I Know What You Did Last Summer",
+   "year": "2025",
+   "imdb": "tt4045450",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na planie 23 (49)",
+   "en": "The Eiger Sanction",
+   "year": "1975",
+   "imdb": "tt0072926",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Piotruś Królik",
+   "en": "Piotruś Królik",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Vinci 2",
+   "en": "Vinci 2",
+   "year": "2025",
+   "imdb": "tt33294672",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "21 Jump Street",
+   "en": "21 Jump Street",
+   "year": "2012",
+   "imdb": "tt1232829",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Egzorcysta: Historia prawdziwa",
+   "en": "Egzorcysta: Historia prawdziwa",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klopsiki i inne zjawiska pogodowe",
+   "en": "Cloudy with a Chance of Meatballs",
+   "year": "2009",
+   "imdb": "tt0844471",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 4: The Young and the Stoned (9)",
+   "en": "Ekipa 4: The Young and the Stoned (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 4: Snow Job (10)",
+   "en": "Tim and Eric Awesome Show Great Job! Awesome 10 Year Anniversary Version, Great Job?",
+   "year": "2017",
+   "imdb": "tt7313310",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodzina Soprano 3: The Telltale Moozadell (9)",
+   "en": "Rodzina Soprano 3: The Telltale Moozadell (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "No hej!",
+   "en": "Oh, Hi!",
+   "year": "2025",
+   "imdb": "tt33292655",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cormoran Strike: Wartka śmierć (1)",
+   "en": "Cormoran Strike: Wartka śmierć (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cormoran Strike: Wartka śmierć (2)",
+   "en": "Cormoran Strike: Wartka śmierć (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (9)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Duse",
+   "en": "Duse",
+   "year": "2025",
+   "imdb": "tt31415482",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Moje miejsce jest tutaj",
+   "en": "My Place Is Here",
+   "year": "2024",
+   "imdb": "tt11771316",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Przetrzymać tę miłość",
+   "en": "Przetrzymać tę miłość",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Płynąc do domu",
+   "en": "Płynąc do domu",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mizerykordia",
+   "en": "Misericordia",
+   "year": "2024",
+   "imdb": "tt32085997",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Triada",
+   "en": "Triptych",
+   "year": "2023",
+   "imdb": "tt20565150",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Francuski minister",
+   "en": "The French Minister",
+   "year": "2013",
+   "imdb": "tt2609222",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Simon z gór",
+   "en": "Simon z gór",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nieznajomy pod Wielkim Łukiem",
+   "en": "Nieznajomy pod Wielkim Łukiem",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lobster",
+   "en": "The Lobster",
+   "year": "2015",
+   "imdb": "tt3464902",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Księżyc",
+   "en": "Księżyc",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nieważkość",
+   "en": "Nieważkość",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Strażniczka",
+   "en": "Strażniczka",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Miroirs III. Barka na oceanie",
+   "en": "Miroirs No. 3",
+   "year": "2025",
+   "imdb": "tt32247943",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Zatrucia w Salisbury. Nieznane wątki (1)",
+   "en": "Premiera: Zatrucia w Salisbury. Nieznane wątki (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Eksperyment: Odsiadka 2 (6)",
+   "en": "Eksperyment Odsiadka",
+   "year": "2025",
+   "imdb": "tt39218857",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "American Psycho",
+   "en": "American Psycho",
+   "year": "2000",
+   "imdb": "tt0144084",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Piep*zyć walentynki",
+   "en": "Piep*zyć walentynki",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kiler",
+   "en": "Kiler",
+   "year": "1997",
+   "imdb": "tt0127626",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Guru",
+   "en": "Guru",
+   "year": "2025",
+   "imdb": "tt31777964",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Syn przeznaczenia",
+   "en": "The Carpenter's Son",
+   "year": "2025",
+   "imdb": "tt32304349",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Herosi wojny",
+   "en": "Long Gone Heroes",
+   "year": "2024",
+   "imdb": "tt6001846",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Protector",
+   "en": "Protector",
+   "year": "2025",
+   "imdb": "tt34471850",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wszystko, czego nie zdążyliśmy powiedzieć (4)",
+   "en": "Wszystko, czego nie zdążyliśmy powiedzieć (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystko, czego nie zdążyliśmy powiedzieć (5)",
+   "en": "Wszystko, czego nie zdążyliśmy powiedzieć (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystko, czego nie zdążyliśmy powiedzieć (6)",
+   "en": "Wszystko, czego nie zdążyliśmy powiedzieć (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Daleka Północ odkryta na nowo (1)",
+   "en": "Daleka Północ odkryta na nowo (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Daleka Północ odkryta na nowo (2)",
+   "en": "Daleka Północ odkryta na nowo (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Król i zdobywca (3)",
+   "en": "Król i zdobywca (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Król i zdobywca (4)",
+   "en": "Król i zdobywca (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pieniądze i krew (3)",
+   "en": "Pieniądze i krew (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pieniądze i krew (4)",
+   "en": "Pieniądze i krew (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czarne stokrotki (3)",
+   "en": "Strange Angels",
+   "year": "2024",
+   "imdb": "tt21142854",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Czarne stokrotki (4)",
+   "en": "Strange Angels",
+   "year": "2024",
+   "imdb": "tt21142854",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (3)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sekretne życie lasów mangrowych (3)",
+   "en": "Sekretne życie lasów mangrowych (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dalajlama. Przez mądrość do szczęścia",
+   "en": "Dalajlama. Przez mądrość do szczęścia",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Morze Południowochińskie. Kolejny punkt zapalny?",
+   "en": "Morze Południowochińskie. Kolejny punkt zapalny?",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "FBI - burzliwa dekada (5)",
+   "en": "FBI - burzliwa dekada (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sekrety skrajnej prawicy",
+   "en": "Sekrety skrajnej prawicy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (20)",
+   "en": "O co biega? (20)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Człowiek kontra maszyna (7)",
+   "en": "Rekruci: Człowiek kontra maszyna (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Życie studenckie (8)",
+   "en": "Rekruci: Życie studenckie (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Twardzielki: Joanna Jędrzejczyk (7)",
+   "en": "Twardzielki: Joanna Jędrzejczyk (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Twardzielki: Sylwia Kusiak (8)",
+   "en": "Twardzielki: Sylwia Kusiak (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lotnisko na Alasce 6 (9)",
+   "en": "V sest rano na letisti",
+   "year": "1958",
+   "imdb": "tt0354146",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Champions Club",
+   "en": "Comedy Club with Champions",
+   "year": "2022",
+   "imdb": "tt27048577",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Lotnisko na Alasce 6 (10)",
+   "en": "Premiera: Lotnisko na Alasce 6 (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Piłka nożna: Liga Mistrzów UEFA",
+   "en": "Piłka nożna: Liga Mistrzów UEFA",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje (11)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najbardziej ekstremalne miejsca na świecie 2 (3)",
+   "en": "Najbardziej ekstremalne miejsca na świecie 2 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pokonani (1)",
+   "en": "The Way Back",
+   "year": "2010",
+   "imdb": "tt1023114",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Survivalowa rodzina (6)",
+   "en": "Survivalowa Rodzina",
+   "year": "2019",
+   "imdb": "tt11953610",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Polowanie na Hitlera (10)",
+   "en": "The Hunt for Hitler",
+   "year": "2021",
+   "imdb": "tt13967286",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka (8)",
+   "en": "Pogotowie remontowe Wieśka (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka (9)",
+   "en": "Pogotowie remontowe Wieśka (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Perfect Days",
+   "en": "Perfect Days",
+   "year": "2023",
+   "imdb": "tt27503384",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Detektyw Foyle 2 (3)",
+   "en": "Foyle's War",
+   "year": "2002",
+   "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Rącze konie",
+   "en": "Premiera: Rącze konie",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Błękitny szlak",
+   "en": "Błękitny szlak",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prosta sprawa (2)",
+   "en": "Simple Case",
+   "year": "2024",
+   "imdb": "tt32974132",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pan młody",
+   "en": "Pan młody",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Warszawa, Holandia",
+   "en": "Warszawa, Holandia",
+   "year": "2023",
+   "imdb": "tt29281221",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Minuta ciszy (2)",
+   "en": "A Minute of Silence",
+   "year": "2022",
+   "imdb": "tt15802666",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
