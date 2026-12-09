@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-09",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1052,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1121,
  "pairs": [
   {
    "orig": "Normal",
@@ -9413,6 +9413,627 @@
   },
   {
    "orig": "Minuta ciszy (2)",
+   "en": "A Minute of Silence",
+   "year": "2022",
+   "imdb": "tt15802666",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ciche miejsce 2",
+   "en": "A Quiet Place Part II",
+   "year": "2020",
+   "imdb": "tt8332922",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Z willi do celi",
+   "en": "Neuilly-Poissy",
+   "year": "2024",
+   "imdb": "tt31014730",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mare z Easttown: Enter Number Two (3)",
+   "en": "Mare z Easttown: Enter Number Two (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mare z Easttown: Poor Sisyphus (4)",
+   "en": "Mare z Easttown: Poor Sisyphus (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nasienie świętej figi",
+   "en": "Nasienie świętej figi",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klopsiki kontratakują",
+   "en": "Klopsiki kontratakują",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 4: No Cannes Do (11)",
+   "en": "Ekipa 4: No Cannes Do (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 4: The Cannes Kids (12)",
+   "en": "Ekipa 4: The Cannes Kids (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodzina Soprano 3: To Save Us All from Satan's Power (10)",
+   "en": "Rodzina Soprano 3: To Save Us All from Satan's Power (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Branża 4 (3)",
+   "en": "Branża 4 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gorąca rywalizacja (5)",
+   "en": "Gorąca rywalizacja (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Victor Frankenstein",
+   "en": "Victor Frankenstein",
+   "year": "2015",
+   "imdb": "tt1976009",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dziki diament",
+   "en": "Wild Diamond",
+   "year": "2024",
+   "imdb": "tt28319139",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Amerykańska fikcja",
+   "en": "Amerykańska fikcja",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chora",
+   "en": "Raja Raja Chora",
+   "year": "2021",
+   "imdb": "tt13249198",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Próg bólu",
+   "en": "Próg bólu",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Krokodyle łzy",
+   "en": "Krokodyle łzy",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "3mwh",
+   "en": "3MWh",
+   "year": "2025",
+   "imdb": "tt37061862",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ciche życie",
+   "en": "Ciche życie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nikt mnie nie kocha",
+   "en": "Nobody Likes Me",
+   "year": "2024",
+   "imdb": "tt13599798",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zróbcie hałas",
+   "en": "Zróbcie hałas",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Faruk",
+   "en": "Faruk",
+   "year": "2024",
+   "imdb": "tt30440590",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Życie to suka",
+   "en": "Życie to suka",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Serce to mięsień",
+   "en": "Serce to mięsień",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Killer",
+   "en": "The Killer",
+   "year": "2023",
+   "imdb": "tt1136617",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Eksperyment: Odsiadka 2: Odcinek specjalny, część 1 (1)",
+   "en": "Premiera: Eksperyment: Odsiadka 2: Odcinek specjalny, część 1 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dziedzictwo Bourne'a",
+   "en": "The Bourne Legacy",
+   "year": "2012",
+   "imdb": "tt1194173",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Piep*zyć Mickiewicza 3",
+   "en": "Piep*zyć Mickiewicza 3",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wielka Warszawska",
+   "en": "The Great Warsaw Race",
+   "year": "2025",
+   "imdb": "tt33295270",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Aria di bravura",
+   "en": "Aria di Bravura",
+   "year": "2025",
+   "imdb": "tt41399611",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premierowa jazda: Łukasz Sychowicz",
+   "en": "Premierowa jazda: Łukasz Sychowicz",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "To był zwykły przypadek",
+   "en": "To był zwykły przypadek",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Siła oporu",
+   "en": "Siła oporu",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 2: Powrót Gosi (11)",
+   "en": "The Office PL 2: Powrót Gosi (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 2: Piknik (12)",
+   "en": "The Office PL 2: Piknik (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Apollo w ogniu (1)",
+   "en": "Apollo w ogniu (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Apollo w ogniu (2)",
+   "en": "Jarhead 2: Field of Fire",
+   "year": "2014",
+   "imdb": "tt3699508",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodziny takie jak nasza (3)",
+   "en": "Families Like Ours",
+   "year": "2024",
+   "imdb": "tt12963502",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodziny takie jak nasza (4)",
+   "en": "Families Like Ours",
+   "year": "2024",
+   "imdb": "tt12963502",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Scarlet Hill (3)",
+   "en": "Moon Lovers: Scarlet Heart Ryeo",
+   "year": "2016",
+   "imdb": "tt5320412",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Scarlet Hill (4)",
+   "en": "Moon Lovers: Scarlet Heart Ryeo",
+   "year": "2016",
+   "imdb": "tt5320412",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (5)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (6)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Chwile szczęścia (5)",
+   "en": "Chwile szczęścia (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zapomniane świątynie Tybetu: Królestwo Mustangu",
+   "en": "Zapomniane świątynie Tybetu: Królestwo Mustangu",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gaza oczami reporterów",
+   "en": "Gaza oczami reporterów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dahomej",
+   "en": "Dahomey",
+   "year": "2024",
+   "imdb": "tt31015216",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W poszukiwaniu piękna",
+   "en": "W poszukiwaniu piękna",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (21)",
+   "en": "O co biega? (21)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Egzaminy (9)",
+   "en": "Rekruci: Egzaminy (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Nowe początki (10)",
+   "en": "Rekruci: Nowe początki (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Złombol (2)",
+   "en": "Złombol (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 4 (1)",
+   "en": "Straż graniczna USA 4 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (1)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje (12)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pokonani (2)",
+   "en": "Die Hard 2",
+   "year": "1990",
+   "imdb": "tt0099423",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Survivalowa rodzina (7)",
+   "en": "Survivalowa Rodzina",
+   "year": "2019",
+   "imdb": "tt11953610",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka (10)",
+   "en": "Pogotowie remontowe Wieśka (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Zrabowane dzieła sztuki",
+   "en": "Miasta rytm: Zrabowane dzieła sztuki",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry: Stadiony: Łódź (1)",
+   "en": "Polska z góry: Stadiony: Łódź (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry: Stadiony: Wrocław (2)",
+   "en": "Polska z góry: Stadiony: Wrocław (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Detektyw Foyle 2 (4)",
+   "en": "Foyle's War",
+   "year": "2002",
+   "imdb": "tt0310455",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Blizna (3)",
+   "en": "Il giorno della prima di Close Up",
+   "year": "1996",
+   "imdb": "tt0117253",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Blizna (4)",
+   "en": "Il giorno della prima di Close Up",
+   "year": "1996",
+   "imdb": "tt0117253",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wezwanie",
+   "en": "Wezwanie",
+   "year": "1971",
+   "imdb": "tt0067973",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koniec lata (3)",
+   "en": "Koniec lata",
+   "year": "2011",
+   "imdb": "tt1922749",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koniec lata (4)",
+   "en": "Koniec lata",
+   "year": "2011",
+   "imdb": "tt1922749",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prosta sprawa (3)",
+   "en": "Simple Case",
+   "year": "2024",
+   "imdb": "tt32974132",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Minuta ciszy (3)",
    "en": "A Minute of Silence",
    "year": "2022",
    "imdb": "tt15802666",
