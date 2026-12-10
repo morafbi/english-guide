@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-10",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1121,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1184,
  "pairs": [
   {
    "orig": "Normal",
@@ -10034,6 +10034,573 @@
   },
   {
    "orig": "Minuta ciszy (3)",
+   "en": "A Minute of Silence",
+   "year": "2022",
+   "imdb": "tt15802666",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Naciągaczka",
+   "en": "Premiera: Naciągaczka",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Wstań",
+   "en": "Premiera: Wstań",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Terminator: Maszyny, faceci... i kobieta",
+   "en": "Terminator, des machines et des hommes ... et une femme",
+   "year": "2025",
+   "imdb": "tt46121277",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Przepiękne!",
+   "en": "Przepiękne!",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kolejna zwyczajna przysługa",
+   "en": "Kolejna zwyczajna przysługa",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Parachute",
+   "en": "Parachute",
+   "year": "2023",
+   "imdb": "tt21057800",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Millerowie",
+   "en": "We're the Millers",
+   "year": "2013",
+   "imdb": "tt1723121",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodzina Soprano 3: Pine Barrens (11)",
+   "en": "Rodzina Soprano 3: Pine Barrens (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Oobah: Przekręt w słusznej sprawie (3)",
+   "en": "Premiera: Oobah: Przekręt w słusznej sprawie (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Babygirl",
+   "en": "Babygirl",
+   "year": "2024",
+   "imdb": "tt30057084",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Oobah: Przekręt w słusznej sprawie (3)",
+   "en": "Oobah: Przekręt w słusznej sprawie (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Na planie 23 (47)",
+   "en": "Premiera: Na planie 23 (47)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Moja wina: Londyn",
+   "en": "My Fault: London",
+   "year": "2025",
+   "imdb": "tt32434379",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prawo ulicy 2 (10)",
+   "en": "The Wire",
+   "year": "2002",
+   "imdb": "tt0306414",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mad Max: Na drodze gniewu",
+   "en": "Mad Max: Fury Road",
+   "year": "2015",
+   "imdb": "tt1392190",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Tajemnicze spojrzenie flaminga",
+   "en": "The Mysterious Gaze of the Flamingo",
+   "year": "2025",
+   "imdb": "tt22237964",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prawo ulicy 2 (9)",
+   "en": "The Wire",
+   "year": "2002",
+   "imdb": "tt0306414",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Głupi chłopak",
+   "en": "Głupi chłopak",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wyścig z czasem",
+   "en": "Wyścig z czasem",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "El Mariachi",
+   "en": "El Mariachi",
+   "year": "1992",
+   "imdb": "tt0104815",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Desperado",
+   "en": "Desperado",
+   "year": "1995",
+   "imdb": "tt0112851",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pewnego razu w Meksyku: Desperado 2",
+   "en": "Once Upon a Time in Mexico",
+   "year": "2003",
+   "imdb": "tt0285823",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ty, ja i ona",
+   "en": "You, Me & Tuscany",
+   "year": "2026",
+   "imdb": "tt36352591",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Ostatnia misja",
+   "en": "In the Name of the King: The Last Mission",
+   "year": "2014",
+   "imdb": "tt2379386",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "S.W.A.T. Exiles (6)",
+   "en": "S.W.A.T. Exiles",
+   "year": "2026",
+   "imdb": "tt36984433",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Blair Witch Project",
+   "en": "The Blair Witch Project",
+   "year": "1999",
+   "imdb": "tt0185937",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zima pod znakiem wrony",
+   "en": "Winter of the Crow",
+   "year": "2025",
+   "imdb": "tt30235784",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "3000 metrów nad ziemią",
+   "en": "3000 metrów nad ziemią",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Grindhouse: Death Proof",
+   "en": "Death Proof",
+   "year": "2007",
+   "imdb": "tt1028528",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wilhelm Tell",
+   "en": "Wilhelm Tell",
+   "year": "1960",
+   "imdb": "tt0136617",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "True Beauty (7)",
+   "en": "True Beauty",
+   "year": "2020",
+   "imdb": "tt13274038",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Lovely Runner (7)",
+   "en": "Lovely Runner",
+   "year": "2024",
+   "imdb": "tt31324295",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kontyngent (3)",
+   "en": "Kontyngent (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kontyngent (4)",
+   "en": "Kontyngent (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nie zostawiaj mnie (3)",
+   "en": "Turkey Drop",
+   "year": "2019",
+   "imdb": "tt11047498",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nie zostawiaj mnie (4)",
+   "en": "Turkey Drop",
+   "year": "2019",
+   "imdb": "tt11047498",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (7)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sortownia (8)",
+   "en": "Sortownia",
+   "year": "2023",
+   "imdb": "tt27683315",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Twardzielki: Sylwia Zaczkiewicz (3)",
+   "en": "Twardzielki: Sylwia Zaczkiewicz (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Szkoda, że nareszcie",
+   "en": "Szkoda, że nareszcie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Depp kontra Heard. Sprawiedliwość według social mediów",
+   "en": "Depp kontra Heard. Sprawiedliwość według social mediów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Paweł z Ursynowa",
+   "en": "Paweł z Ursynowa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Becoming Madonna",
+   "en": "Becoming Madonna",
+   "year": "2024",
+   "imdb": "tt34766948",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "O co biega? (22)",
+   "en": "O co biega? (22)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zakonnice (1)",
+   "en": "The Nun",
+   "year": "2018",
+   "imdb": "tt5814060",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zakonnice (2)",
+   "en": "The Nun II",
+   "year": "2023",
+   "imdb": "tt10160976",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Złombol (3)",
+   "en": "Złombol (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Złombol (4)",
+   "en": "Złombol (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (4)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (5)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porzucone konstrukcje (1)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najbardziej ekstremalne miejsca na świecie 2 (5)",
+   "en": "Najbardziej ekstremalne miejsca na świecie 2 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pokonani (3)",
+   "en": "The Way Back",
+   "year": "2010",
+   "imdb": "tt1023114",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Survivalowa rodzina (8)",
+   "en": "Survivalowa Rodzina",
+   "year": "2019",
+   "imdb": "tt11953610",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka (11)",
+   "en": "Pogotowie remontowe Wieśka (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czarna domena: Patotreści (1)",
+   "en": "Czarna domena: Patotreści (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry: Stadiony: Gdańsk (3)",
+   "en": "Polska z góry: Stadiony: Gdańsk (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: O czym wie Marielle",
+   "en": "What Marielle Knows",
+   "year": "2025",
+   "imdb": "tt35500283",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Largo Winch 3: Cena pieniądza",
+   "en": "Largo Winch 3: Cena pieniądza",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie odcienie światła",
+   "en": "Wszystkie odcienie światła",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prosta sprawa (4)",
+   "en": "Simple Case",
+   "year": "2024",
+   "imdb": "tt32974132",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Asekuracja",
+   "en": "Asekuracja",
+   "year": "2023",
+   "imdb": "tt33062485",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Minuta ciszy (4)",
    "en": "A Minute of Silence",
    "year": "2022",
    "imdb": "tt15802666",
