@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-11",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1184,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1242,
  "pairs": [
   {
    "orig": "Normal",
@@ -10604,6 +10604,528 @@
    "en": "A Minute of Silence",
    "year": "2022",
    "imdb": "tt15802666",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mortal Kombat 2",
+   "en": "Mortal Kombat II",
+   "year": "2026",
+   "imdb": "tt17490712",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pillion",
+   "en": "Pillion",
+   "year": "2025",
+   "imdb": "tt32321317",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Małe kobietki",
+   "en": "Małe kobietki",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mroczny rycerz",
+   "en": "The Dark Knight",
+   "year": "2008",
+   "imdb": "tt0468569",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wstań",
+   "en": "Wstań",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Terminator: Maszyny, faceci... i kobieta",
+   "en": "Terminator, des machines et des hommes ... et une femme",
+   "year": "2025",
+   "imdb": "tt46121277",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na planie 23 (50)",
+   "en": "The Eiger Sanction",
+   "year": "1975",
+   "imdb": "tt0072926",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Peacemaker: Best Friends, For Never (2)",
+   "en": "Two Best Friends",
+   "year": "2022",
+   "imdb": "tt22689496",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Peacemaker: Better Goff Dead (3)",
+   "en": "Peacemaker: Better Goff Dead (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker: The Choad Less Traveled (4)",
+   "en": "Peacemaker: The Choad Less Traveled (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker: Monkey Dory (5)",
+   "en": "Peacemaker: Monkey Dory (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker: Murn After Reading (6)",
+   "en": "Peacemaker: Murn After Reading (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker: Stop Dragon My Heart Around (7)",
+   "en": "Peacemaker: Stop Dragon My Heart Around (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker: It's Cow or Never (8)",
+   "en": "Peacemaker: It's Cow or Never (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ciche miejsce: Dzień pierwszy",
+   "en": "Ciche miejsce: Dzień pierwszy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Uciekaj!",
+   "en": "Get Out",
+   "year": "2017",
+   "imdb": "tt5052448",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Symfonia o umieraniu",
+   "en": "Dying",
+   "year": "2024",
+   "imdb": "tt27165281",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jajo larwa motyl",
+   "en": "Embryo Larva Butterfly",
+   "year": "2023",
+   "imdb": "tt11028670",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niedziele",
+   "en": "Sundays",
+   "year": "2025",
+   "imdb": "tt35513027",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "King's Man: Pierwsza misja",
+   "en": "The King's Man",
+   "year": "2021",
+   "imdb": "tt6856242",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na jedną nutę",
+   "en": "Na jedną nutę",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sanatorium Athalassa",
+   "en": "Athalassa",
+   "year": "2023",
+   "imdb": "tt28945032",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ojczyzna",
+   "en": "Fatherland",
+   "year": "2026",
+   "imdb": "tt37304295",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Bracia pod ostrzałem",
+   "en": "Bracia pod ostrzałem",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Piła 3D",
+   "en": "Piła 3D",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Making of: Dni Siedlec",
+   "en": "Making of: Dni Siedlec",
+   "year": "",
+   "imdb": "nm5989405",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klucz do koszmaru",
+   "en": "The Skeleton Key",
+   "year": "2005",
+   "imdb": "tt0397101",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Błąd",
+   "en": "Błąd",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pokuszenie",
+   "en": "Pokuszenie",
+   "year": "1995",
+   "imdb": "tt0114152",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Minuta ciszy (5)",
+   "en": "A Minute of Silence",
+   "year": "2022",
+   "imdb": "tt15802666",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Minuta ciszy (6)",
+   "en": "A Minute of Silence",
+   "year": "2022",
+   "imdb": "tt15802666",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Trigger Point: Stan zagrożenia 2 (5)",
+   "en": "Trigger Point: Stan zagrożenia 2 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Trigger Point: Stan zagrożenia 2 (6)",
+   "en": "Trigger Point: Stan zagrożenia 2 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (1)",
+   "en": "Kruk. Czorny Woron nie śpi (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (2)",
+   "en": "Kruk. Czorny Woron nie śpi (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (3)",
+   "en": "Kruk. Czorny Woron nie śpi (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polityka (1)",
+   "en": "Politics",
+   "year": "2019",
+   "imdb": "tt7823906",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Polityka (2)",
+   "en": "Politics",
+   "year": "2019",
+   "imdb": "tt7823906",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: The Office PL 6: Kolacja (11)",
+   "en": "Premiera: The Office PL 6: Kolacja (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: The Office PL 6: Siedlce nie rozumieją Warszawy (12-ost.)",
+   "en": "Premiera: The Office PL 6: Siedlce nie rozumieją Warszawy (12-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kule i jagody: Ukryty Holokaust",
+   "en": "Kule i jagody: Ukryty Holokaust",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Orwell: 2+2=5",
+   "en": "Orwell: 2+2=5",
+   "year": "2025",
+   "imdb": "tt27052428",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "O co biega? (23)",
+   "en": "O co biega? (23)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zakonnice (3)",
+   "en": "The Nun",
+   "year": "2018",
+   "imdb": "tt5814060",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zakonnice (4)",
+   "en": "The Nun",
+   "year": "2018",
+   "imdb": "tt5814060",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (6)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (7)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porzucone konstrukcje (2)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najbardziej ekstremalne miejsca na świecie 2 (6)",
+   "en": "Najbardziej ekstremalne miejsca na świecie 2 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pokonani (4)",
+   "en": "Live Free or Die Hard",
+   "year": "2007",
+   "imdb": "tt0337978",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Survivalowa rodzina (9)",
+   "en": "Survivalowa Rodzina",
+   "year": "2019",
+   "imdb": "tt11953610",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka (12)",
+   "en": "Pogotowie remontowe Wieśka (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czarna domena: Hejt (2)",
+   "en": "Czarna domena: Hejt (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry: Stadiony: Kraków, Tarnów (4)",
+   "en": "Polska z góry: Stadiony: Kraków, Tarnów (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Byliśmy żołnierzami",
+   "en": "Byliśmy żołnierzami",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Agent",
+   "en": "The Night Agent",
+   "year": "2023",
+   "imdb": "tt13918776",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ukryty motyw",
+   "en": "Sons",
+   "year": "2024",
+   "imdb": "tt27496775",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prosta sprawa (5)",
+   "en": "Simple Case",
+   "year": "2024",
+   "imdb": "tt32974132",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
