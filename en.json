@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-12",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1242,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1311,
  "pairs": [
   {
    "orig": "Normal",
@@ -11126,6 +11126,627 @@
    "en": "Simple Case",
    "year": "2024",
    "imdb": "tt32974132",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Urodziny",
+   "en": "Premiera: Urodziny",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oni cię zabiją",
+   "en": "Oni cię zabiją",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "River Wild",
+   "en": "River Wild",
+   "year": "2023",
+   "imdb": "tt21291992",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Oszukana przez męża: Historia Morgan Metzer",
+   "en": "Oszukana przez męża: Historia Morgan Metzer",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pierwsza sprawa",
+   "en": "First Case",
+   "year": "2023",
+   "imdb": "tt26218928",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kukułka",
+   "en": "Kukułka",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kraina Jane Austen",
+   "en": "Austenland",
+   "year": "2013",
+   "imdb": "tt1985019",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (1)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (2)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (3)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (4)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (5)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (6)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (7)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To: Witajcie w Derry (8)",
+   "en": "It: Welcome to Derry",
+   "year": "2025",
+   "imdb": "tt19244304",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Daniel",
+   "en": "Daniel",
+   "year": "",
+   "imdb": "/family-entertainment-guide/",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Monachium",
+   "en": "Munich",
+   "year": "2005",
+   "imdb": "tt0408306",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dunkierka",
+   "en": "Dunkirk",
+   "year": "2017",
+   "imdb": "tt5013056",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ad Astra: Ku gwiazdom",
+   "en": "Ad Astra",
+   "year": "2019",
+   "imdb": "tt2935510",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "M jak Mabel",
+   "en": "H Is for Hawk",
+   "year": "2025",
+   "imdb": "tt10329560",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kura",
+   "en": "Kura",
+   "year": "2020",
+   "imdb": "tt12138118",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pierwsza krowa",
+   "en": "First Cow",
+   "year": "2019",
+   "imdb": "tt9231040",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Moje ulubione ciasto",
+   "en": "My Favourite Cake",
+   "year": "2024",
+   "imdb": "tt31015278",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nie mów do mnie mamo",
+   "en": "Nie mów do mnie mamo",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Moje dziecko",
+   "en": "A Child of My Own",
+   "year": "2026",
+   "imdb": "tt33565722",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Carissa",
+   "en": "Carissa",
+   "year": "2024",
+   "imdb": "tt28522108",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Złoty Zachód",
+   "en": "Złoty Zachód",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Król dopalaczy",
+   "en": "Premiera: Król dopalaczy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bękarty wojny",
+   "en": "Bękarty wojny",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Aftermath",
+   "en": "Aftermath",
+   "year": "2017",
+   "imdb": "tt4581576",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pojedynek",
+   "en": "Gorky Resort",
+   "year": "2026",
+   "imdb": "tt32869207",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Everest",
+   "en": "Everest",
+   "year": "2015",
+   "imdb": "tt2719848",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na zaginionych ziemiach",
+   "en": "In the Lost Lands",
+   "year": "2025",
+   "imdb": "tt4419684",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "30 dni mroku",
+   "en": "30 Days of Night",
+   "year": "2007",
+   "imdb": "tt0389722",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cicha noc, śmierci noc",
+   "en": "Cicha noc, śmierci noc",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (9)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Coldwater (5)",
+   "en": "Coldwater",
+   "year": "2025",
+   "imdb": "tt32778097",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Coldwater (6)",
+   "en": "Coldwater",
+   "year": "2025",
+   "imdb": "tt32778097",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spartakus: Bogowie areny (4/6)",
+   "en": "6 Underground",
+   "year": "2019",
+   "imdb": "tt8106534",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spartakus: Bogowie areny (5/6)",
+   "en": "6 Underground",
+   "year": "2019",
+   "imdb": "tt8106534",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (4)",
+   "en": "Kruk. Czorny Woron nie śpi (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (5)",
+   "en": "Kruk. Czorny Woron nie śpi (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (6)",
+   "en": "Kruk. Czorny Woron nie śpi (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polityka (3)",
+   "en": "Politics",
+   "year": "2019",
+   "imdb": "tt7823906",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Polityka (4)",
+   "en": "Politics",
+   "year": "2019",
+   "imdb": "tt7823906",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gwiazdka w środku lata",
+   "en": "Gwiazdka w środku lata",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niemcy Hitlera. Dzienniki III Rzeszy (3)",
+   "en": "Niemcy Hitlera. Dzienniki III Rzeszy (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niemcy Hitlera. Dzienniki III Rzeszy (4)",
+   "en": "Niemcy Hitlera. Dzienniki III Rzeszy (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mariinka",
+   "en": "Mariinka",
+   "year": "2026",
+   "imdb": "tt39442922",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "2000 metrów do Andrijiwki",
+   "en": "2000 metrów do Andrijiwki",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (24)",
+   "en": "O co biega? (24)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zakonnice (5)",
+   "en": "The Nun",
+   "year": "2018",
+   "imdb": "tt5814060",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zakonnice (6)",
+   "en": "The Nun",
+   "year": "2018",
+   "imdb": "tt5814060",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Chwile szczęścia (1)",
+   "en": "Chwile szczęścia (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chwile szczęścia (2)",
+   "en": "Chwile szczęścia (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zabójcze drogi (2)",
+   "en": "Zabójcze drogi (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucona Ameryka 3 (4)",
+   "en": "Cartoon Classics - Vol. 4: 25 Favorite Cartoons - 3 Hours",
+   "year": "2017",
+   "imdb": "tt17155086",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W trasie z Normanem Reedusem (4)",
+   "en": "W trasie z Normanem Reedusem (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miły Trener - historia Piotra Jeleniewskiego",
+   "en": "Miły Trener - historia Piotra Jeleniewskiego",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Montana: na dzikiej północy (6)",
+   "en": "Montana: na dzikiej północy (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Survivalowa rodzina (10)",
+   "en": "Survivalowa Rodzina",
+   "year": "2019",
+   "imdb": "tt11953610",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka 2 (1)",
+   "en": "Pogotowie remontowe Wieśka 2 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czarna domena: Cyberprzestępczość (3)",
+   "en": "Czarna domena: Cyberprzestępczość (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry: Stadiony: Poznań, Leszno (5)",
+   "en": "Polska z góry: Stadiony: Poznań, Leszno (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sicario",
+   "en": "Sicario",
+   "year": "2015",
+   "imdb": "tt3397884",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sicario 2: Soldado",
+   "en": "Sicario: Day of the Soldado",
+   "year": "2018",
+   "imdb": "tt5052474",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zabić, jak to łatwo powiedzieć",
+   "en": "Zabić, jak to łatwo powiedzieć",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prosta sprawa (6)",
+   "en": "Simple Case",
+   "year": "2024",
+   "imdb": "tt32974132",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Minuta ciszy (6-ost.)",
+   "en": "A Minute of Silence",
+   "year": "2022",
+   "imdb": "tt15802666",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
