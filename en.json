@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-13",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1311,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1365,
  "pairs": [
   {
    "orig": "Normal",
@@ -11747,6 +11747,492 @@
    "en": "A Minute of Silence",
    "year": "2022",
    "imdb": "tt15802666",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Totalna Magia 2",
+   "en": "Practical Magic 2",
+   "year": "2026",
+   "imdb": "tt32588798",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Pozłacany wiek 4 (7)",
+   "en": "Premiera: Pozłacany wiek 4 (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Amrum",
+   "en": "Amrum",
+   "year": "2025",
+   "imdb": "tt22507216",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nieczysta gra",
+   "en": "Play Dirty",
+   "year": "2025",
+   "imdb": "tt18392014",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "M3GAN",
+   "en": "M3GAN",
+   "year": "2022",
+   "imdb": "tt8760708",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Władca much (1)",
+   "en": "Władca much (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Władca much (2)",
+   "en": "Władca much (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dziewczyna ze zdjęcia",
+   "en": "Dziewczyna ze zdjęcia",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 godzin: Tajna misja w Benghazi",
+   "en": "13 Hours",
+   "year": "2016",
+   "imdb": "tt4172430",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W ukryciu",
+   "en": "What We Do in the Shadows",
+   "year": "2019",
+   "imdb": "tt7908628",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Krótka historia rodziny",
+   "en": "Krótka historia rodziny",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tina",
+   "en": "Tina",
+   "year": "",
+   "imdb": "/family-entertainment-guide/",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Green Book",
+   "en": "Green Book",
+   "year": "2018",
+   "imdb": "tt6966692",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Neonowa droga",
+   "en": "The Neon Highway",
+   "year": "2024",
+   "imdb": "tt14356266",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Slumdog. Milioner z ulicy",
+   "en": "Slumdog Millionaire",
+   "year": "2008",
+   "imdb": "tt1010048",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Bumerang",
+   "en": "Bumerang",
+   "year": "2025",
+   "imdb": "tt42196307",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Uwierz w Mikołaja 2",
+   "en": "Premiera: Uwierz w Mikołaja 2",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ostatnia misja",
+   "en": "The Fix",
+   "year": "2026",
+   "imdb": "tt9601292",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Anora",
+   "en": "Anora",
+   "year": "2024",
+   "imdb": "tt28607951",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Franz Kafka",
+   "en": "Franz Kafka's It's a Wonderful Life",
+   "year": "1993",
+   "imdb": "tt0106961",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Operacja Kabul",
+   "en": "Canal+ Film w akcji: Operacja Kabul",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Shadow Force",
+   "en": "Canal+ Film w akcji: Shadow Force",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gangi Nowego Jorku",
+   "en": "Gangs of New York",
+   "year": "2002",
+   "imdb": "tt0217505",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (10)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (11)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Król (5)",
+   "en": "Król (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Brygada (5)",
+   "en": "Larry Gaye: Renegade Male Flight Attendant",
+   "year": "2015",
+   "imdb": "tt2547172",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Brygada (6)",
+   "en": "Larry Gaye: Renegade Male Flight Attendant",
+   "year": "2015",
+   "imdb": "tt2547172",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pitbull (1/5)",
+   "en": "Toy Story 5",
+   "year": "2026",
+   "imdb": "tt29355505",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pitbull (2)",
+   "en": "Pitbull",
+   "year": "2021",
+   "imdb": "tt15205194",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pitbull (3)",
+   "en": "Pitbull: 3 to Tango",
+   "year": "2019",
+   "imdb": "tt10742930",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pitbull (4)",
+   "en": "R.J. Feat. Pitbull: Live 4 Die 4",
+   "year": "2012",
+   "imdb": "tt7918324",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pitbull (5-ost.)",
+   "en": "Pitbull",
+   "year": "2021",
+   "imdb": "tt15205194",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 6: Siedlce nie rozumieją Warszawy (12)",
+   "en": "The Office PL 6: Siedlce nie rozumieją Warszawy (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mozart. Narodziny geniusza (1)",
+   "en": "Mozart. Narodziny geniusza (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mozart. Narodziny geniusza (2)",
+   "en": "Mozart. Narodziny geniusza (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mozart. Narodziny geniusza (3)",
+   "en": "Mozart. Narodziny geniusza (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dzika fauna śródziemnomorska: Ryś iberyjski (1)",
+   "en": "Dzika fauna śródziemnomorska: Ryś iberyjski (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dzika fauna śródziemnomorska: Makak berberyjski (2)",
+   "en": "Dzika fauna śródziemnomorska: Makak berberyjski (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dzika fauna śródziemnomorska: Wilk (3)",
+   "en": "Dzika fauna śródziemnomorska: Wilk (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (25)",
+   "en": "O co biega? (25)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chwile szczęścia (3)",
+   "en": "Chwile szczęścia (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chwile szczęścia (4)",
+   "en": "Chwile szczęścia (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Off road: na ratunek (2)",
+   "en": "Premiera: Off road: na ratunek (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pieniądze to nie wszystko",
+   "en": "Pieniądze to nie wszystko",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na straży (6)",
+   "en": "Na straży (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Twardzielki: Karolina Koszewska-Łukasik (1)",
+   "en": "Twardzielki: Karolina Koszewska-Łukasik (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pogotowie remontowe Wieśka 2 (2)",
+   "en": "Pogotowie remontowe Wieśka 2 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czarna domena: Iluzja życia społecznego (4)",
+   "en": "Czarna domena: Iluzja życia społecznego (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry: Stadiony: Zabrze, Częstochowa (6)",
+   "en": "Polska z góry: Stadiony: Zabrze, Częstochowa (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Van der Valk 4 (2)",
+   "en": "Premiera: Van der Valk 4 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Przekleństwo wyspy",
+   "en": "Przekleństwo wyspy",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O czym wie Marielle",
+   "en": "What Marielle Knows",
+   "year": "2025",
+   "imdb": "tt35500283",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Warsaw Story",
+   "en": "Warsaw Story",
+   "year": "1996",
+   "imdb": "tt0423513",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
