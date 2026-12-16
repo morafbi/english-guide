@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-16",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1492,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1556,
  "pairs": [
   {
    "orig": "Normal",
@@ -13379,6 +13379,582 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
+  },
+  {
+   "orig": "Teściowie 3",
+   "en": "Teściowie 3",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królewski sekret",
+   "en": "Królewski sekret",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mare z Easttown: Illusions (5)",
+   "en": "Mare of Easttown",
+   "year": "2021",
+   "imdb": "tt10155688",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mare z Easttown: Sore Must Be the Storm (6)",
+   "en": "Mare z Easttown: Sore Must Be the Storm (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nie mów zła",
+   "en": "Nie mów zła",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wyzwolenie",
+   "en": "Emancipation",
+   "year": "2022",
+   "imdb": "tt12530246",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kac Vegas 3",
+   "en": "The Hangover Part III",
+   "year": "2013",
+   "imdb": "tt1951261",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 5: Pie (9)",
+   "en": "The Crew",
+   "year": "2016",
+   "imdb": "tt5653294",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 5: Seth Green Day (10)",
+   "en": "Ekipa 5: Seth Green Day (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodzina Soprano 4: No Show (2)",
+   "en": "The Sopranos",
+   "year": "1999",
+   "imdb": "tt0141842",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Branża 4 (4)",
+   "en": "Branża 4 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gorąca rywalizacja (6)",
+   "en": "Gorąca rywalizacja (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Motocykliści",
+   "en": "Motocykliści",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: M3GAN",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spłata",
+   "en": "Spłata",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Suche utonięcie",
+   "en": "Suche utonięcie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dziewczyny będą dziewczynami",
+   "en": "Dziewczyny będą dziewczynami",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Olmo",
+   "en": "Olmo",
+   "year": "2025",
+   "imdb": "tt30441926",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Historia Souleymane'a",
+   "en": "Souleymane's Story",
+   "year": "2024",
+   "imdb": "tt32086046",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Do kogo należę?",
+   "en": "Do kogo należę?",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ślady po tobie",
+   "en": "Ślady po tobie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Uwolnić kury",
+   "en": "Uwolnić kury",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystko, czym jesteś",
+   "en": "Wszystko, czym jesteś",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Uwierz w Mikołaja 2",
+   "en": "Uwierz w Mikołaja 2",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Król dopalaczy",
+   "en": "Król dopalaczy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Eksperyment: Odsiadka 2: Odcinek specjalny, część 2 (2)",
+   "en": "Premiera: Eksperyment: Odsiadka 2: Odcinek specjalny, część 2 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Operacja Kabul",
+   "en": "Operation Kabul",
+   "year": "2025",
+   "imdb": "tt34375721",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ice Cream Man",
+   "en": "Ice Cream Man",
+   "year": "2026",
+   "imdb": "tt36893729",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Hollywood Buzz",
+   "en": "Licence to Kill: Hollywood Premiere",
+   "year": "1989",
+   "imdb": "tt10955486",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wojna o przetrwanie",
+   "en": "Primitive War",
+   "year": "2025",
+   "imdb": "tt18312380",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zdążyć przed śmiercią",
+   "en": "Zdążyć przed śmiercią",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Godzina zero (3)",
+   "en": "Towards Zero",
+   "year": "2025",
+   "imdb": "tt31438355",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Godzina zero (4)",
+   "en": "Towards Zero",
+   "year": "2025",
+   "imdb": "tt31438355",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (1)",
+   "en": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (2)",
+   "en": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Apollo w ogniu (3)",
+   "en": "Apollo w ogniu (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Apollo w ogniu (4)",
+   "en": "Apollo w ogniu (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodziny takie jak nasza (5)",
+   "en": "Families Like Ours",
+   "year": "2024",
+   "imdb": "tt12963502",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodziny takie jak nasza (6)",
+   "en": "Families Like Ours",
+   "year": "2024",
+   "imdb": "tt12963502",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Scarlet Hill (5)",
+   "en": "Moon Lovers: Scarlet Heart Ryeo",
+   "year": "2016",
+   "imdb": "tt5320412",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Scarlet Hill (6)",
+   "en": "Moon Lovers: Scarlet Heart Ryeo",
+   "year": "2016",
+   "imdb": "tt5320412",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Motocyklem przez góry Wietnamu",
+   "en": "Motocyklem przez góry Wietnamu",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Luca. Legenda Ferrari (1)",
+   "en": "The Red Spy",
+   "year": "2020",
+   "imdb": "tt13949854",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Luca. Legenda Ferrari (2)",
+   "en": "The Red Spy",
+   "year": "2020",
+   "imdb": "tt13949854",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zatrucia w Salisbury. Nieznane wątki (1)",
+   "en": "Zatrucia w Salisbury. Nieznane wątki (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zatrucia w Salisbury. Nieznane wątki (2)",
+   "en": "Premiera: Zatrucia w Salisbury. Nieznane wątki (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Josip Broz Tito: Władca Jugosławii (1)",
+   "en": "Josip Broz Tito: Władca Jugosławii (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Josip Broz Tito: Władca Jugosławii (2)",
+   "en": "Josip Broz Tito: Władca Jugosławii (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Josip Broz Tito: Władca Jugosławii (3)",
+   "en": "Josip Broz Tito: Władca Jugosławii (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Okręty wojenne (5)",
+   "en": "Okręty wojenne (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (5)",
+   "en": "Zholowani: ciężarówki w opałach 3 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 4 (6)",
+   "en": "Straż graniczna USA 4 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (6)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii (2)",
+   "en": "Wykrywacz historii (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (11)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (12)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pokonani (6)",
+   "en": "Excel Saga",
+   "year": "1999",
+   "imdb": "tt0240493",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nasze córki",
+   "en": "Nasze córki",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu (1/2)",
+   "en": "Zbrodnie na wybrzeżu (1/2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Blizna (5)",
+   "en": "Il giorno della prima di Close Up",
+   "year": "1996",
+   "imdb": "tt0117253",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Blizna (6)",
+   "en": "Il giorno della prima di Close Up",
+   "year": "1996",
+   "imdb": "tt0117253",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ryzykowny napad",
+   "en": "Mikaela",
+   "year": "2025",
+   "imdb": "tt32095441",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koniec lata (6)",
+   "en": "Koniec lata",
+   "year": "2007",
+   "imdb": "tt8576622",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kruk. Szepty słychać po zmroku (3)",
+   "en": "Kruk. Szepty słychać po zmroku (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
   }
  ]
 }
