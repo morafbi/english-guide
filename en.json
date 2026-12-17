@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-17",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1556,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1633,
  "pairs": [
   {
    "orig": "Normal",
@@ -13955,6 +13955,699 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
+  },
+  {
+   "orig": "Królewska wystawa",
+   "en": "Królewska wystawa",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Miłość w czasach apokalipsy",
+   "en": "Premiera: Miłość w czasach apokalipsy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Gdy świadek odwołuje zeznania",
+   "en": "Premiera: Gdy świadek odwołuje zeznania",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Złodziej z przypadku",
+   "en": "Złodziej z przypadku",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na rauszu",
+   "en": "Another Round",
+   "year": "2020",
+   "imdb": "tt10288566",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 5: The Transporter Malfunction (20)",
+   "en": "Teoria wielkiego podrywu 5: The Transporter Malfunction (20)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 5: The Hawking Excitation (21)",
+   "en": "Teoria wielkiego podrywu 5: The Hawking Excitation (21)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W skrócie",
+   "en": "W skrócie",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nasz dom",
+   "en": "Our House",
+   "year": "1986",
+   "imdb": "tt0090496",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Co. Za. Radość.",
+   "en": "Co. Za. Radość.",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bliżej",
+   "en": "Bliżej",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rozważni i romantyczni - klub miłośników Jane Austen",
+   "en": "Rozważni i romantyczni - klub miłośników Jane Austen",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dotknięci miłością",
+   "en": "Dotknięci miłością",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bohemian Rhapsody",
+   "en": "Bohemian Rhapsody",
+   "year": "2018",
+   "imdb": "tt1727824",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 5: Play'n with Fire (11)",
+   "en": "Ekipa 5: Play'n with Fire (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 5: Return to Queens Blvd (12)",
+   "en": "Ekipa 5: Return to Queens Blvd (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodzina Soprano 4: Christopher (3)",
+   "en": "Rodzina Soprano 4: Christopher (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Oobah: Przekręt w słusznej sprawie (4)",
+   "en": "Premiera: Oobah: Przekręt w słusznej sprawie (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królowie ulicy",
+   "en": "Królowie ulicy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dwóch gniewnych ludzi",
+   "en": "Dwóch gniewnych ludzi",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pysznie",
+   "en": "Tasty",
+   "year": "2024",
+   "imdb": "tt14064740",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Tymczasem na Ziemi",
+   "en": "Meanwhile on Earth",
+   "year": "2024",
+   "imdb": "tt21247132",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prawo ulicy 2 (11)",
+   "en": "The Wire",
+   "year": "2002",
+   "imdb": "tt0306414",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Prawo ulicy 2 (12)",
+   "en": "The Wire",
+   "year": "2002",
+   "imdb": "tt0306414",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Fargo",
+   "en": "Fargo",
+   "year": "2014",
+   "imdb": "tt2802850",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zielona noc",
+   "en": "Green Night",
+   "year": "2023",
+   "imdb": "tt26425693",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ujęcie",
+   "en": "Ujęcie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie piosenki, których nigdy nie śpiewaliśmy",
+   "en": "Wszystkie piosenki, których nigdy nie śpiewaliśmy",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tatuśkowie",
+   "en": "Tatuśkowie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Moja noc",
+   "en": "My Night at Maud's",
+   "year": "1969",
+   "imdb": "tt0064612",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Taniec żywych",
+   "en": "Taniec żywych",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Helikopter w ogniu",
+   "en": "Black Hawk Down",
+   "year": "2001",
+   "imdb": "tt0265086",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ex Machina",
+   "en": "Ex Machina",
+   "year": "2014",
+   "imdb": "tt0470752",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kika",
+   "en": "Kika",
+   "year": "1993",
+   "imdb": "tt0107315",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Świadek",
+   "en": "Świadek",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ryby",
+   "en": "Rumble Fish",
+   "year": "1983",
+   "imdb": "tt0086216",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Yintah",
+   "en": "Yintah",
+   "year": "2024",
+   "imdb": "tt31841789",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Bogaci i martwi",
+   "en": "Sacrifice",
+   "year": "2025",
+   "imdb": "tt32268992",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "S.W.A.T. Exiles (7)",
+   "en": "S.W.A.T. Exiles",
+   "year": "2026",
+   "imdb": "tt36984433",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miroirs III. Barka na oceanie",
+   "en": "Miroirs No. 3",
+   "year": "2025",
+   "imdb": "tt32247943",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Szpiedzy wśród nas",
+   "en": "Szpiedzy wśród nas",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Strefa zagrożenia",
+   "en": "Strefa zagrożenia",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 dni, 13 nocy",
+   "en": "13 Days, 13 Nights",
+   "year": "2025",
+   "imdb": "tt28291010",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (12)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Planeta Singli. Osiem historii: Władek i Halinka (7)",
+   "en": "Planeta Singli. Osiem historii: Władek i Halinka (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Captain Tsubasa (31)",
+   "en": "Captain Tsubasa",
+   "year": "1983",
+   "imdb": "tt0294023",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (32)",
+   "en": "Captain Tsubasa",
+   "year": "1983",
+   "imdb": "tt0294023",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (33)",
+   "en": "Captain Tsubasa",
+   "year": "1983",
+   "imdb": "tt0294023",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Świat zwierząt (1)",
+   "en": "Świat zwierząt (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt (2)",
+   "en": "Świat zwierząt (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Każda mała rzecz",
+   "en": "Każda mała rzecz",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Emilie Schindler. Zapomniana bohaterka",
+   "en": "Emilie Schindler. Zapomniana bohaterka",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "I Follow Rivers. Mam rzekę we krwi",
+   "en": "I Follow Rivers. Mam rzekę we krwi",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Majorka dzika i nieznana",
+   "en": "Majorka dzika i nieznana",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hot Roads - The World's Most Dangerous Roads 4 (1)",
+   "en": "Hot Roads - The World's Most Dangerous Roads",
+   "year": "2011",
+   "imdb": "tt13244100",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hot Roads - The World's Most Dangerous Roads 4 (2)",
+   "en": "Hot Roads - The World's Most Dangerous Roads",
+   "year": "2011",
+   "imdb": "tt13244100",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Aborcja. Polski paradoks",
+   "en": "Aborcja. Polski paradoks",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Siedem cudów świata z Bettany Hughes (1)",
+   "en": "Siedem cudów świata z Bettany Hughes (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Siedem cudów świata z Bettany Hughes (2)",
+   "en": "Siedem cudów świata z Bettany Hughes (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rekruci: Krótka przepustka i do przodu! (4)",
+   "en": "Rekruci: Krótka przepustka i do przodu! (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje 4 (4)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koleją przez świat 3: Nocny do Patagonii (2)",
+   "en": "Koleją przez świat 3: Nocny do Patagonii (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 4 (9)",
+   "en": "Straż graniczna USA 4 (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Okręty wojenne (6)",
+   "en": "Okręty wojenne (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (6)",
+   "en": "Zholowani: ciężarówki w opałach 3 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 4 (7)",
+   "en": "Straż graniczna USA 4 (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (7)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Śladami Marco Polo (2)",
+   "en": "Śladami Marco Polo (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (13)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (14)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Grantchester 10 (7)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Grantchester 10 (8)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W 80 dni dookoła świata",
+   "en": "W 80 dni dookoła świata",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu (2-ost.)",
+   "en": "Zbrodnie na wybrzeżu (2-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Być kochaną",
+   "en": "Premiera: Być kochaną",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Szepty słychać po zmroku (4)",
+   "en": "Kruk. Szepty słychać po zmroku (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klangor (4)",
+   "en": "Klangor",
+   "year": "2021",
+   "imdb": "tt13513268",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
   }
  ]
 }
