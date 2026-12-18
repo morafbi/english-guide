@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-18",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1633,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1711,
  "pairs": [
   {
    "orig": "Normal",
@@ -14642,6 +14642,708 @@
   },
   {
    "orig": "Klangor (4)",
+   "en": "Klangor",
+   "year": "2021",
+   "imdb": "tt13513268",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Na planie 23 (51)",
+   "en": "Premiera: Na planie 23 (51)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Światełko w tunelu",
+   "en": "Światełko w tunelu",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dzielna banda i tajemnica zaginionego wujka",
+   "en": "Buffalo Kids",
+   "year": "2024",
+   "imdb": "tt26530493",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na skraju jutra",
+   "en": "Edge of Tomorrow",
+   "year": "2014",
+   "imdb": "tt1631867",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Więzień labiryntu: Lek na śmierć",
+   "en": "Więzień labiryntu: Lek na śmierć",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 5: The Stag Convergence (22)",
+   "en": "Teoria wielkiego podrywu 5: The Stag Convergence (22)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 5: The Launch Acceleration (23)",
+   "en": "Teoria wielkiego podrywu 5: The Launch Acceleration (23)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 5: The Countdown Reflection (24)",
+   "en": "Teoria wielkiego podrywu 5: The Countdown Reflection (24)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Do granic",
+   "en": "Squared Love Everlasting",
+   "year": "2023",
+   "imdb": "tt28496500",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wolfgang",
+   "en": "Wolfgang",
+   "year": "2025",
+   "imdb": "tt32676674",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dzikie łowy",
+   "en": "Dzikie łowy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bociany",
+   "en": "Storks",
+   "year": "2016",
+   "imdb": "tt4624424",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gdy świadek odwołuje zeznania",
+   "en": "Gdy świadek odwołuje zeznania",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Nie oddychaj 2",
+   "en": "Don't Breathe 2",
+   "year": "2021",
+   "imdb": "tt6246322",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Witajcie w Marwen",
+   "en": "Welcome to Marwen",
+   "year": "2018",
+   "imdb": "tt3289724",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Oobah: Przekręt w słusznej sprawie (4)",
+   "en": "Oobah: Przekręt w słusznej sprawie (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 6: Drive (1)",
+   "en": "Over Drive Girl 1/6 - Amazing Stranger",
+   "year": "2019",
+   "imdb": "tt10696020",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 6: Amongst friends (2)",
+   "en": "6 Friends, 2 Minutes of Travel",
+   "year": "2024",
+   "imdb": "tt38306812",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodzina Soprano 4: The Weight (4)",
+   "en": "How to Lose Weight in 4 Easy Steps",
+   "year": "2016",
+   "imdb": "tt5424972",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Peacemaker 2: The Ties That Grind (1)",
+   "en": "Peacemaker 2: The Ties That Grind (1)",
+   "year": "",
+   "imdb": "tt39398141",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker 2: A Man Is Only As Good As His Bird (2)",
+   "en": "Peacemaker 2: A Man Is Only As Good As His Bird (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker 2: Another Rick Up My Sleeve (3)",
+   "en": "Peacemaker 2: Another Rick Up My Sleeve (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Peacemaker 2: Need I Say Door (4)",
+   "en": "Peacemaker 2: Need I Say Door (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Trucizna",
+   "en": "Poison",
+   "year": "2023",
+   "imdb": "tt28912885",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zęby mleczne",
+   "en": "Zęby mleczne",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Milczenie owiec",
+   "en": "The Silence of the Lambs",
+   "year": "1991",
+   "imdb": "tt0102926",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Urodzeni mordercy",
+   "en": "Natural Born Killers",
+   "year": "1994",
+   "imdb": "tt0110632",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Thinestra",
+   "en": "Thinestra",
+   "year": "2025",
+   "imdb": "tt29720283",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dwaj prokuratorzy",
+   "en": "Two Prosecutors",
+   "year": "2025",
+   "imdb": "tt35521200",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ostatni raj na ziemi",
+   "en": "Wanderlust",
+   "year": "2012",
+   "imdb": "tt1655460",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nowa przygoda po włosku",
+   "en": "Nowa przygoda po włosku",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miss Mermaid",
+   "en": "Miss Mermaid",
+   "year": "2026",
+   "imdb": "tt35453503",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pożyteczny duch",
+   "en": "Pożyteczny duch",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żarty i papierosy",
+   "en": "Żarty i papierosy",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Fukushima: atomowy koszmar",
+   "en": "Fukushima: atomowy koszmar",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Yellowjackets 4 (4)",
+   "en": "Premiera: Yellowjackets 4 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Gon (1)",
+   "en": "Dune",
+   "year": "2021",
+   "imdb": "tt1160419",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Gon (2)",
+   "en": "Dune",
+   "year": "2021",
+   "imdb": "tt1160419",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Lucky Strike",
+   "en": "Lucky Strike",
+   "year": "2026",
+   "imdb": "tt19035928",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Afterburn",
+   "en": "Afterburn",
+   "year": "2025",
+   "imdb": "tt1210027",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "L.A.R.P. Miłość, trolle i inne questy",
+   "en": "L.A.R.P. Miłość, trolle i inne questy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Juno",
+   "en": "Juno",
+   "year": "2007",
+   "imdb": "tt0467406",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Smashing Machine",
+   "en": "The Smashing Machine",
+   "year": "2025",
+   "imdb": "tt11214558",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pies 51",
+   "en": "Dog 51",
+   "year": "2025",
+   "imdb": "tt33255286",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (35)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na pierwszym planie: Celia Krychowiak (1)",
+   "en": "Na pierwszym planie: Celia Krychowiak (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na pierwszym planie: Kamila Wybrańczyk (2)",
+   "en": "Na pierwszym planie: Kamila Wybrańczyk (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na pierwszym planie: Maja Mocydlarz (3)",
+   "en": "Na pierwszym planie: Maja Mocydlarz (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na pierwszym planie: Claudia Kiwior (4)",
+   "en": "Na pierwszym planie: Claudia Kiwior (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt (3)",
+   "en": "Świat zwierząt (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt (4)",
+   "en": "Świat zwierząt (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rewolucja Papieża Franciszka",
+   "en": "Rewolucja Papieża Franciszka",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Connemara - najdzikszy zakątek Irlandii",
+   "en": "Connemara - najdzikszy zakątek Irlandii",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dwadzieścia lat później: C.K.O.D.3",
+   "en": "Dwadzieścia lat później: C.K.O.D.3",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Legendy Ziemi",
+   "en": "Earthsea",
+   "year": "2004",
+   "imdb": "tt0407384",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Orłosęp. W obronie ginącego gatunku",
+   "en": "Orłosęp. W obronie ginącego gatunku",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hot Roads - The World's Most Dangerous Roads 4 (3)",
+   "en": "Hot Roads - The World's Most Dangerous Roads",
+   "year": "2011",
+   "imdb": "tt13244100",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hot Roads - The World's Most Dangerous Roads 4 (4)",
+   "en": "Hot Roads - The World's Most Dangerous Roads",
+   "year": "2011",
+   "imdb": "tt13244100",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Speedshop: warsztat marzeń (2)",
+   "en": "Speedshop: warsztat marzeń (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 3: Diamentowa kolej (3)",
+   "en": "Koleją przez świat 3: Diamentowa kolej (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 4 (10)",
+   "en": "Straż graniczna USA 4 (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Okręty wojenne (7)",
+   "en": "Okręty wojenne (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (7)",
+   "en": "Zholowani: ciężarówki w opałach 3 (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 3: Lodowy pociąg donikąd (1)",
+   "en": "Koleją przez świat 3: Lodowy pociąg donikąd (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 4 (8)",
+   "en": "Straż graniczna USA 4 (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (8)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii (3)",
+   "en": "Wykrywacz historii (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (15)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu (2)",
+   "en": "Zbrodnie na wybrzeżu (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Grantchester 11 (1/8)",
+   "en": "8-Bit Christmas",
+   "year": "2021",
+   "imdb": "tt11540284",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Grantchester 11 (2)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rącze konie",
+   "en": "Rącze konie",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu 2 (1/3)",
+   "en": "Zbrodnie na wybrzeżu 2 (1/3)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gunman: Odkupienie",
+   "en": "The Gunman",
+   "year": "2015",
+   "imdb": "tt2515034",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gangster",
+   "en": "American Gangster",
+   "year": "2007",
+   "imdb": "tt0765429",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Greta",
+   "en": "Greta",
+   "year": "",
+   "imdb": "nm1950086",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Szepty słychać po zmroku (5)",
+   "en": "Kruk. Szepty słychać po zmroku (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klangor (5)",
    "en": "Klangor",
    "year": "2021",
    "imdb": "tt13513268",
