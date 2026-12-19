@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-19",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1711,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1785,
  "pairs": [
   {
    "orig": "Normal",
@@ -15344,6 +15344,672 @@
   },
   {
    "orig": "Klangor (5)",
+   "en": "Klangor",
+   "year": "2021",
+   "imdb": "tt13513268",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W stronę słońca",
+   "en": "W stronę słońca",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wyśnione piosenki",
+   "en": "Wyśnione piosenki",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Problemista",
+   "en": "Problemista",
+   "year": "2023",
+   "imdb": "tt15078804",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gnijąca panna młoda Tima Burtona",
+   "en": "Gnijąca panna młoda Tima Burtona",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Beetlejuice Beetlejuice",
+   "en": "Beetlejuice Beetlejuice",
+   "year": "2024",
+   "imdb": "tt2049403",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nóż w nocnej ciszy",
+   "en": "Nóż w nocnej ciszy",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bardzo dziki kosmos",
+   "en": "Wild Wild Space",
+   "year": "2024",
+   "imdb": "tt32258850",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kung Fu Panda: Sekrety Potężnej Piątki",
+   "en": "Kung Fu Panda: Sekrety Potężnej Piątki",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Moon: Panda i ja",
+   "en": "Moon the Panda",
+   "year": "2025",
+   "imdb": "tt35705226",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kochanek królowej",
+   "en": "Kochanek królowej",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Policja zastępcza",
+   "en": "Policja zastępcza",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na planie 23 (46)",
+   "en": "The Eiger Sanction",
+   "year": "1975",
+   "imdb": "tt0072926",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Dusza idealna",
+   "en": "Premiera: Dusza idealna",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Twój potwór",
+   "en": "Twój potwór",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (1)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (2)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (3)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (4)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (5)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Outlander: Krew z krwi 2 (6)",
+   "en": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "imdb": "tt18332852",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dwóch mężczyzn w mieście",
+   "en": "Dwóch mężczyzn w mieście",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Najdzielniejsza",
+   "en": "The Wonderers",
+   "year": "2025",
+   "imdb": "tt33322174",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Klik: I robisz, co chcesz",
+   "en": "Click",
+   "year": "2006",
+   "imdb": "tt0389860",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ricky Bobby - Demon prędkości",
+   "en": "Ricky Bobby - Demon prędkości",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "A.I.: Sztuczna inteligencja",
+   "en": "A.I. Artificial Intelligence",
+   "year": "2001",
+   "imdb": "tt0212720",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Złap mnie, jeśli potrafisz",
+   "en": "Złap mnie, jeśli potrafisz",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cena zwycięstwa",
+   "en": "Cena zwycięstwa",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Poupelle z Miasta Kominów: Zatrzymani w czasie",
+   "en": "Poupelle z Miasta Kominów: Zatrzymani w czasie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kontinental '25",
+   "en": "Kontinental '25",
+   "year": "2025",
+   "imdb": "tt35492581",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miss Potter",
+   "en": "Miss Potter",
+   "year": "2006",
+   "imdb": "tt0482546",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Listy do Julii",
+   "en": "Letters to Juliet",
+   "year": "2010",
+   "imdb": "tt0892318",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Stroiciel sejfów",
+   "en": "Premiera: Stroiciel sejfów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wściekłe psy",
+   "en": "Wściekłe psy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premierowa jazda: Maciej Bochniak",
+   "en": "Premierowa jazda: Maciej Bochniak",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druhny na medal",
+   "en": "The Fabulous Four",
+   "year": "2024",
+   "imdb": "tt20215816",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zza grobu",
+   "en": "The Shrouds",
+   "year": "2024",
+   "imdb": "tt20212786",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Powrót do Silent Hill",
+   "en": "Powrót do Silent Hill",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Greenland 2",
+   "en": "Greenland 2: Migration",
+   "year": "2026",
+   "imdb": "tt14850054",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cat's Eyes (8)",
+   "en": "Julia's Eyes",
+   "year": "2010",
+   "imdb": "tt1512685",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dzikie oblicze Japonii (1)",
+   "en": "Dzikie oblicze Japonii (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dzikie oblicze Japonii (2)",
+   "en": "Dzikie oblicze Japonii (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (13)",
+   "en": "Premiera: Naruto 8 (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (14)",
+   "en": "Premiera: Naruto 8 (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (15)",
+   "en": "Premiera: Naruto 8 (15)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łapu Capu Extra (12)",
+   "en": "Łapu Capu Extra (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W sercu dżungli. Orangutany z bliska (1)",
+   "en": "W sercu dżungli. Orangutany z bliska (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W sercu dżungli. Orangutany z bliska (2)",
+   "en": "W sercu dżungli. Orangutany z bliska (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 3 (4)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Polska z góry 7: Tajemniczy Dolny Śląsk (9)",
+   "en": "Polska z góry 7: Tajemniczy Dolny Śląsk (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt - rodzicielstwo (5)",
+   "en": "Świat zwierząt - rodzicielstwo (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oman. Klejnot Arabii (1)",
+   "en": "Oman. Klejnot Arabii (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oman. Klejnot Arabii (2)",
+   "en": "Oman. Klejnot Arabii (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Japonia. Mroźne królestwo",
+   "en": "Japonia. Mroźne królestwo",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lodowa odyseja",
+   "en": "Scrap Odyssey",
+   "year": "2010",
+   "imdb": "tt4195120",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nowa Kaledonia: dzika wyspa",
+   "en": "Nowa Kaledonia: dzika wyspa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Co poszło nie tak 5 (3)",
+   "en": "Co poszło nie tak 5 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Supersamoloty bojowe (1)",
+   "en": "Supersamoloty bojowe (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Speedshop: warsztat marzeń (3)",
+   "en": "Speedshop: warsztat marzeń (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Planeta Abstrakcja - podróże poza szlakiem (3)",
+   "en": "Planeta Abstrakcja - podróże poza szlakiem (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kolacja z Gavinem Rossdale'em (5)",
+   "en": "Kolacja z Gavinem Rossdale'em (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Śladami Marco Polo (3)",
+   "en": "Śladami Marco Polo (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat: Syberia (3)",
+   "en": "Koleją przez świat: Syberia (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Off road: na ratunek (2)",
+   "en": "Planes: Fire & Rescue",
+   "year": "2014",
+   "imdb": "tt2980706",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na krawędzi możliwości (13)",
+   "en": "Na krawędzi możliwości (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na krawędzi możliwości (14)",
+   "en": "Na krawędzi możliwości (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zabójcze drogi (3)",
+   "en": "Zabójcze drogi (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Złota dama",
+   "en": "Złota dama",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Van der Valk 4 (2)",
+   "en": "Toos: The Van der Valk Kidnapping",
+   "year": "2026",
+   "imdb": "tt38681811",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Czwarta władza",
+   "en": "Czwarta władza",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kamdesh. Afgańskie piekło",
+   "en": "Kamdesh. Afgańskie piekło",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Welcome to Collinwood",
+   "en": "Welcome to Collinwood",
+   "year": "2002",
+   "imdb": "tt0271259",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Krawiec z Panamy",
+   "en": "The Tailor of Panama",
+   "year": "2001",
+   "imdb": "tt0236784",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kruk. Szepty słychać po zmroku (6-ost.)",
+   "en": "Kruk. Szepty słychać po zmroku (6-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klangor (6)",
    "en": "Klangor",
    "year": "2021",
    "imdb": "tt13513268",
