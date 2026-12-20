@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-20",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1785,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1845,
  "pairs": [
   {
    "orig": "Normal",
@@ -16010,6 +16010,546 @@
   },
   {
    "orig": "Klangor (6)",
+   "en": "Klangor",
+   "year": "2021",
+   "imdb": "tt13513268",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Creed 3",
+   "en": "Creed III",
+   "year": "2023",
+   "imdb": "tt11145118",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Kawałek po kawałku",
+   "en": "Premiera: Kawałek po kawałku",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Pozłacany wiek 4 (8)",
+   "en": "Premiera: Pozłacany wiek 4 (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Makbet",
+   "en": "Macbeth",
+   "year": "2015",
+   "imdb": "tt2884018",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pingwiny z Madagaskaru: Misja świąteczna",
+   "en": "Pingwiny z Madagaskaru: Misja świąteczna",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "La Grazia",
+   "en": "La Grazia",
+   "year": "2025",
+   "imdb": "tt34886821",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niezamierzone ofiary",
+   "en": "Second Victims",
+   "year": "2025",
+   "imdb": "tt32210485",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Marley i ja",
+   "en": "Marley & Me",
+   "year": "2008",
+   "imdb": "tt0822832",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Władca much (3)",
+   "en": "Władca much (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Władca much (4)",
+   "en": "Władca much (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Trzy dni",
+   "en": "Three Days of the Condor",
+   "year": "1975",
+   "imdb": "tt0073802",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wspaniałe życie",
+   "en": "Wspaniałe życie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Flavia de Luce",
+   "en": "Flavia: Girl Detective",
+   "year": "2026",
+   "imdb": "tt11662534",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Top Gun: Maverick",
+   "en": "Top Gun: Maverick",
+   "year": "2022",
+   "imdb": "tt1745960",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Patriota",
+   "en": "Patriot",
+   "year": "2015",
+   "imdb": "tt4687882",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Imperium",
+   "en": "Imperium",
+   "year": "2016",
+   "imdb": "tt4781612",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Czarny pies",
+   "en": "Black Dog",
+   "year": "2024",
+   "imdb": "tt28131427",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Życie mojej matki",
+   "en": "Życie mojej matki",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "W słońcu",
+   "en": "W słońcu",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bogaci i martwi",
+   "en": "Sacrifice",
+   "year": "2025",
+   "imdb": "tt32268992",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gon (1)",
+   "en": "The One That Got Away",
+   "year": "2024",
+   "imdb": "tt33981014",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gon (2)",
+   "en": "2 Cowboys: Everybody Gonfi-Gon",
+   "year": "1994",
+   "imdb": "tt32165317",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pomoc domowa",
+   "en": "The Housemaid",
+   "year": "2025",
+   "imdb": "tt27543632",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dziki",
+   "en": "Wild, Wild East",
+   "year": "2026",
+   "imdb": "tt36315406",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Ballerina. Z uniwersum Johna Wicka",
+   "en": "Canal+ Film w akcji: Ballerina. Z uniwersum Johna Wicka",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Polowanie",
+   "en": "Canal+ Film w akcji: Polowanie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Piła 3",
+   "en": "Piła 3",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Skincare",
+   "en": "Skincare",
+   "year": "2024",
+   "imdb": "tt28223926",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (15)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Eva Longoria w poszukiwaniu hiszpańskich smaków (3)",
+   "en": "Eva Longoria w poszukiwaniu hiszpańskich smaków (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Eva Longoria w poszukiwaniu hiszpańskich smaków (4)",
+   "en": "Eva Longoria w poszukiwaniu hiszpańskich smaków (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Eva Longoria w poszukiwaniu hiszpańskich smaków (5)",
+   "en": "Eva Longoria w poszukiwaniu hiszpańskich smaków (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Eva Longoria w poszukiwaniu hiszpańskich smaków (6)",
+   "en": "Eva Longoria w poszukiwaniu hiszpańskich smaków (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Making of: Dni Siedlec (3)",
+   "en": "Squid Game: Making of Season 3",
+   "year": "2025",
+   "imdb": "tt39304526",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (16)",
+   "en": "Premiera: Naruto 8 (16)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (17)",
+   "en": "Premiera: Naruto 8 (17)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (18)",
+   "en": "Premiera: Naruto 8 (18)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry. Zamki, dworki, pałace: Lubelszczyzna (11)",
+   "en": "Polska z góry. Zamki, dworki, pałace: Lubelszczyzna (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry. Zamki, dworki, pałace: Królewski Zamek na Wawelu (12)",
+   "en": "Polska z góry. Zamki, dworki, pałace: Królewski Zamek na Wawelu (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Polska z góry: Międzyodrze (2)",
+   "en": "Polska z góry: Międzyodrze (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zachwycająca przyroda",
+   "en": "Zachwycająca przyroda",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Meksyk z góry (2)",
+   "en": "Meksyk z góry (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Meksyk z góry (3)",
+   "en": "Premiera: Meksyk z góry (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Katastrofy z góry: okiem satelity (9)",
+   "en": "Katastrofy z góry: okiem satelity (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Katastrofy z góry: okiem satelity (10)",
+   "en": "Katastrofy z góry: okiem satelity (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wielkie pomniki przyrody: Wielki Kanion (1)",
+   "en": "Wielkie pomniki przyrody: Wielki Kanion (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wielkie pomniki przyrody: Wielki Kanion (2)",
+   "en": "Wielkie pomniki przyrody: Wielki Kanion (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Fenomen Taylor Swift - więcej niż gwiazda",
+   "en": "Fenomen Taylor Swift - więcej niż gwiazda",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Baleary: Cztery piękne siostry (1)",
+   "en": "Baleary: Cztery piękne siostry (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Futbolowa gorączka. Bitwa o Premier League (1)",
+   "en": "Futbolowa gorączka. Bitwa o Premier League (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stalowe bestie z demobilu (1)",
+   "en": "Stalowe bestie z demobilu (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Na straży (7)",
+   "en": "Premiera: Na straży (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Na straży (8)",
+   "en": "Premiera: Na straży (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Off road: na ratunek (3)",
+   "en": "Premiera: Off road: na ratunek (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na straży (7)",
+   "en": "Na straży (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ponad wszelką wątpliwość",
+   "en": "Ponad wszelką wątpliwość",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Być kochaną",
+   "en": "Być kochaną",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Van der Valk 4 (3-ost.)",
+   "en": "Premiera: Van der Valk 4 (3-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (1/6)",
+   "en": "Kruk. Czorny Woron nie śpi (1/6)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Klangor (7)",
    "en": "Klangor",
    "year": "2021",
    "imdb": "tt13513268",
