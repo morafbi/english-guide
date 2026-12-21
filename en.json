@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-21",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1845,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1905,
  "pairs": [
   {
    "orig": "Normal",
@@ -16550,6 +16550,546 @@
   },
   {
    "orig": "Klangor (7)",
+   "en": "Klangor",
+   "year": "2021",
+   "imdb": "tt13513268",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wielki Gatsby",
+   "en": "The Great Gatsby",
+   "year": "2013",
+   "imdb": "tt1343092",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Strażniczka smoków",
+   "en": "Strażniczka smoków",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pozłacany wiek 4 (8)",
+   "en": "Pozłacany wiek 4 (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Amerykański zakładnik (8)",
+   "en": "Premiera: Amerykański zakładnik (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na planie 23 (51)",
+   "en": "The Eiger Sanction",
+   "year": "1975",
+   "imdb": "tt0072926",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najlepiej, jak potrafisz",
+   "en": "The Best You Can",
+   "year": "2025",
+   "imdb": "tt30150769",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Człowiek w ogniu",
+   "en": "Człowiek w ogniu",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Pianoforte",
+   "en": "Premiera: Pianoforte",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kot w butach",
+   "en": "Puss in Boots",
+   "year": "2011",
+   "imdb": "tt0448694",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 6: One Car, Two Car, Red Car, Blue Car (3)",
+   "en": "Ekipa 6: One Car, Two Car, Red Car, Blue Car (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 6: Running on E (4)",
+   "en": "Ekipa 6: Running on E (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rodzina Soprano 4: Pie-o-My (5)",
+   "en": "The Sopranos",
+   "year": "1999",
+   "imdb": "tt0141842",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Amerykański zakładnik (8)",
+   "en": "Amerykański zakładnik (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ostatni Żyd na osiedlu",
+   "en": "Ostatni Żyd na osiedlu",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tess",
+   "en": "Tess",
+   "year": "1979",
+   "imdb": "tt0080009",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Django",
+   "en": "Django Unchained",
+   "year": "2012",
+   "imdb": "tt1853728",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dom w Portugalii",
+   "en": "Summer in Portugal",
+   "year": "2013",
+   "imdb": "tt2960324",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Uderzyć w świat z pięści",
+   "en": "Uderzyć w świat z pięści",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Panoptykon",
+   "en": "Hotel Panoptykon",
+   "year": "1997",
+   "imdb": "tt1464221",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Bez przebaczenia",
+   "en": "Unforgiven",
+   "year": "1992",
+   "imdb": "tt0105695",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kochaj mnie czule",
+   "en": "Love Me Tender",
+   "year": "2025",
+   "imdb": "tt35354686",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Matvey i Beate idą pływać",
+   "en": "Matvey i Beate idą pływać",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Warszawa nie zrozumie Siedlec (1)",
+   "en": "The Office PL 6: Warszawa nie zrozumie Siedlec (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Ostatnia nadzieja białych (2)",
+   "en": "The Office PL 6: Ostatnia nadzieja białych (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Spot (3)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 6: Mobbing (4)",
+   "en": "The Office PL 6: Mobbing (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Trzej muszkieterowie",
+   "en": "The Three Musketeers",
+   "year": "1993",
+   "imdb": "tt0108333",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. Exiles (8)",
+   "en": "Premiera: S.W.A.T. Exiles (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Yellowjackets 4 (4)",
+   "en": "Yellowjackets",
+   "year": "2021",
+   "imdb": "tt11041332",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Saga \"Zmierzch\": Przed świtem. Część 2",
+   "en": "Saga \"Zmierzch\": Przed świtem. Część 2",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wieczór szantażu: Desperat",
+   "en": "Wieczór szantażu: Desperat",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wieczór szantażu: Przyjmij/odrzuć",
+   "en": "Wieczór szantażu: Przyjmij/odrzuć",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Naznaczeni",
+   "en": "Marked Men",
+   "year": "2025",
+   "imdb": "tt26452781",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wszystko, czego nie zdążyliśmy powiedzieć (8)",
+   "en": "Wszystko, czego nie zdążyliśmy powiedzieć (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystko, czego nie zdążyliśmy powiedzieć (9)",
+   "en": "Wszystko, czego nie zdążyliśmy powiedzieć (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Naruto 8 (13)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (14)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (34)",
+   "en": "Captain Tsubasa",
+   "year": "1983",
+   "imdb": "tt0294023",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (35)",
+   "en": "Captain Tsubasa",
+   "year": "1983",
+   "imdb": "tt0294023",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (36)",
+   "en": "Captain Tsubasa",
+   "year": "1983",
+   "imdb": "tt0294023",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Afryka z góry 2: Przyroda (2)",
+   "en": "Afryka z góry 2: Przyroda (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Afryka z góry 2 (3)",
+   "en": "Afryka z góry 2 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Putin i nowa strategia morska",
+   "en": "Putin i nowa strategia morska",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: Cinque Terre, skarb włoskiego wybrzeża (3)",
+   "en": "Wszystkie kolory świata: Cinque Terre, skarb włoskiego wybrzeża (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: Phu Quoc, perła Wietnamu (2)",
+   "en": "Wszystkie kolory świata: Phu Quoc, perła Wietnamu (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oblężenie",
+   "en": "Oblężenie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje 4 (5)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koleją przez świat 3: Ekspres transkaukaski (4)",
+   "en": "Koleją przez świat 3: Ekspres transkaukaski (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (1)",
+   "en": "Straż graniczna USA 5 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (8)",
+   "en": "Zholowani: ciężarówki w opałach 3 (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (9)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii (4)",
+   "en": "Wykrywacz historii (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na straży (8)",
+   "en": "Na straży (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Grantchester 11 (3)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Grantchester 11 (4)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu 2 (2)",
+   "en": "Zbrodnie na wybrzeżu 2 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Ziemia niczyja",
+   "en": "No Man's Land",
+   "year": "2001",
+   "imdb": "tt0283509",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Blizna (5)",
+   "en": "Feliz NaviDAD",
+   "year": "2020",
+   "imdb": "tt11192852",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Blizna (6)",
+   "en": "Feliz NaviDAD",
+   "year": "2020",
+   "imdb": "tt11192852",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Klangor (8-ost.)",
    "en": "Klangor",
    "year": "2021",
    "imdb": "tt13513268",
