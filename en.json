@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-22",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1905,
+ "source": "teleman.pl + IMDb verification",
+ "count": 1961,
  "pairs": [
   {
    "orig": "Normal",
@@ -17096,6 +17096,510 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spider-Man: Uniwersum",
+   "en": "Spider-Man: Into the Spider-Verse",
+   "year": "2018",
+   "imdb": "tt4633694",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Borg/McEnroe. Między odwagą a szaleństwem",
+   "en": "Borg/McEnroe. Między odwagą a szaleństwem",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Cormoran Strike: Wartka śmierć (5)",
+   "en": "Premiera: Cormoran Strike: Wartka śmierć (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lodowy szlak: Zemsta",
+   "en": "Ice Road: Vengeance",
+   "year": "2025",
+   "imdb": "tt27621210",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na planie 23 (44)",
+   "en": "The Eiger Sanction",
+   "year": "1975",
+   "imdb": "tt0072926",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Lombard",
+   "en": "Lombard",
+   "year": "",
+   "imdb": "nm0518321",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Księga smoków",
+   "en": "Księga smoków",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kot w butach: Ostatnie życzenie",
+   "en": "Kot w butach: Ostatnie życzenie",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ekipa 6: Fore! (5)",
+   "en": "Warsaw Shore: Ekipa z Warszawy",
+   "year": "2013",
+   "imdb": "tt4662998",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekipa 6: Murphy's Lie (6)",
+   "en": "San Xia Ji Shi 6: Wu Xi",
+   "year": "2025",
+   "imdb": "tt52592400",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rodzina Soprano 4: Everybody Hurts (6)",
+   "en": "Rodzina Soprano 4: Everybody Hurts (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zimowe przejście",
+   "en": "Zimowe przejście",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ciało",
+   "en": "Ciało",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Botanik",
+   "en": "The Botanist",
+   "year": "2025",
+   "imdb": "tt28549378",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Julian",
+   "en": "Julian",
+   "year": "",
+   "imdb": "nm0573037",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stoker",
+   "en": "Stoker",
+   "year": "2013",
+   "imdb": "tt1682180",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Najczarniejsza godzina",
+   "en": "The Darkest Hour",
+   "year": "2011",
+   "imdb": "tt1093357",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niecierpliwość serca",
+   "en": "Niecierpliwość serca",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zaraza",
+   "en": "The Plague",
+   "year": "2025",
+   "imdb": "tt32792934",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nic do oclenia",
+   "en": "Nothing to Declare",
+   "year": "2010",
+   "imdb": "tt1528313",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jestem końcem świata",
+   "en": "Jestem końcem świata",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Maysoon",
+   "en": "Maysoon",
+   "year": "2025",
+   "imdb": "tt13868484",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "U.S. Palmese",
+   "en": "U.S. Palmese",
+   "year": "2024",
+   "imdb": "tt27614382",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 6: Szef sprzedaży (5)",
+   "en": "The Office PL 6: Szef sprzedaży (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Kto zabił? (6)",
+   "en": "The Office PL 6: Kto zabił? (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Regan, mamy problem (7)",
+   "en": "The Office PL 6: Regan, mamy problem (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Podsumowanie kwartału (8)",
+   "en": "The Office PL 6: Podsumowanie kwartału (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Czysta gra",
+   "en": "Premiera: Czysta gra",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zatrucia w Salisbury. Nieznane wątki (3)",
+   "en": "Premiera: Zatrucia w Salisbury. Nieznane wątki (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Eksperyment: Odsiadka 2: Odcinek specjalny, część 1",
+   "en": "Eksperyment: Odsiadka 2: Odcinek specjalny, część 1",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Charlie Chaplin: duch włóczęgi",
+   "en": "Charlie Chaplin: duch włóczęgi",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Follemente. W tym szaleństwie jest metoda",
+   "en": "Follemente. W tym szaleństwie jest metoda",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Baw się dobrze i przeżyj",
+   "en": "Baw się dobrze i przeżyj",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zgiń, kochanie",
+   "en": "Zgiń, kochanie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Naruto 8 (11)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Planeta Singli. Osiem historii: Grzesznica (2)",
+   "en": "Planeta Singli. Osiem historii",
+   "year": "2021",
+   "imdb": "tt15844710",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Król i zdobywca (7)",
+   "en": "Król i zdobywca (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Król i zdobywca (8)",
+   "en": "Król i zdobywca (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ostatnie dni Kabulu (1)",
+   "en": "Ostatnie dni Kabulu (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Matterhorn: Śmiercionośny szczyt",
+   "en": "Matterhorn: Śmiercionośny szczyt",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cicha wojna - Rosja kontra europejskie demokracje",
+   "en": "Cicha wojna - Rosja kontra europejskie demokracje",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: Hokkaido, Japonia Dalekiej Północy (3)",
+   "en": "Wszystkie kolory świata: Hokkaido, Japonia Dalekiej Północy (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: Radżastan, Indie (4)",
+   "en": "Wszystkie kolory świata: Radżastan, Indie (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Scjentologia. Tajne imperium",
+   "en": "Premiera: Scjentologia. Tajne imperium",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 3: Wojna, żelazo i Święty Mikołaj (5)",
+   "en": "Koleją przez świat 3: Wojna, żelazo i Święty Mikołaj (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (2)",
+   "en": "Straż graniczna USA 5 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miasta rytm: Świnoujście",
+   "en": "Miasta rytm: Świnoujście",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (9)",
+   "en": "Zholowani: ciężarówki w opałach 3 (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (10)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii (5)",
+   "en": "Wykrywacz historii (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (17)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Grantchester 11 (5)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Grantchester 11 (6)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu 2 (3-ost.)",
+   "en": "Zbrodnie na wybrzeżu 2 (3-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Skok",
+   "en": "Steal",
+   "year": "2026",
+   "imdb": "tt32499731",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Powrót (1/6)",
+   "en": "Powrót (1/6)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
   }
  ]
 }
