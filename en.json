@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-23",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 1961,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2029,
  "pairs": [
   {
    "orig": "Normal",
@@ -17595,6 +17595,618 @@
   {
    "orig": "Powrót (1/6)",
    "en": "Powrót (1/6)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Człowiek z bieguna",
+   "en": "Człowiek z bieguna",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wartość sentymentalna",
+   "en": "Wartość sentymentalna",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 6: The 43 Peculiarity (8)",
+   "en": "Teoria wielkiego podrywu 6: The 43 Peculiarity (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 6: The Parking Spot Escalation (9)",
+   "en": "Teoria wielkiego podrywu 6: The Parking Spot Escalation (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mare z Easttown: Sacrament (7)",
+   "en": "Mare of Easttown",
+   "year": "2021",
+   "imdb": "tt10155688",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zabójcza rywalizacja",
+   "en": "Zabójcza rywalizacja",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Droga Anglio (1)",
+   "en": "Dear England",
+   "year": "2026",
+   "imdb": "tt31433766",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Droga Anglio (2)",
+   "en": "Dear England",
+   "year": "2026",
+   "imdb": "tt31433766",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Droga Anglio (3)",
+   "en": "Dear England",
+   "year": "2026",
+   "imdb": "tt31433766",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Droga Anglio (4)",
+   "en": "Dear England",
+   "year": "2026",
+   "imdb": "tt31433766",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Półbrat (1)",
+   "en": "Półbrat (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Półbrat (2)",
+   "en": "Półbrat (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Półbrat (3)",
+   "en": "Półbrat (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Półbrat (4)",
+   "en": "Półbrat (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Półbrat (5)",
+   "en": "Półbrat (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Półbrat (6)",
+   "en": "Półbrat (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cena raju",
+   "en": "The Cost of Heaven",
+   "year": "2025",
+   "imdb": "tt36098928",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Interstellar",
+   "en": "Interstellar",
+   "year": "2014",
+   "imdb": "tt0816692",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jak być normalną",
+   "en": "Jak być normalną",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gang Amazonek",
+   "en": "Unsubmissives",
+   "year": "2025",
+   "imdb": "tt34477899",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Steve Jobs",
+   "en": "Steve Jobs",
+   "year": "2015",
+   "imdb": "tt2080374",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kiedy nikt nie patrzy",
+   "en": "The Voyeurs",
+   "year": "2021",
+   "imdb": "tt11235772",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Iran: Pokolenie Z - między wolnością a represją",
+   "en": "Iran: Pokolenie Z - między wolnością a represją",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Kolacja (11)",
+   "en": "The Office PL 6: Kolacja (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 6: Siedlce nie rozumieją Warszawy (12-ost.)",
+   "en": "The Office PL 6: Siedlce nie rozumieją Warszawy (12-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premierowa jazda: Mateusz Król",
+   "en": "Premierowa jazda: Mateusz Król",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stroiciel sejfów",
+   "en": "Stroiciel sejfów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lektor",
+   "en": "The Reader",
+   "year": "2008",
+   "imdb": "tt0976051",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sirât",
+   "en": "Sirât",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stara wariatka",
+   "en": "Crazy Old Lady",
+   "year": "2025",
+   "imdb": "tt31613162",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (16)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (17)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (18)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Planeta Singli. Osiem historii: Dystans (5)",
+   "en": "Planeta Singli. Osiem historii",
+   "year": "2021",
+   "imdb": "tt15844710",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Planeta Singli. Osiem historii: Detektor (6)",
+   "en": "Planeta Singli. Osiem historii",
+   "year": "2021",
+   "imdb": "tt15844710",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (3)",
+   "en": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (4)",
+   "en": "Hot Roads - Najniebezpieczniejsze drogi świata 4 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Apollo w ogniu (5)",
+   "en": "Apollo w ogniu (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Apollo w ogniu (6)",
+   "en": "Apollo w ogniu (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ostatnie dni Kabulu (2)",
+   "en": "Ostatnie dni Kabulu (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sekretne życie lasów mangrowych (1)",
+   "en": "Sekretne życie lasów mangrowych (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czułe oblicze sawanny",
+   "en": "Czułe oblicze sawanny",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: Bahia, dusza Brazylii (5)",
+   "en": "Wszystkie kolory świata: Bahia, dusza Brazylii (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: Peloponez, autentyczna Grecja (6)",
+   "en": "Wszystkie kolory świata: Peloponez, autentyczna Grecja (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zatrucia w Salisbury. Nieznane wątki (2)",
+   "en": "Zatrucia w Salisbury. Nieznane wątki (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wyznania szwedzkiego mężczyzny",
+   "en": "Wyznania szwedzkiego mężczyzny",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prawdziwa historia Tamary Łempickiej",
+   "en": "Prawdziwa historia Tamary Łempickiej",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dynastia lampartów. Rana władca Parku Jhalana",
+   "en": "Dynastia lampartów. Rana władca Parku Jhalana",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Australia: Dziki kontynent",
+   "en": "Australia: Dziki kontynent",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Off road: na ratunek (3)",
+   "en": "Free Willy 3: The Rescue",
+   "year": "1997",
+   "imdb": "tt0119152",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porzucone konstrukcje 4 (6)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koleją przez świat 4 (1)",
+   "en": "Koleją przez świat 4 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (3)",
+   "en": "Straż graniczna USA 5 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (10)",
+   "en": "Zholowani: ciężarówki w opałach 3 (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (11)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii 2 (1)",
+   "en": "Íntimos y extraños. 3 historias y 1/2",
+   "year": "2008",
+   "imdb": "tt1170394",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (19)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (20)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu 2 (3)",
+   "en": "Zbrodnie na wybrzeżu 2 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Grantchester 11 (7)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Grantchester 11 (8)",
+   "en": "Grantchester",
+   "year": "2014",
+   "imdb": "tt3747572",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Szare śniegi Syberii",
+   "en": "Szare śniegi Syberii",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu 3 (1/2)",
+   "en": "Zbrodnie na wybrzeżu 3 (1/2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Blizna (7)",
+   "en": "Il giorno della prima di Close Up",
+   "year": "1996",
+   "imdb": "tt0117253",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Blizna (8-ost.)",
+   "en": "Premiera: Blizna (8-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Podwójna tożsamość",
+   "en": "Podwójna tożsamość",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żona seryjnego mordercy (1/4)",
+   "en": "Żona seryjnego mordercy (1/4)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żona seryjnego mordercy (2)",
+   "en": "Żona seryjnego mordercy (2)",
    "year": "",
    "imdb": "",
    "ch": "AleKino.pl",
