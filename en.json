@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-24",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2029,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2082,
  "pairs": [
   {
    "orig": "Normal",
@@ -18207,6 +18207,483 @@
   {
    "orig": "Żona seryjnego mordercy (2)",
    "en": "Żona seryjnego mordercy (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gru i Minionki: Pod przykrywką",
+   "en": "Gru i Minionki: Pod przykrywką",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Królewski romans na lodzie",
+   "en": "Premiera: Królewski romans na lodzie",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Barbie",
+   "en": "Barbie",
+   "year": "2023",
+   "imdb": "tt1517268",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Constantine",
+   "en": "Constantine",
+   "year": "2005",
+   "imdb": "tt0360486",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hobbit: Bitwa Pięciu Armii",
+   "en": "Hobbit: Bitwa Pięciu Armii",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 6: The Fish Guts Displacement (10)",
+   "en": "Teoria wielkiego podrywu 6: The Fish Guts Displacement (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 6: The Santa Simulation (11)",
+   "en": "Teoria wielkiego podrywu 6: The Santa Simulation (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 6: The Egg Salad Equivalency (12)",
+   "en": "Teoria wielkiego podrywu 6: The Egg Salad Equivalency (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Pitt: 10:00 A.M. (4)",
+   "en": "4:00 A.M.",
+   "year": "2012",
+   "imdb": "tt3783322",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt: 11:00 A.M. (5)",
+   "en": "24: Live Another Day",
+   "year": "2014",
+   "imdb": "tt1598754",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt (6)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt: 1:00 P.M. (7)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Oobah: Przekręt w słusznej sprawie (5)",
+   "en": "Premiera: Oobah: Przekręt w słusznej sprawie (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rycerz Siedmiu Królestw: The Hedge Knight (1)",
+   "en": "Rycerz Siedmiu Królestw: The Hedge Knight (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rycerz Siedmiu Królestw: Hard Salt Beef (2)",
+   "en": "Rycerz Siedmiu Królestw: Hard Salt Beef (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rycerz Siedmiu Królestw: The Squire (3)",
+   "en": "Rycerz Siedmiu Królestw: The Squire (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Babystar",
+   "en": "Babystar",
+   "year": "2025",
+   "imdb": "tt34998116",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Top Gun",
+   "en": "Top Gun: Maverick",
+   "year": "2022",
+   "imdb": "tt1745960",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Flashdance",
+   "en": "Flashdance",
+   "year": "1983",
+   "imdb": "tt0085549",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Miłość i inne używki",
+   "en": "Miłość i inne używki",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zaczynam widzieć światło",
+   "en": "Zaczynam widzieć światło",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dalej jazda! 2",
+   "en": "Dalej Jazda! 2",
+   "year": "2026",
+   "imdb": "tt39371145",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Szpiedzy",
+   "en": "Premiera: Szpiedzy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premierowa jazda: Karolina Rzepa",
+   "en": "Premierowa jazda: Karolina Rzepa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dirty Dancing",
+   "en": "Dirty Dancing",
+   "year": "1987",
+   "imdb": "tt0092890",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Uciekinier",
+   "en": "The Running Man",
+   "year": "2025",
+   "imdb": "tt14107334",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Brutalista",
+   "en": "The Brutalist",
+   "year": "2024",
+   "imdb": "tt8999762",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Making of: Dni Siedlec (2)",
+   "en": "The Making of Home Alone 2: Lost in New York",
+   "year": "1992",
+   "imdb": "tt3735272",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To nie jest zagadka kryminalna (1)",
+   "en": "This Is Not a Murder Mystery",
+   "year": "2025",
+   "imdb": "tt16528504",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To nie jest zagadka kryminalna (2)",
+   "en": "This Is Not a Murder Mystery",
+   "year": "2025",
+   "imdb": "tt16528504",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (37)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (38)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Sekretne życie lasów mangrowych (2)",
+   "en": "Sekretne życie lasów mangrowych (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ocalały z Auschwitz - siedem żyć Dany'ego Dattla",
+   "en": "Ocalały z Auschwitz - siedem żyć Dany'ego Dattla",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata: RPA, Prowincja Przylądkowa Zachodnia (7)",
+   "en": "Wszystkie kolory świata: RPA, Prowincja Przylądkowa Zachodnia (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wielkie pomniki przyrody: Islandia",
+   "en": "Wielkie pomniki przyrody: Islandia",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Babilon: tajemnica Wieży Babel",
+   "en": "Premiera: Babilon: tajemnica Wieży Babel",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "FBI - burzliwa dekada (1)",
+   "en": "FBI - burzliwa dekada (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "FBI - burzliwa dekada (2)",
+   "en": "FBI - burzliwa dekada (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rioja, kraina tysiąca win",
+   "en": "Rioja, kraina tysiąca win",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje 4 (7)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koleją przez świat 4 (2)",
+   "en": "Koleją przez świat 4 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (4)",
+   "en": "Straż graniczna USA 5 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (11)",
+   "en": "Zholowani: ciężarówki w opałach 3 (11)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (12)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (21)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (22)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Winnetou: Skarb w Srebrnym Jeziorze",
+   "en": "Treasure of Silver Lake",
+   "year": "1962",
+   "imdb": "tt0056452",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu 3 (2-ost.)",
+   "en": "Zbrodnie na wybrzeżu 3 (2-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Projektantka",
+   "en": "Premiera: Projektantka",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Boże Ciało",
+   "en": "Premiera: Boże Ciało",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Feralna noc",
+   "en": "The Bag Man",
+   "year": "2014",
+   "imdb": "tt2212008",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Powrót (3)",
+   "en": "Powrót (3)",
    "year": "",
    "imdb": "",
    "ch": "AleKino.pl",
