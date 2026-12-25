@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-25",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2082,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2152,
  "pairs": [
   {
    "orig": "Normal",
@@ -18684,6 +18684,636 @@
   {
    "orig": "Powrót (3)",
    "en": "Powrót (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Harry Potter i kamień filozoficzny (2)",
+   "en": "Harry Potter i kamień filozoficzny (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Harry Potter i kamień filozoficzny (1)",
+   "en": "Harry Potter i kamień filozoficzny (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: The Killer",
+   "en": "Premiera: The Killer",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 6: The Cooper/Kripke Inversion (14)",
+   "en": "Teoria wielkiego podrywu 6: The Cooper/Kripke Inversion (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Teoria wielkiego podrywu 6: The Spoiler Alert Segmentation (15)",
+   "en": "Teoria wielkiego podrywu 6: The Spoiler Alert Segmentation (15)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pan Popper i jego pingwiny",
+   "en": "Mr. Popper's Penguins",
+   "year": "2011",
+   "imdb": "tt1396218",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kosmiczny Jet: Obóz Kosmiczny",
+   "en": "Kosmiczny Jet: Obóz Kosmiczny",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "I Swear",
+   "en": "I Swear",
+   "year": "2025",
+   "imdb": "tt31514146",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt (11)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt (12)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt (13)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt (14)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt (15)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Oobah: Przekręt w słusznej sprawie (5)",
+   "en": "Oobah: Przekręt w słusznej sprawie (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Latarnie (1)",
+   "en": "Lanterns",
+   "year": "2026",
+   "imdb": "tt26545992",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Latarnie (2)",
+   "en": "Lanterns",
+   "year": "2026",
+   "imdb": "tt26545992",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Latarnie (3)",
+   "en": "Lanterns",
+   "year": "2026",
+   "imdb": "tt26545992",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Latarnie (4)",
+   "en": "Lanterns",
+   "year": "2026",
+   "imdb": "tt26545992",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Latarnie (5)",
+   "en": "Lanterns",
+   "year": "2026",
+   "imdb": "tt26545992",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Latarnie (6)",
+   "en": "Lanterns",
+   "year": "2026",
+   "imdb": "tt26545992",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Terminator: Genisys",
+   "en": "Terminator Genisys",
+   "year": "2015",
+   "imdb": "tt1340138",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Transformers",
+   "en": "Transformers",
+   "year": "2007",
+   "imdb": "tt0418279",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Transformers: Zemsta Upadłych",
+   "en": "Transformers: Zemsta Upadłych",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Transformers 3",
+   "en": "Transformers: Dark of the Moon",
+   "year": "2011",
+   "imdb": "tt1399103",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Stres party",
+   "en": "Dune: Part Three",
+   "year": "2026",
+   "imdb": "tt31378509",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nagłe bogactwo",
+   "en": "Nagłe bogactwo",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wielkie Nic",
+   "en": "Big Nothing",
+   "year": "2006",
+   "imdb": "tt0488085",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Yellowjackets 4 (5)",
+   "en": "Premiera: Yellowjackets 4 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Gon (3)",
+   "en": "Dune",
+   "year": "2021",
+   "imdb": "tt1160419",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gladiator",
+   "en": "Gladiator",
+   "year": "2000",
+   "imdb": "tt0172495",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ballerina. Z uniwersum Johna Wicka",
+   "en": "Ballerina",
+   "year": "2025",
+   "imdb": "tt7181546",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Samotnik",
+   "en": "Shelter",
+   "year": "2026",
+   "imdb": "tt32357218",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wola przetrwania",
+   "en": "Not Without Hope",
+   "year": "2025",
+   "imdb": "tt3331548",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kill Bill: Vol. 1",
+   "en": "Kill Bill: Vol. 1",
+   "year": "2003",
+   "imdb": "tt0266697",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kill Bill: Vol. 2",
+   "en": "Kill Bill: Vol. 2",
+   "year": "2004",
+   "imdb": "tt0378194",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wszystko o Marii, Matce Bożej (1)",
+   "en": "Wszystko o Marii, Matce Bożej (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystko o Marii, Matce Bożej (2)",
+   "en": "Wszystko o Marii, Matce Bożej (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (27)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (39)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To nie jest zagadka kryminalna (3)",
+   "en": "This Is Not a Murder Mystery",
+   "year": "2025",
+   "imdb": "tt16528504",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "To nie jest zagadka kryminalna (4)",
+   "en": "This Is Not a Murder Mystery",
+   "year": "2025",
+   "imdb": "tt16528504",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 3 (7)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 3 (8)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 3 (9)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Oddział dla zuchwałych (3)",
+   "en": "Oddział dla zuchwałych (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Łapu Capu Extra (13)",
+   "en": "Łapu Capu Extra (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus1.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kambodża z góry",
+   "en": "Kambodża z góry",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Skandal w Kaplicy Sykstyńskiej",
+   "en": "Skandal w Kaplicy Sykstyńskiej",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 7: Indie, zapomniane plemiona Odiszy (1)",
+   "en": "Wszystkie kolory świata 7: Indie, zapomniane plemiona Odiszy (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 7 (2)",
+   "en": "Wszystkie kolory świata 7 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie kolory świata 7 (3)",
+   "en": "Wszystkie kolory świata 7 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Bardot (1)",
+   "en": "Il primo amore di Arnaldi",
+   "year": "1913",
+   "imdb": "tt1649007",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "FBI - burzliwa dekada (3)",
+   "en": "FBI - burzliwa dekada (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "FBI - burzliwa dekada (4)",
+   "en": "FBI - burzliwa dekada (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 4: Powrót do Jugosławii (3)",
+   "en": "Koleją przez świat 4: Powrót do Jugosławii (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (5)",
+   "en": "Straż graniczna USA 5 (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii 2 (2)",
+   "en": "The Story of O 2",
+   "year": "1984",
+   "imdb": "tt0087412",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (12)",
+   "en": "Zholowani: ciężarówki w opałach 3 (12)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (13)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Off road: na ratunek (4)",
+   "en": "Premiera: Off road: na ratunek (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (23)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (24)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zbrodnie na wybrzeżu 3 (2)",
+   "en": "Zbrodnie na wybrzeżu 3 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Winnetou: Złoto Apaczów",
+   "en": "Winnetou: Złoto Apaczów",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Była sobie dziewczyna",
+   "en": "Była sobie dziewczyna",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Tunel",
+   "en": "At the End of the Tunnel",
+   "year": "2016",
+   "imdb": "tt5133308",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Kompromat",
+   "en": "Premiera: Kompromat",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pożeracz dusz",
+   "en": "Pożeracz dusz",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Czorny Woron nie śpi (6-ost.)",
+   "en": "Kruk. Czorny Woron nie śpi (6-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Powrót (4)",
+   "en": "Powrót (4)",
    "year": "",
    "imdb": "",
    "ch": "AleKino.pl",
