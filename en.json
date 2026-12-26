@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-26",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2152,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2207,
  "pairs": [
   {
    "orig": "Normal",
@@ -19314,6 +19314,501 @@
   {
    "orig": "Powrót (4)",
    "en": "Powrót (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świąteczna modlitwa",
+   "en": "Świąteczna modlitwa",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Jane Austen zrujnowała mi życie",
+   "en": "Jane Austen zrujnowała mi życie",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Serdecznie zapraszamy",
+   "en": "You're Cordially Invited",
+   "year": "2025",
+   "imdb": "tt21227864",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Thelma",
+   "en": "Marvel Studios' Shang-Chi and the Legend of the Ten Rings LIVE Red Carpet World Premiere",
+   "year": "2021",
+   "imdb": "tt15660478",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ciągnie świnki do... wilkołaka",
+   "en": "Ciągnie świnki do... wilkołaka",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kurozając i Świątynia Świstaka",
+   "en": "Kurozając i Świątynia Świstaka",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Pitt 2 (1)",
+   "en": "The Pitt 2 (1)",
+   "year": "",
+   "imdb": "/best-of/",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Pitt 2 (2)",
+   "en": "The Pitt 2 (2)",
+   "year": "",
+   "imdb": "/best-of/",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Pitt 2 (3)",
+   "en": "The Taking of Pelham One Two Three",
+   "year": "1974",
+   "imdb": "tt0072251",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (4)",
+   "en": "The Four 2",
+   "year": "2013",
+   "imdb": "tt3341084",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (5)",
+   "en": "The Pitt 2 (5)",
+   "year": "",
+   "imdb": "/best-of/",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Pitt 2 (6)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (7)",
+   "en": "Rainbow: The Seven from Compound Two, Cell Six",
+   "year": "2010",
+   "imdb": "tt1610860",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ród smoka: The Heirs of the Dragon (1)",
+   "en": "Ród smoka: The Heirs of the Dragon (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka: The Rogue Prince (2)",
+   "en": "Ród smoka: The Rogue Prince (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka: Second of His Name (3)",
+   "en": "Ród smoka: Second of His Name (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wojna światów",
+   "en": "Wojna światów",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Transformers: Wiek zagłady",
+   "en": "Transformers: Wiek zagłady",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Transformers: Ostatni Rycerz",
+   "en": "Transformers: The Last Knight",
+   "year": "2017",
+   "imdb": "tt3371366",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Atropia",
+   "en": "Atropia",
+   "year": "2025",
+   "imdb": "tt31122579",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rain Man",
+   "en": "Rain Man",
+   "year": "1988",
+   "imdb": "tt0095953",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kaśka Sochacka - \"Ta Druga na Bis\" (Live)",
+   "en": "Kaśka Sochacka - \"Ta Druga na Bis\" (Live)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Wielki Marty",
+   "en": "Premiera: Wielki Marty",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Jeniec wojenny",
+   "en": "Prisoner of War",
+   "year": "2025",
+   "imdb": "tt33057137",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kuracja",
+   "en": "Cure",
+   "year": "1997",
+   "imdb": "tt0123948",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nosferatu",
+   "en": "Nosferatu",
+   "year": "2024",
+   "imdb": "tt5040012",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Świat zwierząt - rodzicielstwo (1)",
+   "en": "Świat zwierząt - rodzicielstwo (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt - rodzicielstwo (2)",
+   "en": "Świat zwierząt - rodzicielstwo (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt - rodzicielstwo (3)",
+   "en": "Świat zwierząt - rodzicielstwo (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (19)",
+   "en": "Premiera: Naruto 8 (19)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (20)",
+   "en": "Premiera: Naruto 8 (20)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (21)",
+   "en": "Premiera: Naruto 8 (21)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 3 (10)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 3 (11)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Apulia, skarb południowych Włoch",
+   "en": "Apulia, skarb południowych Włoch",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mark Zuckerberg: od komputerowego geeka do technologicznego guru",
+   "en": "Mark Zuckerberg: od komputerowego geeka do technologicznego guru",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kui Buri. Ukryty raj w Tajlandii",
+   "en": "Kui Buri. Ukryty raj w Tajlandii",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Bardot (2)",
+   "en": "Il primo amore di Arnaldi",
+   "year": "1913",
+   "imdb": "tt1649007",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "FBI - burzliwa dekada (6)",
+   "en": "FBI - burzliwa dekada (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Supersamoloty bojowe (2)",
+   "en": "Supersamoloty bojowe (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Speedshop: warsztat marzeń (4)",
+   "en": "Speedshop: warsztat marzeń (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kolacja z Gavinem Rossdale'em (6)",
+   "en": "Kolacja z Gavinem Rossdale'em (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Śladami Marco Polo (4)",
+   "en": "Śladami Marco Polo (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat: Pociągiem nad zatokę Guantanamo (4)",
+   "en": "Koleją przez świat: Pociągiem nad zatokę Guantanamo (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zabójcze drogi (4)",
+   "en": "Zabójcze drogi (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Off road: na ratunek (5)",
+   "en": "Premiera: Off road: na ratunek (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucona Ameryka 3 (6)",
+   "en": "Cartoon Classics - Vol. 6: 25 Favorite Cartoons - 3 Hours",
+   "year": "2019",
+   "imdb": "tt17155178",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "W trasie z Normanem Reedusem (6)",
+   "en": "W trasie z Normanem Reedusem (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "41 dni nadziei",
+   "en": "Adrift",
+   "year": "2018",
+   "imdb": "tt6306064",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Winnetou 2: Ostatni renegaci",
+   "en": "Last of the Renegades",
+   "year": "1964",
+   "imdb": "tt0058751",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Van der Valk 4 (3)",
+   "en": "Toos: The Van der Valk Kidnapping",
+   "year": "2026",
+   "imdb": "tt38681811",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Pan i pani Smith",
+   "en": "Mr. & Mrs. Smith",
+   "year": "2005",
+   "imdb": "tt0356910",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ziemia niczyja",
+   "en": "No Man's Land",
+   "year": "2001",
+   "imdb": "tt0283509",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kruk. Jak tu ciemno (1/6)",
+   "en": "Fast & Furious 6",
+   "year": "2013",
+   "imdb": "tt1905041",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Powrót (5)",
+   "en": "Powrót (5)",
    "year": "",
    "imdb": "",
    "ch": "AleKino.pl",
