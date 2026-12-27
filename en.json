@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-27",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2207,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2264,
  "pairs": [
   {
    "orig": "Normal",
@@ -19814,6 +19814,519 @@
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Anora",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "28 dni później",
+   "en": "28 dni później",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niebo nad Zenicą",
+   "en": "Niebo nad Zenicą",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Prezent nocnej furii",
+   "en": "Dragons: Gift of the Night Fury",
+   "year": "2011",
+   "imdb": "tt2065968",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wiki i jej sekret",
+   "en": "Vicky and Her Mystery",
+   "year": "2021",
+   "imdb": "tt10945274",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jeszcze piękniej",
+   "en": "Jeszcze piękniej",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Na planie 23 (52)",
+   "en": "The Eiger Sanction",
+   "year": "1975",
+   "imdb": "tt0072926",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (9)",
+   "en": "The First 9 1/2 Weeks",
+   "year": "1998",
+   "imdb": "tt0164026",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (10)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (11)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (12)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (13)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (14)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Pitt 2 (15)",
+   "en": "The Pitt",
+   "year": "2025",
+   "imdb": "tt31938062",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ród smoka: The Princess and the Queen (6)",
+   "en": "Ród smoka: The Princess and the Queen (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka: Driftmark (7)",
+   "en": "Ród smoka: Driftmark (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czerwona Jedynka",
+   "en": "Red One",
+   "year": "2024",
+   "imdb": "tt14948432",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Na ringu z rodziną",
+   "en": "Na ringu z rodziną",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pamięć",
+   "en": "Pamięć",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kronika południowa",
+   "en": "Kronika południowa",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cyrano",
+   "en": "Cyrano",
+   "year": "2021",
+   "imdb": "tt12889404",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niemożliwa dziewczyna",
+   "en": "Niemożliwa dziewczyna",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Co zostaje",
+   "en": "To, co zostaje",
+   "year": "2019",
+   "imdb": "tt10747984",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Łapu Capu Extra (14)",
+   "en": "Łapu Capu Extra (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Wszyscy moi wrogowie",
+   "en": "The Rivals of Amziah King",
+   "year": "2025",
+   "imdb": "tt27706593",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Gon (3)",
+   "en": "The Witcher 3: Wild Hunt",
+   "year": "2015",
+   "imdb": "tt2993508",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pachnidło: Historia mordercy",
+   "en": "Pachnidło: Historia mordercy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Aftermath",
+   "en": "Canal+ Film w akcji: Aftermath",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Canal+ Film w akcji: Dla niej wszystko",
+   "en": "Canal+ Film w akcji: Dla niej wszystko",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Świat zwierząt - rodzicielstwo (4)",
+   "en": "Świat zwierząt - rodzicielstwo (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (22)",
+   "en": "Premiera: Naruto 8 (22)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (23)",
+   "en": "Premiera: Naruto 8 (23)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (24)",
+   "en": "Premiera: Naruto 8 (24)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Byłem królem: Maciej Żurawski (9)",
+   "en": "Byłem królem: Maciej Żurawski (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: True Beauty (10)",
+   "en": "Premiera: True Beauty (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Lovely Runner (10)",
+   "en": "Premiera: Lovely Runner (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. 3 (18)",
+   "en": "Premier amour",
+   "year": "2002",
+   "imdb": "tt0351586",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ekstremalne opady: niszczycielski żywioł",
+   "en": "Ekstremalne opady: niszczycielski żywioł",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Meksyk z góry (3)",
+   "en": "Meksyk z góry (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Meksyk z góry (4)",
+   "en": "Premiera: Meksyk z góry (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Odległości",
+   "en": "Odległości",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zagadka przetrwania (1)",
+   "en": "Zagadka przetrwania (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kaligula - ukryte dziedzictwo (1)",
+   "en": "Kaligula - ukryte dziedzictwo (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kaligula - ukryte dziedzictwo (2)",
+   "en": "Kaligula - ukryte dziedzictwo (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Jak działa rosyjska propaganda",
+   "en": "Jak działa rosyjska propaganda",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Mount Everest z góry",
+   "en": "Mount Everest z góry",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stalowe bestie z demobilu (2)",
+   "en": "Stalowe bestie z demobilu (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Sung Kang - szybki i dociekliwy (1)",
+   "en": "Sung Kang - szybki i dociekliwy (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Off road: na ratunek (6)",
+   "en": "Premiera: Off road: na ratunek (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Projektantka",
+   "en": "The Dressmaker",
+   "year": "2015",
+   "imdb": "tt2910904",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Icebreaker. Każdy ma swój sekret (1/6)",
+   "en": "Icebreaker. Każdy ma swój sekret (1/6)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Icebreaker. Każdy ma swój sekret (2)",
+   "en": "Icebreaker. Każdy ma swój sekret (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Icebreaker. Każdy ma swój sekret (3)",
+   "en": "Icebreaker. Każdy ma swój sekret (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Icebreaker. Każdy ma swój sekret (4)",
+   "en": "Icebreaker. Każdy ma swój sekret (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Icebreaker. Każdy ma swój sekret (5)",
+   "en": "Icebreaker. Każdy ma swój sekret (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Icebreaker. Każdy ma swój sekret (6-ost.)",
+   "en": "Icebreaker. Każdy ma swój sekret (6-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Jak tu ciemno (2)",
+   "en": "Raven",
+   "year": "2018",
+   "imdb": "tt8174330",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
   }
  ]
 }
