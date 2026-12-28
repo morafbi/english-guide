@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-28",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2264,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2321,
  "pairs": [
   {
    "orig": "Normal",
@@ -20324,6 +20324,519 @@
    "en": "Raven",
    "year": "2018",
    "imdb": "tt8174330",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "28 tygodni później",
+   "en": "28 tygodni później",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Było sobie kłamstwo",
+   "en": "Było sobie kłamstwo",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Śmierć komedianta",
+   "en": "Śmierć komedianta",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rooster (4)",
+   "en": "Rooster Teeth Shorts: Volumes 4 & 5",
+   "year": "2015",
+   "imdb": "tt26929877",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rooster (5)",
+   "en": "Rooster Teeth Shorts: Volumes 4 & 5",
+   "year": "2015",
+   "imdb": "tt26929877",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rooster (6)",
+   "en": "Rooster",
+   "year": "2026",
+   "imdb": "tt32420734",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rooster (7)",
+   "en": "Rooster",
+   "year": "2026",
+   "imdb": "tt32420734",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rooster (8)",
+   "en": "Rooster",
+   "year": "2026",
+   "imdb": "tt32420734",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rooster (9)",
+   "en": "Rooster",
+   "year": "2026",
+   "imdb": "tt32420734",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rooster (10)",
+   "en": "Rooster",
+   "year": "2026",
+   "imdb": "tt32420734",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ród smoka 2: A Son for a Son (1)",
+   "en": "Ród smoka 2: A Son for a Son (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka 2: Rhaenyra the Cruel (2)",
+   "en": "Ród smoka 2: Rhaenyra the Cruel (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka 2: The Burning Mill (3)",
+   "en": "Ród smoka 2: The Burning Mill (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Faceci w czerni",
+   "en": "Men in Black",
+   "year": "1997",
+   "imdb": "tt0119654",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Faceci w czerni 2",
+   "en": "Men in Black II",
+   "year": "2002",
+   "imdb": "tt0120912",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Jedna Korea",
+   "en": "Jedna Korea",
+   "year": "",
+   "imdb": "nm0330775",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bałtyk",
+   "en": "Bałtyk",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: S.W.A.T. Exiles (9)",
+   "en": "Premiera: S.W.A.T. Exiles (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Czysta gra",
+   "en": "Fair Game",
+   "year": "1995",
+   "imdb": "tt0113010",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Yellowjackets 4 (5)",
+   "en": "Yellowjackets",
+   "year": "2021",
+   "imdb": "tt11041332",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Boogeyman",
+   "en": "The Boogeyman",
+   "year": "2023",
+   "imdb": "tt3427252",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wieczór z Sydney Sweeney: Pomoc domowa",
+   "en": "Wieczór z Sydney Sweeney: Pomoc domowa",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wieczór z Sydney Sweeney: Christy",
+   "en": "Wieczór z Sydney Sweeney: Christy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Whistle",
+   "en": "Whistle",
+   "year": "2025",
+   "imdb": "tt29550683",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (19)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (20)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (21)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Katastrofy z góry: okiem satelity (1)",
+   "en": "Katastrofy z góry: okiem satelity (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Katastrofy z góry: okiem satelity (2)",
+   "en": "Katastrofy z góry: okiem satelity (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Captain Tsubasa (37)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (38)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Captain Tsubasa (39)",
+   "en": "Captain Tsubasa",
+   "year": "2018",
+   "imdb": "tt7784442",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Making of: Dni Siedlec (4)",
+   "en": "Family Bonds: The Making of Fantastic Four: The Rise of the Silver Surfer",
+   "year": "2007",
+   "imdb": "tt1869414",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zagadka przetrwania (2)",
+   "en": "Zagadka przetrwania (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hrabstwo Kerry: Dzika Irlandia (1)",
+   "en": "Hrabstwo Kerry: Dzika Irlandia (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Salwador - kraj plaż i wulkanów",
+   "en": "Salwador - kraj plaż i wulkanów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Igrając ze śmiercią. Alaska - życie na krawędzi",
+   "en": "Igrając ze śmiercią. Alaska - życie na krawędzi",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rosja kontra Rosja",
+   "en": "Russie, le poison autoritaire",
+   "year": "2022",
+   "imdb": "tt18253392",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Auschwitz. Głosy świadków (2)",
+   "en": "Auschwitz. Głosy świadków (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "O co biega? (14)",
+   "en": "O co biega? (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 4 (4)",
+   "en": "Koleją przez świat 4 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (6)",
+   "en": "Straż graniczna USA 5 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii 2 (3)",
+   "en": "Íntimos y extraños. 3 historias y 1/2",
+   "year": "2008",
+   "imdb": "tt1170394",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (13)",
+   "en": "Zholowani: ciężarówki w opałach 3 (13)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (14)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (25)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (26)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niepokonany: droga na Denali",
+   "en": "Niepokonany: droga na Denali",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Moscow Noir (6)",
+   "en": "Moscow Noir",
+   "year": "2018",
+   "imdb": "tt9011118",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Patience (1/6)",
+   "en": "Fast & Furious 6",
+   "year": "2013",
+   "imdb": "tt1905041",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Patience (2)",
+   "en": "Patience Mon Amour 2",
+   "year": "2024",
+   "imdb": "tt33337425",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Był sobie chłopiec",
+   "en": "Był sobie chłopiec",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Charlotte Link: Poszukiwanie: Część 1 (1/2)",
+   "en": "Charlotte Link: Poszukiwanie: Część 1 (1/2)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Blizna (7)",
+   "en": "Feliz NaviDAD",
+   "year": "2020",
+   "imdb": "tt11192852",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Blizna (8-ost.)",
+   "en": "The Scar",
+   "year": "1976",
+   "imdb": "tt0074220",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kruk. Jak tu ciemno (3)",
+   "en": "Raven",
+   "year": "2018",
+   "imdb": "tt8174330",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kryptonim Polska (1)",
+   "en": "Kryptonim: Polska",
+   "year": "2022",
+   "imdb": "tt20816202",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
