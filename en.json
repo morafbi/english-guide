@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-29",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2321,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2378,
  "pairs": [
   {
    "orig": "Normal",
@@ -20834,6 +20834,519 @@
   },
   {
    "orig": "Kryptonim Polska (1)",
+   "en": "Kryptonim: Polska",
+   "year": "2022",
+   "imdb": "tt20816202",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spider-Man: Homecoming",
+   "en": "Spider-Man: Homecoming",
+   "year": "2017",
+   "imdb": "tt2250912",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "28 lat później",
+   "en": "28 lat później",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Próba generalna 2: Gotta Have Fun (1)",
+   "en": "Próba generalna 2: Gotta Have Fun (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chętni na seks (1)",
+   "en": "Chętni na seks (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chętni na seks (2)",
+   "en": "Chętni na seks (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chętni na seks (3)",
+   "en": "Chętni na seks (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chętni na seks (4)",
+   "en": "Chętni na seks (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chętni na seks (5)",
+   "en": "Chętni na seks (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chętni na seks (6)",
+   "en": "Chętni na seks (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka 3: Salt and Sea, Fire and Blood (1)",
+   "en": "Ród smoka 3: Salt and Sea, Fire and Blood (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka 3: Queen's Landing (2)",
+   "en": "Ród smoka 3: Queen's Landing (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka 3 (3)",
+   "en": "Ród smoka 3 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ród smoka 3 (4)",
+   "en": "Ród smoka 3 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Robocop",
+   "en": "RoboCop",
+   "year": "1987",
+   "imdb": "tt0093870",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kod da Vinci",
+   "en": "The Da Vinci Code",
+   "year": "2006",
+   "imdb": "tt0382625",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Anioły i demony",
+   "en": "Anioły i demony",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Inferno",
+   "en": "Inferno",
+   "year": "2016",
+   "imdb": "tt3062096",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nauczyciel, który obiecał nam morze",
+   "en": "Nauczyciel, który obiecał nam morze",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Dźwięki miłości",
+   "en": "Dźwięki miłości",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Od marca do maja",
+   "en": "Od marca do mája",
+   "year": "2024",
+   "imdb": "tt32478174",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dziewczynki",
+   "en": "A Good Girl's Guide to Murder",
+   "year": "2024",
+   "imdb": "tt28118211",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Łokieć",
+   "en": "Łokieć",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Szpiedzy",
+   "en": "Black Bag",
+   "year": "2025",
+   "imdb": "tt30988739",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wielki Marty",
+   "en": "Marty Supreme",
+   "year": "2025",
+   "imdb": "tt32916440",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Locke",
+   "en": "Locke",
+   "year": "2013",
+   "imdb": "tt2692904",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Boogeyman 2",
+   "en": "Boogeyman 2",
+   "year": "2007",
+   "imdb": "tt0900357",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kopnęłabym cię, gdybym mogła",
+   "en": "Kopnęłabym cię, gdybym mogła",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wojownik",
+   "en": "Warrior",
+   "year": "2011",
+   "imdb": "tt1291584",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Surfer",
+   "en": "Fantastic Four: Rise of the Silver Surfer",
+   "year": "2007",
+   "imdb": "tt0486576",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Planeta Singli. Osiem historii: Zjazd absolwentów (1)",
+   "en": "Planeta Singli. Osiem historii: Zjazd absolwentów (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Spirala kłamstw (1)",
+   "en": "Spirala kłamstw (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Spirala kłamstw (2)",
+   "en": "Spirala kłamstw (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Spirala kłamstw (3)",
+   "en": "Spirala kłamstw (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Spirala kłamstw (4)",
+   "en": "Spirala kłamstw (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niewypowiedziana wojna 2 (1)",
+   "en": "The Undeclared War",
+   "year": "1992",
+   "imdb": "tt0104374",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Niewypowiedziana wojna 2 (2)",
+   "en": "War of the Worlds 2: The Next Wave",
+   "year": "2008",
+   "imdb": "tt1183733",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pieniądze i krew (9)",
+   "en": "Pieniądze i krew (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Broń ostateczna. Od Oppenheimera do Hiroszimy",
+   "en": "Broń ostateczna. Od Oppenheimera do Hiroszimy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Plaża pingwinów (1)",
+   "en": "Plaża pingwinów (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Plaża pingwinów (2)",
+   "en": "Plaża pingwinów (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wszystkie smaki Maroka",
+   "en": "Wszystkie smaki Maroka",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Bobry - lekarze rzek",
+   "en": "Bobry - lekarze rzek",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Miłość i seks w Brazylii",
+   "en": "Premiera: Miłość i seks w Brazylii",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Szaleństwo imprez i raj. Historia Ibizy",
+   "en": "Szaleństwo imprez i raj. Historia Ibizy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 5 (1)",
+   "en": "Koleją przez świat 5 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (7)",
+   "en": "Straż graniczna USA 5 (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii 2 (4)",
+   "en": "2 Complicated 4 History",
+   "year": "2023",
+   "imdb": "tt27674788",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (14)",
+   "en": "Zholowani: ciężarówki w opałach 3 (14)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (15)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (15)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Strach z Gangseong (1)",
+   "en": "Strach z Gangseong (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Moscow Noir (7)",
+   "en": "Moscow Noir",
+   "year": "2018",
+   "imdb": "tt9011118",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Patience (3)",
+   "en": "Patience",
+   "year": "2025",
+   "imdb": "tt31495377",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Patience (4)",
+   "en": "Patience",
+   "year": "2025",
+   "imdb": "tt31495377",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Charlotte Link: Poszukiwanie: Część 2 (2-ost.)",
+   "en": "Charlotte Link: Poszukiwanie: Część 2 (2-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Morderstwo w ambasadzie",
+   "en": "Murder at the Embassy",
+   "year": "2025",
+   "imdb": "tt22772712",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kruk. Jak tu ciemno (4)",
+   "en": "Raven",
+   "year": "2018",
+   "imdb": "tt8174330",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kryptonim Polska (2)",
    "en": "Kryptonim: Polska",
    "year": "2022",
    "imdb": "tt20816202",
