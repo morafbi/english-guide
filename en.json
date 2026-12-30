@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-30",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2378,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2419,
  "pairs": [
   {
    "orig": "Normal",
@@ -21350,6 +21350,375 @@
    "en": "Kryptonim: Polska",
    "year": "2022",
    "imdb": "tt20816202",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spider-Man: Daleko od domu",
+   "en": "Spider-Man: Far from Home",
+   "year": "2019",
+   "imdb": "tt6320628",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "28 lat później: Świątynia kości",
+   "en": "28 lat później: Świątynia kości",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Hacks 5 (3)",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hacks 5 (4)",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hacks 5 (5)",
+   "en": "Five Hacks",
+   "year": "2012",
+   "imdb": "tt2006739",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hacks 5 (6)",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hacks 5 (7)",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hacks 5 (8)",
+   "en": "Hacks",
+   "year": "2021",
+   "imdb": "tt11815682",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Amerykański zakładnik (1)",
+   "en": "Amerykański zakładnik (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zjawa",
+   "en": "The Revenant",
+   "year": "2015",
+   "imdb": "tt1663202",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Incepcja",
+   "en": "Inception",
+   "year": "2010",
+   "imdb": "tt1375666",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Tamte dni, tamte noce",
+   "en": "Call Me by Your Name",
+   "year": "2017",
+   "imdb": "tt5726616",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Hannah Arendt: Myślenie jest niebezpieczne",
+   "en": "Hannah Arendt: Myślenie jest niebezpieczne",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Boogeyman 3",
+   "en": "Boogeyman 3",
+   "year": "2008",
+   "imdb": "tt1204883",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (23)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Naruto 8 (24)",
+   "en": "Naruto",
+   "year": "2002",
+   "imdb": "tt0409591",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 2: BHP (2)",
+   "en": "Love in the Bosses Office 2",
+   "year": "2007",
+   "imdb": "tt5315138",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 2: Porno (3)",
+   "en": "The Office PL",
+   "year": "2021",
+   "imdb": "tt15019916",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Apollo w ogniu (7)",
+   "en": "Apollo w ogniu (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zabójcze asteroidy. Jak uniknąć apokalipsy",
+   "en": "Zabójcze asteroidy. Jak uniknąć apokalipsy",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rozmowa z rekinem",
+   "en": "Rozmowa z rekinem",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ravensbrück. Ostatni świadkowie",
+   "en": "Ravensbrück. Ostatni świadkowie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Triumf i upadek. Historia Michaela Jacksona (1)",
+   "en": "Triumf i upadek. Historia Michaela Jacksona (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Triumf i upadek. Historia Michaela Jacksona (2)",
+   "en": "Triumf i upadek. Historia Michaela Jacksona (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zachodni Brzeg. Wściekłość i furia",
+   "en": "Zachodni Brzeg. Wściekłość i furia",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Porzucone konstrukcje 4 (10)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koleją przez świat 5 (2)",
+   "en": "Koleją przez świat 5 (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (8)",
+   "en": "Straż graniczna USA 5 (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii 2 (5)",
+   "en": "História completa de Five Nights at Freddy's 2 (filme)",
+   "year": "2025",
+   "imdb": "tt39177575",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (15)",
+   "en": "Zholowani: ciężarówki w opałach 3 (15)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (16)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (16)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (30)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Strach z Gangseong (2)",
+   "en": "Strach z Gangseong (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Patience (5)",
+   "en": "Patience",
+   "year": "2025",
+   "imdb": "tt31495377",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Patience (6-ost.)",
+   "en": "Patience",
+   "year": "2025",
+   "imdb": "tt31495377",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Charlotte Link: Bez winy",
+   "en": "Charlotte Link: Bez winy",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ścigani",
+   "en": "Ścigani",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żona seryjnego mordercy (3)",
+   "en": "Żona seryjnego mordercy (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Żona seryjnego mordercy (4)",
+   "en": "Żona seryjnego mordercy (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Kruk. Jak tu ciemno (5)",
+   "en": "Raven",
+   "year": "2018",
+   "imdb": "tt8174330",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Kruk. Jak tu ciemno (6-ost.)",
+   "en": "Raven",
+   "year": "2018",
+   "imdb": "tt8174330",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
