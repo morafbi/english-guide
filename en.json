@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-31",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2419,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2473,
  "pairs": [
   {
    "orig": "Normal",
@@ -21719,6 +21719,492 @@
    "en": "Raven",
    "year": "2018",
    "imdb": "tt8174330",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Spider-Man: Bez drogi do domu",
+   "en": "Spider-Man: No Way Home",
+   "year": "2021",
+   "imdb": "tt10872600",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dotyk",
+   "en": "Nathan for You",
+   "year": "2013",
+   "imdb": "tt2297757",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Życie, Larry i pogoń za nieszczęściem (5)",
+   "en": "Życie, Larry i pogoń za nieszczęściem (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Życie, Larry i pogoń za nieszczęściem (6)",
+   "en": "Życie, Larry i pogoń za nieszczęściem (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Życie, Larry i pogoń za nieszczęściem (7)",
+   "en": "Życie, Larry i pogoń za nieszczęściem (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druga młodość (1)",
+   "en": "Druga młodość (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druga młodość (2)",
+   "en": "Druga młodość (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druga młodość (3)",
+   "en": "Druga młodość (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druga młodość (4)",
+   "en": "Druga młodość (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druga młodość (5)",
+   "en": "Druga młodość (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druga młodość (6)",
+   "en": "Druga młodość (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Druga młodość (7)",
+   "en": "Druga młodość (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Rocky 3",
+   "en": "Rocky III",
+   "year": "1982",
+   "imdb": "tt0084602",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Podwójne uderzenie",
+   "en": "Podwójne uderzenie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Krwawy sport",
+   "en": "Bloodsport",
+   "year": "1988",
+   "imdb": "tt0092675",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cyborg",
+   "en": "Cyborg",
+   "year": "1989",
+   "imdb": "tt0097138",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Morska sól",
+   "en": "Morska sól",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Oczy szeroko zamknięte",
+   "en": "Oczy szeroko zamknięte",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Lśnienie",
+   "en": "Lśnienie",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Iluzja",
+   "en": "Iluzja",
+   "year": "2022",
+   "imdb": "tt16436056",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Iluzja 2",
+   "en": "Now You See Me 2",
+   "year": "2016",
+   "imdb": "tt3110958",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Iluzja 3",
+   "en": "Premiera: Iluzja 3",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Rolling Stones: Live at the Max",
+   "en": "Rolling Stones: At the Max",
+   "year": "1991",
+   "imdb": "tt0101374",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "MTV Unplugged: Mrozu",
+   "en": "MTV Unplugged",
+   "year": "1989",
+   "imdb": "tt0149314",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Quebonafide: Ostatni koncert",
+   "en": "Quebonafide: Ostatni koncert",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "PRO8L3M \"REALITYCHECK\"",
+   "en": "Pro8l3m Realitycheck",
+   "year": "2020",
+   "imdb": "tt20752070",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "MTV Unplugged - Margaret",
+   "en": "MTV Unplugged - Margaret",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Skażenie",
+   "en": "Skażenie",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niedoszła panna młoda",
+   "en": "Niedoszła panna młoda",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Piła",
+   "en": "Piła",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Wasp",
+   "en": "Ant-Man and the Wasp: Quantumania",
+   "year": "2023",
+   "imdb": "tt10954600",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Rum i rewolucja. Historia Hawany",
+   "en": "Rum i rewolucja. Historia Hawany",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "13 posterunek 2 (40)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (41)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "13 posterunek 2 (42)",
+   "en": "13 posterunek 2",
+   "year": "2000",
+   "imdb": "tt0985701",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "True Beauty (10)",
+   "en": "True Beauty",
+   "year": "2020",
+   "imdb": "tt13274038",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Lovely Runner (10)",
+   "en": "Lovely Runner",
+   "year": "2024",
+   "imdb": "tt31324295",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Piękni, silni i zdrowi",
+   "en": "Piękni, silni i zdrowi",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Triumf i upadek. Historia Michaela Jacksona (3)",
+   "en": "Triumf i upadek. Historia Michaela Jacksona (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Triumf i upadek. Historia Michaela Jacksona (4)",
+   "en": "Triumf i upadek. Historia Michaela Jacksona (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "David Bowie: Ostatni akt",
+   "en": "Bowie: The Final Act",
+   "year": "2025",
+   "imdb": "tt38796013",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porzucone konstrukcje 4 (11)",
+   "en": "Abandoned Engineering",
+   "year": "2016",
+   "imdb": "tt6667634",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Koleją przez świat 5 (3)",
+   "en": "Koleją przez świat 5 (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (9)",
+   "en": "Straż graniczna USA 5 (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii 3 (1)",
+   "en": "Íntimos y extraños. 3 historias y 1/2",
+   "year": "2008",
+   "imdb": "tt1170394",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (16)",
+   "en": "Zholowani: ciężarówki w opałach 3 (16)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Off road: na ratunek (4)",
+   "en": "Off road: na ratunek (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (17)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (17)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Strach z Gangseong (3)",
+   "en": "Strach z Gangseong (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Patience 2 (1/8)",
+   "en": "The Hateful Eight",
+   "year": "2015",
+   "imdb": "tt3460252",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Patience 2 (2)",
+   "en": "Patience Mon Amour 2",
+   "year": "2024",
+   "imdb": "tt33337425",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Charlotte Link: Samotna noc (1/2)",
+   "en": "Dune: Part Two",
+   "year": "2024",
+   "imdb": "tt15239678",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Emilia Perez",
+   "en": "Premiera: Emilia Perez",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Poranek kojota",
+   "en": "Poranek kojota",
+   "year": "2001",
+   "imdb": "tt0293901",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
