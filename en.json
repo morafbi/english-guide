@@ -1,7 +1,7 @@
 {
  "updated": "2027-01-01",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2473,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2516,
  "pairs": [
   {
    "orig": "Normal",
@@ -22205,6 +22205,393 @@
    "en": "Poranek kojota",
    "year": "2001",
    "imdb": "tt0293901",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Batman: Początek",
+   "en": "Batman: Początek",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wydźwięk",
+   "en": "Wydźwięk",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Królewski romans na lodzie",
+   "en": "Królewski romans na lodzie",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona: What Category Is Shrinking Your Wife? (3)",
+   "en": "Miniaturowa żona: What Category Is Shrinking Your Wife? (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona (4)",
+   "en": "Miniaturowa żona (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona: Delusional (5)",
+   "en": "Miniaturowa żona: Delusional (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona: Happy New Year, Les! (6)",
+   "en": "Miniaturowa żona: Happy New Year, Les! (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona (7)",
+   "en": "Miniaturowa żona (7)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona (8)",
+   "en": "Miniaturowa żona (8)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona (9)",
+   "en": "Miniaturowa żona (9)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Miniaturowa żona (10)",
+   "en": "Miniaturowa żona (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Euforia: Pilot (1)",
+   "en": "Euforia: Pilot (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Euforia: Stuntin' Like My Daddy (2)",
+   "en": "Wyclef Feat. Angelica Salem Stuntin Like My Daddy",
+   "year": "2014",
+   "imdb": "tt37026869",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Euforia: Made You Look (3)",
+   "en": "Look What You Made Me Do",
+   "year": "2024",
+   "imdb": "tt32366608",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pulp Fiction",
+   "en": "Pulp Fiction",
+   "year": "1994",
+   "imdb": "tt0110912",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Pięć minut nieba",
+   "en": "Pięć minut nieba",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Yellowjackets 4 (6)",
+   "en": "Premiera: Yellowjackets 4 (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Gon (4)",
+   "en": "Dune",
+   "year": "2021",
+   "imdb": "tt1160419",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wszyscy moi wrogowie",
+   "en": "The Rivals of Amziah King",
+   "year": "2025",
+   "imdb": "tt27706593",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premierowa jazda: Jacek Lusiński",
+   "en": "Premierowa jazda: Jacek Lusiński",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Stiller",
+   "en": "Stiller",
+   "year": "",
+   "imdb": "nm0001774",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Ikona mody",
+   "en": "Couture",
+   "year": "2025",
+   "imdb": "tt34688195",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Panama. Susza, kryzys, migranci",
+   "en": "Panama. Susza, kryzys, migranci",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wojny w przestworzach (1)",
+   "en": "Lift",
+   "year": "2024",
+   "imdb": "tt14371878",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Wojny w przestworzach (2)",
+   "en": "Lift",
+   "year": "2024",
+   "imdb": "tt14371878",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Prywatne odrzutowce. Tylko dla bogatych?",
+   "en": "Premiera: Prywatne odrzutowce. Tylko dla bogatych?",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Chiny od środka. Walka o Tybet",
+   "en": "Chiny od środka. Walka o Tybet",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koralowa oaza archipelagu Tuamotu",
+   "en": "Koralowa oaza archipelagu Tuamotu",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat 5 (4)",
+   "en": "Koleją przez świat 5 (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Straż graniczna USA 5 (10)",
+   "en": "Straż graniczna USA 5 (10)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wykrywacz historii 3 (2)",
+   "en": "Íntimos y extraños. 3 historias y 1/2",
+   "year": "2008",
+   "imdb": "tt1170394",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach 3 (17)",
+   "en": "Zholowani: ciężarówki w opałach 3 (17)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Off road: na ratunek (5)",
+   "en": "Off road: na ratunek (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Zholowani: ciężarówki w opałach 3 (18)",
+   "en": "Premiera: Zholowani: ciężarówki w opałach 3 (18)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Strach z Gangseong (4)",
+   "en": "Strach z Gangseong (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Projekt Fighter (2)",
+   "en": "Projekt Fighter (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Winnetou w Dolinie Sępów",
+   "en": "Premiera: Winnetou w Dolinie Sępów",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Charlotte Link: Samotna noc (2-ost.)",
+   "en": "Charlotte Link: Samotna noc (2-ost.)",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Dorwać Wattsa",
+   "en": "Premiera: Dorwać Wattsa",
+   "year": "",
+   "imdb": "",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pan i pani Smith",
+   "en": "Mr. & Mrs. Smith",
+   "year": "2005",
+   "imdb": "tt0356910",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Czarna rzeka",
+   "en": "Black Tide",
+   "year": "2018",
+   "imdb": "tt6009104",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Furioza (1/4)",
+   "en": "The Fantastic Four: First Steps",
+   "year": "2025",
+   "imdb": "tt10676052",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Furioza (2)",
+   "en": "Inside Furioza",
+   "year": "2025",
+   "imdb": "tt36265413",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
