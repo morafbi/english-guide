@@ -1,7 +1,7 @@
 {
  "updated": "2027-01-02",
- "source": "teleman.pl + tvprofil hbo-cz + IMDb verification",
- "count": 2516,
+ "source": "teleman.pl + IMDb verification",
+ "count": 2573,
  "pairs": [
   {
    "orig": "Normal",
@@ -22592,6 +22592,519 @@
    "en": "Inside Furioza",
    "year": "2025",
    "imdb": "tt36265413",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Opowieść wigilijna Carole",
+   "en": "Opowieść wigilijna Carole",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Madagaskar",
+   "en": "Madagascar",
+   "year": "2005",
+   "imdb": "tt0351283",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Wędrówka na północ",
+   "en": "Premiera: Wędrówka na północ",
+   "year": "",
+   "imdb": "",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Potwory kontra obcy: Dynie mutanty z kosmosu",
+   "en": "Monsters vs Aliens: Mutant Pumpkins from Outer Space",
+   "year": "2009",
+   "imdb": "tt1482967",
+   "ch": "HBO.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mountainhead",
+   "en": "Mountainhead",
+   "year": "2025",
+   "imdb": "tt35396529",
+   "ch": "HBO2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (1)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (2)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (3)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (4)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (5)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (6)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (7)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (8)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (9)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Ta inna siostra Bennet (10)",
+   "en": "The Other Bennet Sister",
+   "year": "2026",
+   "imdb": "tt37022512",
+   "ch": "HBO3.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porwanie Arabelli",
+   "en": "The Kidnapping of Arabella",
+   "year": "2025",
+   "imdb": "tt33292601",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Poszukiwacze zaginionej Arki",
+   "en": "Raiders of the Lost Ark",
+   "year": "1981",
+   "imdb": "tt0082971",
+   "ch": "Cinemax.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Człowiek z Rzymu",
+   "en": "Człowiek z Rzymu",
+   "year": "",
+   "imdb": "",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Wilki",
+   "en": "Mlode wilki",
+   "year": "1995",
+   "imdb": "tt0113835",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Bar dobrych ludzi",
+   "en": "The Tender Bar",
+   "year": "2021",
+   "imdb": "tt3108894",
+   "ch": "Cinemax2.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Premiera: Miłość boli",
+   "en": "Premiera: Miłość boli",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Pięćdziesiąt twarzy Greya",
+   "en": "Pięćdziesiąt twarzy Greya",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Gdy powieje harmattan",
+   "en": "When Harmattan Blows",
+   "year": "2024",
+   "imdb": "tt34142258",
+   "ch": "CanalPlusPremium.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Bezsenność",
+   "en": "Bezsenność",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niebezpieczne zwierzęta",
+   "en": "Niebezpieczne zwierzęta",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Halloween",
+   "en": "Halloween",
+   "year": "1978",
+   "imdb": "tt0077651",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Halloween 2",
+   "en": "Goosebumps 2: Haunted Halloween",
+   "year": "2018",
+   "imdb": "tt5664636",
+   "ch": "CanalPlusFilm.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Godzina zero (1)",
+   "en": "Towards Zero",
+   "year": "2025",
+   "imdb": "tt31438355",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Godzina zero (2)",
+   "en": "Towards Zero",
+   "year": "2025",
+   "imdb": "tt31438355",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Mały Grand Hotel: Napad (4)",
+   "en": "Mały Grand Hotel: Napad (4)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (25)",
+   "en": "Premiera: Naruto 8 (25)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 8 (26)",
+   "en": "Premiera: Naruto 8 (26)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Premiera: Naruto 9 (1)",
+   "en": "Premiera: Naruto 9 (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Cat's Eyes (1)",
+   "en": "Julia's Eyes",
+   "year": "2010",
+   "imdb": "tt1512685",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Cat's Eyes (2)",
+   "en": "Julia's Eyes",
+   "year": "2010",
+   "imdb": "tt1512685",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "The Office PL 4: 2 kwietnia (1)",
+   "en": "The Office PL 4: 2 kwietnia (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 4: Paranoja (2)",
+   "en": "The Office PL 4: Paranoja (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "The Office PL 4: Powrót Łukiego (3)",
+   "en": "The Office PL 4: Powrót Łukiego (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusSeriale.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Larger than Life: Fenomen boysbandów",
+   "en": "Larger than Life: Fenomen boysbandów",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Samoloty bojowe III Rzeszy (1)",
+   "en": "Samoloty bojowe III Rzeszy (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Samoloty bojowe III Rzeszy (2)",
+   "en": "Samoloty bojowe III Rzeszy (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zakładnicy w Libanie: kto pociągał za sznurki? (1)",
+   "en": "Zakładnicy w Libanie: kto pociągał za sznurki? (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niemcy Hitlera. Dzienniki III Rzeszy (1)",
+   "en": "Niemcy Hitlera. Dzienniki III Rzeszy (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Niemcy Hitlera. Dzienniki III Rzeszy (2)",
+   "en": "Niemcy Hitlera. Dzienniki III Rzeszy (2)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlusDokument.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Supersamoloty bojowe (3)",
+   "en": "Supersamoloty bojowe (3)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Speedshop: warsztat marzeń (5)",
+   "en": "Speedshop: warsztat marzeń (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Koleją przez świat: Japonia z okien pociągu (5)",
+   "en": "Koleją przez świat: Japonia z okien pociągu (5)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Off road: na ratunek (6)",
+   "en": "Off road: na ratunek (6)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Zholowani: ciężarówki w opałach (1)",
+   "en": "Zholowani: ciężarówki w opałach (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Schumacher & Schumacher",
+   "en": "Schumacher",
+   "year": "2021",
+   "imdb": "tt10322274",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Porzucona Ameryka 3 (7)",
+   "en": "Berlin Powderkeg",
+   "year": "1949",
+   "imdb": "tt1313032",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Nagi raj. Wielka Brytania (1)",
+   "en": "Nagi raj. Wielka Brytania (1)",
+   "year": "",
+   "imdb": "",
+   "ch": "CanalPlus360.pl",
+   "src": "teleman.pl",
+   "via": "teleman-only"
+  },
+  {
+   "orig": "Alfa.",
+   "en": "Alpha Males",
+   "year": "2022",
+   "imdb": "tt18482892",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Michael Clayton",
+   "en": "Michael Clayton",
+   "year": "2007",
+   "imdb": "tt0465538",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Dig",
+   "en": "Dig",
+   "year": "2026",
+   "imdb": "tt36843594",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Furioza (3)",
+   "en": "Furious",
+   "year": "2026",
+   "imdb": "tt36303968",
+   "ch": "AleKino.pl",
+   "src": "teleman.pl",
+   "via": "imdb-suggest"
+  },
+  {
+   "orig": "Furioza (4-ost.)",
+   "en": "Furioza",
+   "year": "2021",
+   "imdb": "tt10515864",
    "ch": "AleKino.pl",
    "src": "teleman.pl",
    "via": "imdb-suggest"
